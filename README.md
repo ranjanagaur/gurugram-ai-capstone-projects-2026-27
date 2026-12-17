@@ -37,11 +37,34 @@ streamlit run hub/app.py
 
 The hub sidebar lists every project and loads that folder’s `src.product.main()` (same path as each project’s own `app.py`).
 
-## Live URLs
+## Live demos
 
-| Project | Live URL |
-| --- | --- |
-| Capstone Hub (all 18) | _Deploy `hub/app.py` on Streamlit Community Cloud, then paste URL here_ |
+**Capstone Hub (all 18 in one app):**  
+https://ranjanagaur-gurugram-ai-capstone-projects-2026-27-hubapp-kqanyd.streamlit.app/
+
+| Project | Folder | Live demo URL |
+| --- | --- | --- |
+| Capstone Hub | `hub/app.py` | https://ranjanagaur-gurugram-ai-capstone-projects-2026-27-hubapp-kqanyd.streamlit.app/ |
+| AirScope | `01_AirScope` | _pending — Create app with Main file `01_AirScope/app.py`_ |
+| TrafficPulse | `02_TrafficPulse` | _pending — Create app with Main file `02_TrafficPulse/app.py`_ |
+| TransitWise | `03_TransitWise` | _pending — Create app with Main file `03_TransitWise/app.py`_ |
+| RoadCare AI | `04_RoadCare_AI` | _pending — Create app with Main file `04_RoadCare_AI/app.py`_ |
+| RainRoute | `05_RainRoute` | _pending — Create app with Main file `05_RainRoute/app.py`_ |
+| JalTrack | `06_JalTrack` | _pending — Create app with Main file `06_JalTrack/app.py`_ |
+| CleanGurugram | `07_CleanGurugram` | _pending — Create app with Main file `07_CleanGurugram/app.py`_ |
+| GreenMap AI | `08_GreenMap_AI` | _pending — Create app with Main file `08_GreenMap_AI/app.py`_ |
+| ClassSense | `09_ClassSense` | _pending — Create app with Main file `09_ClassSense/app.py`_ |
+| FoodWise | `10_FoodWise` | _pending — Create app with Main file `10_FoodWise/app.py`_ |
+| LibraryLens | `11_LibraryLens` | _pending — Create app with Main file `11_LibraryLens/app.py`_ |
+| AquaClass | `12_AquaClass` | _pending — Create app with Main file `12_AquaClass/app.py`_ |
+| BinSmart | `13_BinSmart` | _pending — Create app with Main file `13_BinSmart/app.py`_ |
+| PlantPal | `14_PlantPal` | _pending — Create app with Main file `14_PlantPal/app.py`_ |
+| DustWatch | `15_DustWatch` | _pending — Create app with Main file `15_DustWatch/app.py`_ |
+| ShopSmart | `16_ShopSmart` | _pending — Create app with Main file `16_ShopSmart/app.py`_ |
+| ParkPulse | `17_ParkPulse` | _pending — Create app with Main file `17_ParkPulse/app.py`_ |
+| CivicVoice | `18_CivicVoice` | _pending — Create app with Main file `18_CivicVoice/app.py`_ |
+
+**Per-project Create app settings (same for each):** Repository `ranjanagaur/gurugram-ai-capstone-projects-2026-27`, Branch `main`, Main file path as in the table. Streamlit Cloud has no public create API — after each Deploy, paste the `*.streamlit.app` URL (batches OK) so this table can be filled and pushed.
 
 ## Project folders
 
