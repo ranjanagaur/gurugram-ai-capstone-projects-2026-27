@@ -45,7 +45,7 @@ https://ranjanagaur-gurugram-ai-capstone-projects-2026-27-hubapp-kqanyd.streamli
 | Project | Folder | Live demo URL |
 | --- | --- | --- |
 | Capstone Hub | `hub/app.py` | https://ranjanagaur-gurugram-ai-capstone-projects-2026-27-hubapp-kqanyd.streamlit.app/ |
-| AirScope | `01_AirScope` | _pending — Create app with Main file `01_AirScope/app.py`_ |
+| AirScope | `01_AirScope` | https://ranjanagaur-gurugram-ai-capstone-projects-01-airscopeapp-v3w5jg.streamlit.app/ |
 | TrafficPulse | `02_TrafficPulse` | _pending — Create app with Main file `02_TrafficPulse/app.py`_ |
 | TransitWise | `03_TransitWise` | _pending — Create app with Main file `03_TransitWise/app.py`_ |
 | RoadCare AI | `04_RoadCare_AI` | _pending — Create app with Main file `04_RoadCare_AI/app.py`_ |
