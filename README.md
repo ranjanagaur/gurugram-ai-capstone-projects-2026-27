@@ -18,6 +18,31 @@ streamlit run app.py
 
 The same pattern works in every numbered project folder. `project_registry/projects.json` lists each app’s sidebar menus.
 
+## Capstone Hub (one Streamlit Cloud app)
+
+All 18 studios are available from a single entry:
+
+```bash
+pip install -r hub/requirements.txt
+streamlit run hub/app.py
+```
+
+**Streamlit Community Cloud (one Create app):**
+
+| Field | Value |
+| --- | --- |
+| Repository | `ranjanagaur/gurugram-ai-capstone-projects-2026-27` |
+| Branch | `main` |
+| Main file path | `hub/app.py` |
+
+The hub sidebar lists every project and loads that folder’s `src.product.main()` (same path as each project’s own `app.py`).
+
+## Live URLs
+
+| Project | Live URL |
+| --- | --- |
+| Capstone Hub (all 18) | _Deploy `hub/app.py` on Streamlit Community Cloud, then paste URL here_ |
+
 ## Project folders
 
 | Folder | Project |
