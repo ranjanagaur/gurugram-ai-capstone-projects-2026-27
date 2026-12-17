@@ -1,0 +1,344 @@
+[
+  {
+    "folder": "01_AirScope",
+    "menus": [
+      "Overview",
+      "Live AQI",
+      "Air Quality Map",
+      "Monitoring Stations",
+      "Pollutant Analysis",
+      "Historical Trends",
+      "Weather Correlation",
+      "AQI Forecasting",
+      "Hotspot Analysis",
+      "Reports",
+      "Data and Model Performance",
+      "Settings"
+    ],
+    "menu_count": 12,
+    "entry": "streamlit run app.py"
+  },
+  {
+    "folder": "02_TrafficPulse",
+    "menus": [
+      "Traffic Overview",
+      "Live Traffic Data",
+      "Traffic Map",
+      "Road Network",
+      "Vehicle Classification",
+      "Peak Hour Analytics",
+      "Congestion Analysis",
+      "Traffic Forecasting",
+      "Area Comparison",
+      "Reports",
+      "Model Performance",
+      "Settings"
+    ],
+    "menu_count": 12,
+    "entry": "streamlit run app.py"
+  },
+  {
+    "folder": "03_TransitWise",
+    "menus": [
+      "Mobility Dashboard",
+      "Route Explorer",
+      "Bus Stop Finder",
+      "Transport Map",
+      "Accessibility Analysis",
+      "Route Coverage",
+      "Demand Analysis",
+      "Public Transport Insights",
+      "Recommendations",
+      "Reports",
+      "Data Sources",
+      "Settings"
+    ],
+    "menu_count": 12,
+    "entry": "streamlit run app.py"
+  },
+  {
+    "folder": "04_RoadCare_AI",
+    "menus": [
+      "Infrastructure Dashboard",
+      "Road Inspection",
+      "Upload Road Image",
+      "AI Damage Detection",
+      "Damage Classification",
+      "Road Condition Map",
+      "Severity Analysis",
+      "Repair Priority",
+      "Inspection History",
+      "Reports",
+      "Model Performance",
+      "Settings"
+    ],
+    "menu_count": 12,
+    "entry": "streamlit run app.py"
+  },
+  {
+    "folder": "05_RainRoute",
+    "menus": [
+      "Flood Risk Dashboard",
+      "Rainfall Monitor",
+      "Waterlogging Map",
+      "Drainage Network",
+      "Rainfall Trends",
+      "Risk Assessment",
+      "Area Comparison",
+      "Weather Alerts",
+      "Risk Forecast",
+      "Reports",
+      "Model Performance",
+      "Settings"
+    ],
+    "menu_count": 12,
+    "entry": "streamlit run app.py"
+  },
+  {
+    "folder": "06_JalTrack",
+    "menus": [
+      "Water Dashboard",
+      "Water Supply Monitor",
+      "Supply Interruption Records",
+      "Water Network Map",
+      "Groundwater Insights",
+      "Water Quality",
+      "Consumption Trends",
+      "Anomaly Detection",
+      "Area Comparison",
+      "Reports",
+      "Model Performance",
+      "Settings"
+    ],
+    "menu_count": 12,
+    "entry": "streamlit run app.py"
+  },
+  {
+    "folder": "07_CleanGurugram",
+    "menus": [
+      "Waste Overview",
+      "Waste Hotspot Map",
+      "Waste Category Analysis",
+      "Collection Monitoring",
+      "Area Comparison",
+      "Waste Trends",
+      "Image-Based Reporting",
+      "Hotspot Prediction",
+      "Collection Priority",
+      "Reports",
+      "Data Quality",
+      "Settings"
+    ],
+    "menu_count": 12,
+    "entry": "streamlit run app.py"
+  },
+  {
+    "folder": "08_GreenMap_AI",
+    "menus": [
+      "Green Dashboard",
+      "Green Cover Map",
+      "Park Explorer",
+      "Satellite Analysis",
+      "NDVI Analysis",
+      "Vegetation Trends",
+      "Area Comparison",
+      "Urban Heat Analysis",
+      "Environmental Insights",
+      "Reports",
+      "Data Sources",
+      "Settings"
+    ],
+    "menu_count": 12,
+    "entry": "streamlit run app.py"
+  },
+  {
+    "folder": "09_ClassSense",
+    "menus": [
+      "Smart Classroom Dashboard",
+      "Classroom Explorer",
+      "Energy Monitoring",
+      "Occupancy Analysis",
+      "Equipment Usage",
+      "Consumption Trends",
+      "Energy Forecast",
+      "Efficiency Recommendations",
+      "Classroom Comparison",
+      "Reports",
+      "Model Performance",
+      "Settings"
+    ],
+    "menu_count": 12,
+    "entry": "streamlit run app.py"
+  },
+  {
+    "folder": "10_FoodWise",
+    "menus": [
+      "Food Operations Dashboard",
+      "Daily Menu",
+      "Sales and Consumption",
+      "Food Waste Tracker",
+      "Demand Forecast",
+      "Inventory Management",
+      "Menu Analytics",
+      "Waste Reduction",
+      "Trends",
+      "Reports",
+      "Model Performance",
+      "Settings"
+    ],
+    "menu_count": 12,
+    "entry": "streamlit run app.py"
+  },
+  {
+    "folder": "11_LibraryLens",
+    "menus": [
+      "Library Dashboard",
+      "Book Catalogue",
+      "Advanced Search",
+      "Book Details",
+      "AI Recommendations",
+      "Subject Explorer",
+      "Reading Analytics",
+      "Catalogue Management",
+      "Availability Management",
+      "Reports",
+      "Model Performance",
+      "Settings"
+    ],
+    "menu_count": 12,
+    "entry": "streamlit run app.py"
+  },
+  {
+    "folder": "12_AquaClass",
+    "menus": [
+      "Water Dashboard",
+      "Building Explorer",
+      "Consumption Monitoring",
+      "Floor-wise Analysis",
+      "Water Usage Map",
+      "Leakage Alerts",
+      "Consumption Trends",
+      "Anomaly Detection",
+      "Conservation Recommendations",
+      "Reports",
+      "Model Performance",
+      "Settings"
+    ],
+    "menu_count": 12,
+    "entry": "streamlit run app.py"
+  },
+  {
+    "folder": "13_BinSmart",
+    "menus": [
+      "Vision Dashboard",
+      "Image Classification",
+      "Image Upload",
+      "Classification Results",
+      "Waste Category Explorer",
+      "Model Confidence",
+      "Batch Image Analysis",
+      "Model Evaluation",
+      "Dataset Explorer",
+      "Reports",
+      "Model Settings",
+      "About"
+    ],
+    "menu_count": 12,
+    "entry": "streamlit run app.py"
+  },
+  {
+    "folder": "14_PlantPal",
+    "menus": [
+      "Plant Health Dashboard",
+      "Upload Plant Image",
+      "AI Disease Detection",
+      "Plant Identification",
+      "Disease Library",
+      "Treatment and Care Guidance",
+      "Image History",
+      "Model Evaluation",
+      "Dataset Explorer",
+      "Reports",
+      "Model Settings",
+      "About"
+    ],
+    "menu_count": 12,
+    "entry": "streamlit run app.py"
+  },
+  {
+    "folder": "15_DustWatch",
+    "menus": [
+      "Dust Overview",
+      "Road Dust Map",
+      "Image-Based Dust Assessment",
+      "Road Condition Analysis",
+      "Observation Records",
+      "Area Comparison",
+      "Weather Relationship",
+      "Dust Hotspots",
+      "Trend Analysis",
+      "Reports",
+      "Model Performance",
+      "Settings"
+    ],
+    "menu_count": 12,
+    "entry": "streamlit run app.py"
+  },
+  {
+    "folder": "16_ShopSmart",
+    "menus": [
+      "Retail Dashboard",
+      "Product Catalogue",
+      "Sales Analytics",
+      "Inventory Management",
+      "Demand Forecast",
+      "Stock Alerts",
+      "Product Performance",
+      "Seasonal Trends",
+      "Store Comparison",
+      "Reports",
+      "Model Performance",
+      "Settings"
+    ],
+    "menu_count": 12,
+    "entry": "streamlit run app.py"
+  },
+  {
+    "folder": "17_ParkPulse",
+    "menus": [
+      "Parks Dashboard",
+      "Park Explorer",
+      "Interactive Park Map",
+      "Facilities and Amenities",
+      "Accessibility Analysis",
+      "Usage Observations",
+      "Green Space Distribution",
+      "Area Comparison",
+      "Park Recommendations",
+      "Reports",
+      "Data Quality",
+      "Settings"
+    ],
+    "menu_count": 12,
+    "entry": "streamlit run app.py"
+  },
+  {
+    "folder": "18_CivicVoice",
+    "menus": [
+      "Civic Intelligence Dashboard",
+      "Submit Observation",
+      "Complaint Explorer",
+      "AI Categorisation",
+      "Sentiment Analysis",
+      "Issue Trends",
+      "Civic Issue Map",
+      "Area Comparison",
+      "Priority Analysis",
+      "Reports",
+      "Model Performance",
+      "Settings"
+    ],
+    "menu_count": 12,
+    "entry": "streamlit run app.py"
+  }
+]

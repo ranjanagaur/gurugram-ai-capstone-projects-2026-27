@@ -1,0 +1,151 @@
+{
+  "title": "RainRoute",
+  "mark": "RR",
+  "icon": "\u25ce",
+  "kicker": "Rainfall intelligence",
+  "tagline": "Daily rainfall for Gurugram sampling zones, with IMD rainfall bands. Waterlogging is recorded only by observation.",
+  "colors": {
+    "base": "dark",
+    "bg": "#061525",
+    "panel": "#0c2944",
+    "ink": "#e6f4ff",
+    "muted": "#9ec5e8",
+    "accent": "#22d3ee",
+    "on_accent": "#042028",
+    "warn": "#38bdf8",
+    "line": "#164e73"
+  },
+  "banner": "Rainfall is reanalysis from the Open-Meteo historical weather API, not an IMD station extract. Waterlogging incidents are not in this file.",
+  "primary_file": "data/processed/daily_rainfall.csv",
+  "date_col": "date",
+  "zone_col": "zone",
+  "lat_col": "latitude",
+  "lon_col": "longitude",
+  "map_value": "precipitation_sum",
+  "popup_cols": [
+    "zone",
+    "date",
+    "precipitation_sum",
+    "imd_category"
+  ],
+  "search_cols": [
+    "zone",
+    "imd_category"
+  ],
+  "insight_kind": "rain",
+  "model_file": "models/next_day_rain.joblib",
+  "predict_title": "Next-day rainfall amount",
+  "predict_label": "Predicted precipitation (mm)",
+  "kpi_measures": [
+    [
+      "precipitation_sum",
+      "Mean daily precipitation (mm)",
+      2
+    ],
+    [
+      "rain_sum",
+      "Mean daily rain (mm)",
+      2
+    ]
+  ],
+  "charts": [
+    {
+      "type": "line",
+      "x": "date",
+      "y": "precipitation_sum",
+      "color": "zone",
+      "title": "Daily precipitation by sampling zone"
+    },
+    {
+      "type": "bar_count",
+      "x": "imd_category",
+      "y": "precipitation_sum",
+      "title": "Zone-days by IMD rainfall band"
+    },
+    {
+      "type": "bar_mean",
+      "x": "zone",
+      "y": "precipitation_sum",
+      "title": "Mean daily precipitation by zone"
+    }
+  ],
+  "form_fields": [
+    {
+      "name": "date",
+      "label": "Date",
+      "kind": "date"
+    },
+    {
+      "name": "location_name",
+      "label": "Place",
+      "kind": "text"
+    },
+    {
+      "name": "zone",
+      "label": "Sampling zone",
+      "kind": "text"
+    },
+    {
+      "name": "latitude",
+      "label": "Latitude, if verified",
+      "kind": "text"
+    },
+    {
+      "name": "longitude",
+      "label": "Longitude, if verified",
+      "kind": "text"
+    },
+    {
+      "name": "rainfall_mm_observed",
+      "label": "Rain gauge reading if you have one (mm)",
+      "kind": "text"
+    },
+    {
+      "name": "waterlogging_observed",
+      "label": "Did you see standing water?",
+      "kind": "select",
+      "options": [
+        "yes",
+        "no",
+        "not sure"
+      ]
+    },
+    {
+      "name": "depth_description",
+      "label": "Depth in your own words",
+      "kind": "text"
+    },
+    {
+      "name": "drainage_issue",
+      "label": "Drainage note",
+      "kind": "text"
+    }
+  ],
+  "students": [
+    "Kabir Pandya \u2014 XII C",
+    "Kaushar \u2014 XII A",
+    "Shubham \u2014 XII A",
+    "Diya Sharma \u2014 XII A",
+    "Alia Pandey \u2014 XII A"
+  ],
+  "empty_message": "Rainfall file not found.",
+  "quality_note": "IMD 24-hour bands used as a rule: no rain, very light (0.1\u20132.4 mm), light (2.5\u201315.5), moderate (15.6\u201364.4), heavy (64.5\u2013115.5), very heavy (115.6\u2013204.4), extremely heavy (204.5 mm and above). This rule is not a trained flood model.",
+  "about": [
+    {
+      "heading": "Problem",
+      "body": "Waterlogging in Gurugram is local. A city rainfall total does not say which underpass held water. This project keeps those two questions separate."
+    },
+    {
+      "heading": "Rainfall data",
+      "body": "Daily precipitation, rain, temperature and wind were requested for each geocoded sampling zone from the Open-Meteo archive for 1 January 2023 through 20 November 2026. Spatial differences in a reanalysis can be small. Do not rank sectors as flood-prone from a millimetre of difference."
+    },
+    {
+      "heading": "Model",
+      "body": "The machine-learning model predicts the next day's precipitation. It is compared with a persistence baseline that says tomorrow's rain equals today's. If persistence has the lower test error, the application says so."
+    },
+    {
+      "heading": "Incidents",
+      "body": "There is no incident dot on the map until the group saves a waterlogging observation with a verified coordinate."
+    }
+  ]
+}

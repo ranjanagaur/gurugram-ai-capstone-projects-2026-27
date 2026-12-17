@@ -1,0 +1,122 @@
+{
+  "title": "CivicVoice",
+  "mark": "CV",
+  "icon": "\u270e",
+  "kicker": "Local complaint log",
+  "tagline": "Classify a complaint with visible keywords. Nothing is sent to an authority.",
+  "colors": {
+    "base": "light",
+    "bg": "#f4f7fb",
+    "panel": "#ffffff",
+    "ink": "#0f172a",
+    "muted": "#0369a1",
+    "accent": "#0f2744",
+    "on_accent": "#e0f2fe",
+    "warn": "#ea580c",
+    "line": "#dbe4ee"
+  },
+  "banner": "Saving a complaint here does not file it with MCG, GMDA or any government portal.",
+  "primary_file": "data/collected/observations.csv",
+  "date_col": "date",
+  "zone_col": "zone",
+  "lat_col": "latitude",
+  "lon_col": "longitude",
+  "search_cols": [
+    "locality",
+    "category",
+    "complaint_text"
+  ],
+  "insight_kind": "collected",
+  "kpi_measures": [],
+  "charts": [
+    {
+      "type": "bar_count",
+      "x": "category",
+      "y": "locality",
+      "title": "Saved complaints by the category you selected"
+    }
+  ],
+  "no_model_message": "A text model was not trained. No public, licence-clear corpus of Gurugram complaint sentences was available. The keyword check is a transparent baseline: it lists the words that matched. It is not a measured accuracy.",
+  "form_fields": [
+    {
+      "name": "date",
+      "label": "Date",
+      "kind": "date"
+    },
+    {
+      "name": "locality",
+      "label": "Locality",
+      "kind": "text"
+    },
+    {
+      "name": "zone",
+      "label": "Sampling zone",
+      "kind": "text"
+    },
+    {
+      "name": "latitude",
+      "label": "Latitude, if verified",
+      "kind": "text"
+    },
+    {
+      "name": "longitude",
+      "label": "Longitude, if verified",
+      "kind": "text"
+    },
+    {
+      "name": "category",
+      "label": "Category you choose",
+      "kind": "select",
+      "options": [
+        "waste",
+        "water",
+        "road",
+        "drainage",
+        "streetlight",
+        "park",
+        "other"
+      ]
+    },
+    {
+      "name": "complaint_text",
+      "label": "What happened, without names or phone numbers",
+      "kind": "text"
+    },
+    {
+      "name": "status",
+      "label": "Status in this school log",
+      "kind": "select",
+      "options": [
+        "noted",
+        "being discussed",
+        "closed in this log"
+      ]
+    }
+  ],
+  "collect_help": "This log is for the project. It does not notify the municipal corporation.",
+  "students": [
+    "Aditya Thakur \u2014 XII F",
+    "Pranav Chopra \u2014 XII F",
+    "Pratham Dahiya \u2014 XII F"
+  ],
+  "empty_message": "No complaints have been entered.",
+  "quality_note": "The map plots only rows with coordinates the writer supplied. A locality name alone is not given a guessed pin.",
+  "about": [
+    {
+      "heading": "Problem",
+      "body": "Civic complaints repeat. A school can study the wording and the categories it collects. It cannot claim that a municipality received them."
+    },
+    {
+      "heading": "Keyword baseline",
+      "body": "The checker looks for a small listed vocabulary for waste, water, roads, drainage, lights and parks, and it shows the matching words. If nothing matches, the text stays unclassified. There is no accuracy figure because the sentences were not a labeled test set."
+    },
+    {
+      "heading": "A future model",
+      "body": "When the group has at least a few dozen of its own labeled sentences, TF-IDF with Naive Bayes can be trained and tested on held-out sentences from that same log. Until then the model page stays empty of scores."
+    },
+    {
+      "heading": "Privacy",
+      "body": "Do not store names, phone numbers or photographs of residents."
+    }
+  ]
+}

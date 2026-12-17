@@ -1,0 +1,3 @@
+service_id,monday,tuesday,wednesday,thursday,friday,saturday,sunday,start_date,end_date
+MS,1,1,1,1,1,1,0,20261101,20271101
+WK,1,1,1,1,1,1,1,20261101,20271101

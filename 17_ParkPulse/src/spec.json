@@ -1,0 +1,131 @@
+{
+  "title": "ParkPulse",
+  "mark": "PK",
+  "icon": "\ud83c\udf33",
+  "kicker": "Public park directory",
+  "tagline": "Named and unnamed parks and gardens from OpenStreetMap. Visitor numbers start at zero until observed.",
+  "colors": {
+    "base": "light",
+    "bg": "#f3faf4",
+    "panel": "#ffffff",
+    "ink": "#14532d",
+    "muted": "#3b82f6",
+    "accent": "#15803d",
+    "on_accent": "#f0fdf4",
+    "warn": "#1d4ed8",
+    "line": "#d1fae5"
+  },
+  "banner": "Park points are polygon centres. Area, visitor counts and facility condition were not in this extract. Visits are entered after a real count.",
+  "primary_file": "data/processed/parks.csv",
+  "zone_col": "zone",
+  "lat_col": "latitude",
+  "lon_col": "longitude",
+  "map_value": "area_m2",
+  "popup_cols": [
+    "name",
+    "green_class",
+    "area_m2",
+    "zone"
+  ],
+  "search_cols": [
+    "name",
+    "zone"
+  ],
+  "insight_kind": "parks",
+  "kpi_measures": [
+    [
+      "area_m2",
+      "Mean park polygon (m\u00b2)",
+      0
+    ]
+  ],
+  "charts": [
+    {
+      "type": "bar_count",
+      "x": "zone",
+      "y": "area_m2",
+      "title": "Park and garden polygons by sampling zone"
+    },
+    {
+      "type": "bar_mean",
+      "x": "zone",
+      "y": "area_m2",
+      "title": "Mean polygon area by zone"
+    }
+  ],
+  "no_model_message": "Usage was not predicted. A model of morning versus evening crowds needs the visit log. Clustering parks by area would only restate the area column.",
+  "form_fields": [
+    {
+      "name": "date",
+      "label": "Date",
+      "kind": "date"
+    },
+    {
+      "name": "time_of_day",
+      "label": "Time of day",
+      "kind": "select",
+      "options": [
+        "morning",
+        "afternoon",
+        "evening"
+      ]
+    },
+    {
+      "name": "park_name",
+      "label": "Park",
+      "kind": "text"
+    },
+    {
+      "name": "weekday_or_weekend",
+      "label": "Day type",
+      "kind": "select",
+      "options": [
+        "weekday",
+        "weekend"
+      ]
+    },
+    {
+      "name": "visitor_count",
+      "label": "People you counted",
+      "kind": "number"
+    },
+    {
+      "name": "facility_note",
+      "label": "Facilities you checked",
+      "kind": "text"
+    },
+    {
+      "name": "maintenance_note",
+      "label": "Maintenance note",
+      "kind": "text"
+    }
+  ],
+  "collect_help": "Count people present during a short stated visit. Do not invent a daily footfall.",
+  "students": [
+    "Tvisha Kalra \u2014 XII E",
+    "Bhavya Chauhan \u2014 XII E",
+    "Advay Agha \u2014 XII E",
+    "Mahi \u2014 XII A",
+    "Vivek \u2014 XII A"
+  ],
+  "empty_message": "Park extract not found.",
+  "quality_note": "Rows are leisure=park or leisure=garden polygons from the green-space extract. A garden inside a campus may be included because the map says so. Check the name before calling it a public park.",
+  "about": [
+    {
+      "heading": "Problem",
+      "body": "Gurugram's parks differ in size, access and upkeep. A directory is useful only if it does not invent how many people came."
+    },
+    {
+      "heading": "Directory",
+      "body": "Polygons tagged as park or garden were taken from the OpenStreetMap extract and stored as centre points. Area was not calculated. The sampling zone is the nearest geocoded centre."
+    },
+    {
+      "heading": "Visits",
+      "body": "Morning, evening, weekday and weekend comparisons appear after visits are saved. Until then the comparison is not shown."
+    },
+    {
+      "heading": "Access",
+      "body": "A park on the map may still be hard to enter. Access notes belong in the visit form, not in a guessed score."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+sku,product,category,stock,reorder_at,price,season,data_origin,dataset_label
+NB-01,Notebook,Stationery,40,15,45,Term start,sample_inventory_not_a_gurugram_shop,Sample inventory exercise. Not a Gurugram shop stock count.
+PN-02,Pen,Stationery,12,20,10,All year,sample_inventory_not_a_gurugram_shop,Sample inventory exercise. Not a Gurugram shop stock count.
+WB-03,Water bottle,Daily,8,10,180,Summer,sample_inventory_not_a_gurugram_shop,Sample inventory exercise. Not a Gurugram shop stock count.
+UM-04,Umbrella,Seasonal,6,5,250,Monsoon,sample_inventory_not_a_gurugram_shop,Sample inventory exercise. Not a Gurugram shop stock count.
+SC-05,Geometry box,Stationery,22,8,120,Term start,sample_inventory_not_a_gurugram_shop,Sample inventory exercise. Not a Gurugram shop stock count.
+JK-06,Jacket,Apparel,4,6,900,Winter,sample_inventory_not_a_gurugram_shop,Sample inventory exercise. Not a Gurugram shop stock count.

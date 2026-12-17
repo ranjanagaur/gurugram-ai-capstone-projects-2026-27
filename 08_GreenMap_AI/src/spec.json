@@ -1,0 +1,141 @@
+{
+  "title": "GreenMap AI",
+  "mark": "GM",
+  "icon": "\u2767",
+  "kicker": "Mapped green space",
+  "tagline": "Parks, grass, forest and woodland polygons from OpenStreetMap. Not a satellite NDVI product.",
+  "colors": {
+    "base": "light",
+    "bg": "#f7f3ea",
+    "panel": "#fffdf8",
+    "ink": "#243024",
+    "muted": "#6b705c",
+    "accent": "#3f6b3a",
+    "on_accent": "#f3f7ef",
+    "warn": "#8c5a3c",
+    "line": "#e4dccb"
+  },
+  "banner": "Each point is the centre of an OpenStreetMap polygon. Area was not calculated, and this is not NDVI or a green-cover percentage.",
+  "primary_file": "data/processed/green_spaces.csv",
+  "zone_col": "zone",
+  "lat_col": "latitude",
+  "lon_col": "longitude",
+  "map_value": "area_m2",
+  "popup_cols": [
+    "name",
+    "green_class",
+    "area_m2",
+    "zone"
+  ],
+  "search_cols": [
+    "name",
+    "green_class",
+    "zone"
+  ],
+  "insight_kind": "green",
+  "kpi_measures": [
+    [
+      "area_m2",
+      "Mean polygon area (m\u00b2)",
+      0
+    ]
+  ],
+  "charts": [
+    {
+      "type": "bar_mean",
+      "x": "zone",
+      "y": "area_m2",
+      "title": "Mean mapped polygon area by sampling zone"
+    },
+    {
+      "type": "bar_count",
+      "x": "green_class",
+      "y": "area_m2",
+      "title": "Polygons by green class"
+    }
+  ],
+  "no_model_message": "A predictive model of green cover was not trained. Twelve zone totals are too few for a reliable regression, and NDVI was not downloaded.",
+  "form_fields": [
+    {
+      "name": "date",
+      "label": "Date",
+      "kind": "date"
+    },
+    {
+      "name": "location_name",
+      "label": "Place",
+      "kind": "text"
+    },
+    {
+      "name": "zone",
+      "label": "Sampling zone",
+      "kind": "text"
+    },
+    {
+      "name": "latitude",
+      "label": "Latitude, if verified",
+      "kind": "text"
+    },
+    {
+      "name": "longitude",
+      "label": "Longitude, if verified",
+      "kind": "text"
+    },
+    {
+      "name": "vegetation_type",
+      "label": "What you saw",
+      "kind": "select",
+      "options": [
+        "trees",
+        "shrubs",
+        "grass",
+        "potted plants",
+        "bare ground",
+        "other"
+      ]
+    },
+    {
+      "name": "condition",
+      "label": "Condition in your words",
+      "kind": "select",
+      "options": [
+        "maintained",
+        "dry",
+        "overgrown",
+        "recently planted",
+        "not sure"
+      ]
+    },
+    {
+      "name": "notes",
+      "label": "Notes",
+      "kind": "text"
+    }
+  ],
+  "students": [
+    "Jagrit Mehra \u2014 XII C",
+    "Hardik Yadav \u2014 XII C",
+    "Hardik Jindal \u2014 XII C",
+    "Dhruv Yadav \u2014 XII C"
+  ],
+  "empty_message": "Green-space extract not found.",
+  "quality_note": "Rows are centre points of mapped ways, not full polygons, so area is blank. The zone is the nearest sampling centre. A park that crosses several sectors is not split.",
+  "about": [
+    {
+      "heading": "Problem",
+      "body": "Students need a way to compare access to green space without pretending a satellite index was computed."
+    },
+    {
+      "heading": "Data",
+      "body": "Ways tagged leisure=park, leisure=garden, landuse=forest, landuse=grass or natural=wood were requested in four bounding boxes covering Gurugram, Manesar, Pataudi, Farrukhnagar and Sohna. Relations that are not ways may be missing."
+    },
+    {
+      "heading": "NDVI",
+      "body": "NASA Earthdata / AppEEARS was not queried because it needs an Earthdata login. The gap is recorded rather than filled with a made-up index."
+    },
+    {
+      "heading": "Use",
+      "body": "Compare counts of mapped centres. Area was not calculated from this extract. Add field notes for places the map does not show. Do not publish a city green-cover percentage."
+    }
+  ]
+}

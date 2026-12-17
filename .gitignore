@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+credentials.json
+secrets.json
+
+# Test / type / IDE caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.idea/
+.vscode/
+*.swp
+
+# OS / Office temp
+.DS_Store
+Thumbs.db
+~$*
+*.tmp
+
+# Local tool download cache (raw sources already live under each project's data/)
+tools/cache/
+
+# Streamlit / local runtime
+.streamlit/secrets.toml

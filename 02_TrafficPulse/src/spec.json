@@ -1,0 +1,133 @@
+{
+  "title": "TrafficPulse",
+  "mark": "TP",
+  "icon": "\u25a3",
+  "kicker": "Road inventory",
+  "tagline": "Major OpenStreetMap roads in Gurugram. Vehicle counts are entered by students, not estimated.",
+  "colors": {
+    "base": "dark",
+    "bg": "#121417",
+    "panel": "#1c2430",
+    "ink": "#e8eef8",
+    "muted": "#a9b6c9",
+    "accent": "#3d8bfd",
+    "on_accent": "#041225",
+    "warn": "#f5c400",
+    "line": "#2a3544"
+  },
+  "banner": "No GMDA, ITMS or CCTV feed is connected. Congestion is not estimated from the road map.",
+  "primary_file": "data/processed/major_roads.csv",
+  "zone_col": "zone",
+  "lat_col": "latitude",
+  "lon_col": "longitude",
+  "popup_cols": [
+    "name",
+    "highway",
+    "lanes",
+    "maxspeed",
+    "zone"
+  ],
+  "search_cols": [
+    "name",
+    "highway",
+    "zone"
+  ],
+  "insight_kind": "roads",
+  "kpi_measures": [],
+  "charts": [
+    {
+      "type": "bar_count",
+      "x": "highway",
+      "y": "latitude",
+      "title": "Major road ways by highway class"
+    },
+    {
+      "type": "bar_count",
+      "x": "zone",
+      "y": "latitude",
+      "title": "Major road ways by nearest sampling zone"
+    }
+  ],
+  "no_model_message": "A traffic-volume model was not trained. The OpenStreetMap extract has road class, names and centre points, not vehicle counts. Save counts with the observation form, then train only on those rows.",
+  "form_fields": [
+    {
+      "name": "date",
+      "label": "Date",
+      "kind": "date"
+    },
+    {
+      "name": "time",
+      "label": "Time (for example 08:15)",
+      "kind": "text"
+    },
+    {
+      "name": "location_name",
+      "label": "Place observed",
+      "kind": "text"
+    },
+    {
+      "name": "zone",
+      "label": "Sampling zone",
+      "kind": "text"
+    },
+    {
+      "name": "latitude",
+      "label": "Latitude, if you verified it",
+      "kind": "text"
+    },
+    {
+      "name": "longitude",
+      "label": "Longitude, if you verified it",
+      "kind": "text"
+    },
+    {
+      "name": "vehicle_count",
+      "label": "Vehicles counted in the interval",
+      "kind": "number"
+    },
+    {
+      "name": "vehicle_category",
+      "label": "Main vehicle category you counted",
+      "kind": "select",
+      "options": [
+        "mixed",
+        "two wheeler",
+        "car",
+        "bus",
+        "truck",
+        "three wheeler"
+      ]
+    },
+    {
+      "name": "notes",
+      "label": "Interval length and method",
+      "kind": "text"
+    }
+  ],
+  "collect_help": "Count vehicles for a stated interval and write that interval in the notes. Do not copy a number from a map.",
+  "students": [
+    "Ashman \u2014 XII C",
+    "Rishabh Ranjan \u2014 XII C",
+    "Kush Kaushik \u2014 XII C"
+  ],
+  "empty_message": "Major-road file not found.",
+  "quality_note": "Each row is one OpenStreetMap way of motorway, trunk, primary, secondary or tertiary class, represented by its centre point. It is not a traffic count.",
+  "about": [
+    {
+      "heading": "Problem",
+      "body": "Students can see queues at Sohna Road, Golf Course Road or Manesar, but a school project cannot claim access to restricted traffic cameras."
+    },
+    {
+      "heading": "What this application uses",
+      "body": "OpenStreetMap ways in those highway classes were downloaded through the Overpass API. Each way is stored once, with its name, class, lanes and maxspeed where the map has those tags, and the centre coordinate returned by Overpass."
+    },
+    {
+      "heading": "Counts",
+      "body": "The observation form stores a count only after someone enters it. Until that file has real rows, TrafficPulse is a road inventory and a data-collection tool."
+    },
+    {
+      "heading": "Ethics",
+      "body": "Do not photograph number plates or people. Do not describe this map as live traffic."
+    }
+  ]
+}

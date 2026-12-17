@@ -1,0 +1,1 @@
+Open-Meteo carbon_monoxide median was 606.0. Values were divided by 1000 to convert micrograms per cubic metre to milligrams per cubic metre before the CPCB CO sub-index.

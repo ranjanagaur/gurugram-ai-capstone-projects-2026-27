@@ -1,0 +1,13 @@
+zone,geocode_query,display_name,latitude,longitude,osm_type,osm_id,geocode_licence,geocoded_on
+Old Gurugram,"Sadar Bazar, Gurugram, Haryana, India","Sadar Bazar, Shivaji Nagar, Sector 11A, Gurugram, Haryana, 122001, India",28.4608629,77.0292838,way,25528091,"OpenStreetMap / ODbL, via Nominatim",2026-11-27
+Central Gurugram,"Sector 14, Gurugram, Haryana, India","Sector 14, Gurugram, Haryana, 122001, India",28.473784,77.0471827,node,312920687,"OpenStreetMap / ODbL, via Nominatim",2026-11-27
+Golf Course Road corridor,"DLF Phase 1, Gurugram, Haryana, India","DLF Phase 1, Sector 28, Gurugram, Haryana, 122002, India",28.4765171,77.090194,node,2719341968,"OpenStreetMap / ODbL, via Nominatim",2026-11-27
+Golf Course Extension Road corridor,"Sector 66, Gurugram, Haryana, India","Sector 66, Gurugram, Haryana, 122101, India",28.3974292,77.0538823,node,2735984448,"OpenStreetMap / ODbL, via Nominatim",2026-11-27
+Sohna Road,"Badshahpur, Gurugram, Haryana, India","Badshahpur, Gurugram, Haryana, 122101, India",28.3932757,77.0484201,node,789442314,"OpenStreetMap / ODbL, via Nominatim",2026-11-27
+Southern Gurugram,"Sector 49, Gurugram, Haryana, India","Sector 49, Gurugram, Haryana, 122018, India",28.4128851,77.0498362,relation,3606794,"OpenStreetMap / ODbL, via Nominatim",2026-11-27
+New Gurugram,"Sector 84, Gurugram, Haryana, India","Sector 92, Bhangrola, Gurugram, Haryana, 122505, India",28.4089049,76.9155232,relation,3613076,"OpenStreetMap / ODbL, via Nominatim",2026-11-27
+Dwarka Expressway corridor,"Sector 109, Gurugram, Haryana, India","Sector 109, Gurugram, Haryana, India",28.5109205,77.0065956,relation,3593235,"OpenStreetMap / ODbL, via Nominatim",2026-11-27
+Manesar and industrial areas,"Manesar, Gurugram, Haryana, India","Manesar, Gurugram, Haryana, India",28.3247096,76.9263787,relation,10398246,"OpenStreetMap / ODbL, via Nominatim",2026-11-27
+Pataudi,"Pataudi, Gurugram, Haryana, India","Pataudi, Gurugram, Haryana, India",28.3014799,76.7500701,relation,10398248,"OpenStreetMap / ODbL, via Nominatim",2026-11-27
+Farrukhnagar,"Farrukhnagar, Gurugram, Haryana, India","Farrukhnagar, SH15A, Farrukhnagar, Gurugram, Haryana, 122506, India",28.467225,76.8253658,node,3735985541,"OpenStreetMap / ODbL, via Nominatim",2026-11-27
+Sohna and surrounding areas,"Sohna, Gurugram, Haryana, India","Sohna, Gurugram, Haryana, 122102, India",28.3241636,77.0848644,relation,10398245,"OpenStreetMap / ODbL, via Nominatim",2026-11-27

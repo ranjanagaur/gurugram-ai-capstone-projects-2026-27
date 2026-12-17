@@ -1,0 +1,55 @@
+{
+  "selected_model": "Linear regression",
+  "selection_rule": "Lowest validation MAE. Linear regression is kept when its validation MAE is within 2 percent of the best model.",
+  "validation_comparison": [
+    {
+      "model": "Linear regression",
+      "val_mae": 38.09916737538552,
+      "val_rmse": 60.78138506217531,
+      "val_r2": 0.27034591116832096
+    },
+    {
+      "model": "Random forest",
+      "val_mae": 39.9446464203665,
+      "val_rmse": 64.71250614918884,
+      "val_r2": 0.17291094409600327
+    },
+    {
+      "model": "Gradient boosting",
+      "val_mae": 40.334461784823816,
+      "val_rmse": 64.58185163124449,
+      "val_r2": 0.17624735737458475
+    },
+    {
+      "model": "Historical mean baseline",
+      "val_mae": 50.45653484138494,
+      "val_rmse": 71.36347433763135,
+      "val_r2": -0.005837462309066899
+    }
+  ],
+  "test_mae": 35.38668590231077,
+  "test_rmse": 55.82969103695264,
+  "test_r2": 0.4034405212200878,
+  "baseline_test_mae": 49.93116939913775,
+  "baseline_test_rmse": 72.29481627263817,
+  "baseline_test_r2": -0.0003169283755948271,
+  "train_rows": 2302,
+  "validation_rows": 493,
+  "test_rows": 494,
+  "features": [
+    "Appliances",
+    "T_out",
+    "RH_out",
+    "Windspeed",
+    "hour",
+    "dow"
+  ],
+  "target": "appliances_next",
+  "seed": 42,
+  "training_date": "2026-11-27",
+  "evaluation_domain": "uci_appliances_energy_prediction_belgium",
+  "task": "Next-hour appliance energy regression on a public reference house",
+  "split": "Time split. Train before 2016-04-16 15:00:00, validation until 2016-05-07 04:00:00, test after 2016-05-07 04:00:00.",
+  "limitation": "These metrics describe one house in Stambruges, Belgium (UCI Appliances Energy Prediction). They are not classroom measurements and must not be quoted as DPS Sushant Lok results.",
+  "trained": true
+}

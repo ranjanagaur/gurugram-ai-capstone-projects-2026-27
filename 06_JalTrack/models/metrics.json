@@ -1,0 +1,54 @@
+{
+  "selected_model": "Linear regression",
+  "selection_rule": "Lowest validation MAE. Linear regression is kept when its validation MAE is within 2 percent of the best model.",
+  "validation_comparison": [
+    {
+      "model": "Linear regression",
+      "val_mae": 1.3983004660000322,
+      "val_rmse": 2.6170928546351555,
+      "val_r2": 0.9287059767456481
+    },
+    {
+      "model": "Random forest",
+      "val_mae": 1.746573731590093,
+      "val_rmse": 2.9262958551691343,
+      "val_r2": 0.9108643728747674
+    },
+    {
+      "model": "Gradient boosting",
+      "val_mae": 1.9463316233512193,
+      "val_rmse": 3.4862279451044635,
+      "val_r2": 0.873489544431874
+    },
+    {
+      "model": "Historical mean baseline",
+      "val_mae": 9.818148228774985,
+      "val_rmse": 11.804270721117042,
+      "val_r2": -0.45041800489871875
+    }
+  ],
+  "test_mae": 4.19480576263246,
+  "test_rmse": 12.094360852872471,
+  "test_r2": 0.3229597993722497,
+  "baseline_test_mae": 11.938790867438067,
+  "baseline_test_rmse": 16.970615889692713,
+  "baseline_test_r2": -0.33304195935052294,
+  "train_rows": 652,
+  "validation_rows": 155,
+  "test_rows": 158,
+  "features": [
+    "level_previous",
+    "year_num",
+    "latitude",
+    "longitude",
+    "zone"
+  ],
+  "target": "water_level_m",
+  "seed": 42,
+  "training_date": "2026-11-27",
+  "evaluation_domain": "real_held_out_records",
+  "task": "Groundwater level regression",
+  "split": "Time split after creating a previous-level feature. Train before 2016-01-05 06:00:00, validation until 2019-05-20 06:00:00, later records held out.",
+  "limitation": "The level is the value reported by CGWB in the downloaded column. The unit follows that source file. This is not a municipal water-supply duration model. Supply hours were not in the CGWB file.",
+  "trained": true
+}

@@ -1,0 +1,146 @@
+{
+  "title": "DustWatch",
+  "mark": "DW",
+  "icon": "\u25ab",
+  "kicker": "Construction context",
+  "tagline": "Mapped construction land use, kept separate from air-quality measurements.",
+  "colors": {
+    "base": "light",
+    "bg": "#f6f1e8",
+    "panel": "#fffdf8",
+    "ink": "#3f3a34",
+    "muted": "#78716c",
+    "accent": "#b45309",
+    "on_accent": "#fffbeb",
+    "warn": "#44403c",
+    "line": "#e7dccb"
+  },
+  "banner": "DustWatch does not load PM2.5, PM10 or AQI. Construction polygons are context, not a dust reading.",
+  "primary_file": "data/processed/construction_sites.csv",
+  "zone_col": "zone",
+  "lat_col": "latitude",
+  "lon_col": "longitude",
+  "popup_cols": [
+    "name",
+    "landuse",
+    "construction",
+    "zone"
+  ],
+  "search_cols": [
+    "name",
+    "zone",
+    "construction"
+  ],
+  "insight_kind": "dust",
+  "kpi_measures": [],
+  "charts": [
+    {
+      "type": "bar_count",
+      "x": "zone",
+      "y": "latitude",
+      "title": "Mapped construction features by sampling zone"
+    }
+  ],
+  "no_model_message": "Visible dust severity was not predicted. There is no inspected dataset of Gurugram road-dust scores. AirScope's particulate model is a different project and is not reused here.",
+  "form_fields": [
+    {
+      "name": "date",
+      "label": "Date",
+      "kind": "date"
+    },
+    {
+      "name": "location_name",
+      "label": "Road",
+      "kind": "text"
+    },
+    {
+      "name": "zone",
+      "label": "Sampling zone",
+      "kind": "text"
+    },
+    {
+      "name": "latitude",
+      "label": "Latitude, if verified",
+      "kind": "text"
+    },
+    {
+      "name": "longitude",
+      "label": "Longitude, if verified",
+      "kind": "text"
+    },
+    {
+      "name": "dust_severity",
+      "label": "Visible dust",
+      "kind": "select",
+      "options": [
+        "low",
+        "moderate",
+        "high",
+        "not sure"
+      ]
+    },
+    {
+      "name": "road_cleanliness",
+      "label": "Road surface",
+      "kind": "select",
+      "options": [
+        "swept",
+        "dusty",
+        "muddy",
+        "debris",
+        "not sure"
+      ]
+    },
+    {
+      "name": "construction_nearby",
+      "label": "Construction within sight",
+      "kind": "select",
+      "options": [
+        "yes",
+        "no",
+        "not sure"
+      ]
+    },
+    {
+      "name": "cleaning_recorded",
+      "label": "Cleaning seen",
+      "kind": "select",
+      "options": [
+        "yes",
+        "no",
+        "not sure"
+      ]
+    },
+    {
+      "name": "notes",
+      "label": "Notes",
+      "kind": "text"
+    }
+  ],
+  "students": [
+    "Sadhna Guha \u2014 XII D",
+    "Harshita Sharma \u2014 XII D",
+    "Kritika Sinha \u2014 XII D",
+    "Sachi Manchanda \u2014 XII F"
+  ],
+  "empty_message": "Construction extract not found.",
+  "quality_note": "Features are OpenStreetMap ways tagged landuse=construction or with a construction key, stored as centre points. A construction site can be dusty or not. The tag does not say which.",
+  "about": [
+    {
+      "heading": "Problem",
+      "body": "Road dust is visible on the carriageway. Ambient PM2.5 at a model grid point is a different measurement, already studied in AirScope."
+    },
+    {
+      "heading": "Map",
+      "body": "The map shows construction land use from OpenStreetMap so the group can plan where to look. It is not a dust heatmap."
+    },
+    {
+      "heading": "Observations",
+      "body": "Severity, cleanliness, nearby construction and whether cleaning was seen are entered after a visit."
+    },
+    {
+      "heading": "Limit",
+      "body": "Do not convert a construction count into a health warning. Health statements about particulate pollution belong with monitored concentrations, which this file does not contain."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+item,unit,stock,reorder_at,data_origin,dataset_label
+Rice,kg,18,10,sample_canteen_not_school_sales,Sample canteen exercise. These are not school canteen sales.
+Atta,kg,8,12,sample_canteen_not_school_sales,Sample canteen exercise. These are not school canteen sales.
+Paneer,kg,4,3,sample_canteen_not_school_sales,Sample canteen exercise. These are not school canteen sales.
+Fruit,kg,6,4,sample_canteen_not_school_sales,Sample canteen exercise. These are not school canteen sales.
+Oil,litre,5,4,sample_canteen_not_school_sales,Sample canteen exercise. These are not school canteen sales.
+Pulses,kg,14,8,sample_canteen_not_school_sales,Sample canteen exercise. These are not school canteen sales.

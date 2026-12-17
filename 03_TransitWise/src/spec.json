@@ -1,0 +1,127 @@
+{
+  "title": "TransitWise",
+  "mark": "TW",
+  "icon": "\u25cd",
+  "kicker": "Public transport supply",
+  "tagline": "Gurugram Metropolitan City Bus routes and stops from a community GTFS build.",
+  "colors": {
+    "base": "light",
+    "bg": "#f4f8fb",
+    "panel": "#ffffff",
+    "ink": "#102a43",
+    "muted": "#627d98",
+    "accent": "#0f766e",
+    "on_accent": "#f0fdfa",
+    "warn": "#b45309",
+    "line": "#d9e2ec"
+  },
+  "banner": "Scheduled trips are not passenger counts. The GTFS file is an unofficial reconstruction from Chalo's public scheduler, packaged by reclaim.city. It is not an official GMCBL open-data release.",
+  "primary_file": "data/processed/stops.csv",
+  "zone_col": "zone",
+  "lat_col": "latitude",
+  "lon_col": "longitude",
+  "map_value": "trips",
+  "popup_cols": [
+    "stop_name",
+    "trips",
+    "routes_serving",
+    "zone"
+  ],
+  "search_cols": [
+    "stop_name",
+    "zone"
+  ],
+  "insight_kind": "transit",
+  "model_file": "models/stop_service.joblib",
+  "predict_title": "Scheduled service at a location",
+  "predict_label": "Estimated scheduled trips",
+  "kpi_measures": [
+    [
+      "trips",
+      "Mean trips per stop",
+      1
+    ],
+    [
+      "routes_serving",
+      "Mean routes per stop",
+      2
+    ]
+  ],
+  "charts": [
+    {
+      "type": "bar_mean",
+      "x": "zone",
+      "y": "trips",
+      "title": "Mean scheduled trips by sampling zone"
+    },
+    {
+      "type": "hist",
+      "x": "zone",
+      "y": "trips",
+      "title": "Distribution of scheduled trips per stop"
+    }
+  ],
+  "form_fields": [
+    {
+      "name": "date",
+      "label": "Date",
+      "kind": "date"
+    },
+    {
+      "name": "time",
+      "label": "Time",
+      "kind": "text"
+    },
+    {
+      "name": "stop_name",
+      "label": "Stop",
+      "kind": "text"
+    },
+    {
+      "name": "route_name",
+      "label": "Route",
+      "kind": "text"
+    },
+    {
+      "name": "boardings_observed",
+      "label": "People boarding during your observation",
+      "kind": "number"
+    },
+    {
+      "name": "alightings_observed",
+      "label": "People alighting",
+      "kind": "number"
+    },
+    {
+      "name": "notes",
+      "label": "How long you watched",
+      "kind": "text"
+    }
+  ],
+  "students": [
+    "Rohan Makarwa \u2014 XII C",
+    "Aksharan Vibgyor \u2014 XII C",
+    "Aaradhya Dabas \u2014 XII C",
+    "Daksh Puri \u2014 XII C"
+  ],
+  "empty_message": "GTFS stop file not found.",
+  "quality_note": "Trip totals count distinct trip_id values in stop_times joined to trips. Times between stops in the source feed are interpolated. Do not treat them as surveyed running times.",
+  "about": [
+    {
+      "heading": "Problem",
+      "body": "A city bus network can look dense on one corridor and thin on another. Ridership is not published as an open stop-level table, so this project studies scheduled supply and leaves demand for a count the group actually makes."
+    },
+    {
+      "heading": "Source",
+      "body": "The static feed lists Gurugram Metropolitan City Bus Ltd, with routes, stops, trips and stop times. reclaim.city built it in November 2026 from Chalo's public scheduler. The licence field in that catalogue is empty. Use it for study, with attribution, and do not present it as a GMDA product."
+    },
+    {
+      "heading": "Model",
+      "body": "A regression model estimates scheduled trips from latitude, longitude and sampling zone. Entire zones were held out for testing. A poor geographic score means the timetable is not a smooth function of location. It still does not estimate how many people board."
+    },
+    {
+      "heading": "Live data",
+      "body": "A status document from the community realtime mirror may load on the Live Status page. If it does not, the page says that live data is unavailable and the map remains the static timetable."
+    }
+  ]
+}

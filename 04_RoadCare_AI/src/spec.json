@@ -1,0 +1,129 @@
+{
+  "title": "RoadCare AI",
+  "mark": "RC",
+  "icon": "\u25c6",
+  "kicker": "Road image measurements",
+  "tagline": "Measure a road photograph. Defect labels are saved only when the group assigns them.",
+  "colors": {
+    "base": "dark",
+    "bg": "#1a1c1f",
+    "panel": "#2a241c",
+    "ink": "#f6f1e7",
+    "muted": "#c8bba6",
+    "accent": "#f97316",
+    "on_accent": "#1a0d04",
+    "warn": "#facc15",
+    "line": "#3f382e"
+  },
+  "banner": "Sharpness and edge measurements are not a pothole detector. No labeled road-image set was available to train one.",
+  "primary_file": "data/collected/observations.csv",
+  "date_col": "date",
+  "zone_col": "zone",
+  "lat_col": "latitude",
+  "lon_col": "longitude",
+  "search_cols": [
+    "location_name",
+    "defect_type",
+    "zone"
+  ],
+  "insight_kind": "collected",
+  "kpi_measures": [],
+  "charts": [
+    {
+      "type": "bar_count",
+      "x": "defect_type",
+      "y": "latitude",
+      "title": "Saved records by defect label"
+    }
+  ],
+  "vision_warning": "This laboratory measures blur, edges and colour. It does not draw a box around a pothole and it does not assign severity unless you type a label yourself.",
+  "no_model_message": "No road-damage model is saved. Public datasets such as RDD are large and were not downloaded into this project. Train only after the group has labeled its own photographs.",
+  "form_fields": [
+    {
+      "name": "date",
+      "label": "Date",
+      "kind": "date"
+    },
+    {
+      "name": "location_name",
+      "label": "Road or junction",
+      "kind": "text"
+    },
+    {
+      "name": "zone",
+      "label": "Sampling zone",
+      "kind": "text"
+    },
+    {
+      "name": "latitude",
+      "label": "Latitude, if verified",
+      "kind": "text"
+    },
+    {
+      "name": "longitude",
+      "label": "Longitude, if verified",
+      "kind": "text"
+    },
+    {
+      "name": "defect_type",
+      "label": "What you saw",
+      "kind": "select",
+      "options": [
+        "pothole",
+        "crack",
+        "broken edge",
+        "patch",
+        "no defect visible",
+        "not sure"
+      ]
+    },
+    {
+      "name": "severity",
+      "label": "Your severity note",
+      "kind": "select",
+      "options": [
+        "not graded",
+        "low",
+        "moderate",
+        "high"
+      ]
+    },
+    {
+      "name": "image_file",
+      "label": "Image file name",
+      "kind": "text"
+    },
+    {
+      "name": "notes",
+      "label": "Notes",
+      "kind": "text"
+    }
+  ],
+  "students": [
+    "Neev Saini \u2014 XII C",
+    "Ayesha Malik \u2014 XII C",
+    "Kunsh Kapoor \u2014 XII C",
+    "Anish Agarwal \u2014 XII C",
+    "Saarthak Magoo \u2014 XII C"
+  ],
+  "empty_message": "No road observations have been saved yet. Use the laboratory and the observation form.",
+  "quality_note": "Saved rows are student observations. They are not a city-wide road audit.",
+  "about": [
+    {
+      "heading": "Problem",
+      "body": "Potholes and broken edges are a daily complaint in Gurugram, but an honest school model needs photographs that the group has labeled."
+    },
+    {
+      "heading": "What the laboratory does",
+      "body": "An uploaded image is decoded with OpenCV. The page reports Laplacian variance (a sharpness measure), the share of Canny edge pixels, and the mean colour. Those numbers describe the file."
+    },
+    {
+      "heading": "What it does not do",
+      "body": "It does not claim a detection accuracy. A labeled training folder was not assembled from a dataset whose licence and contents had been inspected image by image."
+    },
+    {
+      "heading": "Next collection",
+      "body": "Photograph the road surface, not people or plates. Record the place only with coordinates you have checked. Keep the label you assign separate from any future model score."
+    }
+  ]
+}

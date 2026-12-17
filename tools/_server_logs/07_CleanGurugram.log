@@ -1,0 +1,7 @@
+
+  You can now view your Streamlit app in your browser.
+
+  URL: http://127.0.0.1:8707
+
+C:\Users\Ranjana Gaur\AppData\Roaming\Python\Python311\site-packages\folium\raster_layers.py:129: UserWarning: CartoDB tiles now require an API key. Please provide one to continue using the tiles. You can request the key at https://carto.com/basemaps/apikey/.
+  tiles = tiles.build_url(fill_subdomain=False, scale_factor="{r}")  # type: ignore

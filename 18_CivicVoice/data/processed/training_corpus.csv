@@ -1,0 +1,57 @@
+text,category,data_origin
+garbage pile beside the market lane,waste,authored_training_example
+trash bags left outside the bin,waste,authored_training_example
+litter around the bus stop,waste,authored_training_example
+overflowing dustbin near the school gate,waste,authored_training_example
+kachra collected on the corner,waste,authored_training_example
+dry leaves and plastic mixed in the heap,waste,authored_training_example
+waste not lifted since Monday,waste,authored_training_example
+open dump behind the shops,waste,authored_training_example
+no water in the tap since morning,water,authored_training_example
+supply came late and the tank is empty,water,authored_training_example
+pipeline leak outside the house,water,authored_training_example
+tanker did not arrive today,water,authored_training_example
+low pressure on the second floor,water,authored_training_example
+sewage smell from the water line,water,authored_training_example
+dirty water from the kitchen tap,water,authored_training_example
+supply interruption without a notice,water,authored_training_example
+deep pothole on the main road,road,authored_training_example
+broken footpath tiles near the crossing,road,authored_training_example
+road surface is cracked after the rain,road,authored_training_example
+signal not working at the junction,road,authored_training_example
+speed breaker is damaged,road,authored_training_example
+street edge has fallen away,road,authored_training_example
+patch on the road has opened again,road,authored_training_example
+uneven road near the school,road,authored_training_example
+drain is blocked and water is standing,drainage,authored_training_example
+waterlogging at the underpass,drainage,authored_training_example
+gutter overflow after a short shower,drainage,authored_training_example
+rainwater not draining from the lane,drainage,authored_training_example
+flooded stretch outside the colony gate,drainage,authored_training_example
+manhole cover missing on the drain,drainage,authored_training_example
+storm drain full of plastic,drainage,authored_training_example
+road flooded though the rain has stopped,drainage,authored_training_example
+streetlight is off on the whole lane,streetlight,authored_training_example
+lamp flickers and then goes dark,streetlight,authored_training_example
+no light near the park gate,streetlight,authored_training_example
+pole light broken after the wind,streetlight,authored_training_example
+dark stretch between two crossings,streetlight,authored_training_example
+street lamp hanging loose,streetlight,authored_training_example
+light stays on in the day and off at night,streetlight,authored_training_example
+several lamps out in this sector,streetlight,authored_training_example
+park gate is locked during the evening,park,authored_training_example
+broken bench in the neighbourhood garden,park,authored_training_example
+playground equipment is damaged,park,authored_training_example
+trees in the park need pruning,park,authored_training_example
+garden path is uneven,park,authored_training_example
+park toilet is closed,park,authored_training_example
+no drinking water point in the park,park,authored_training_example
+grass in the public garden is overgrown,park,authored_training_example
+stray dogs near the market,other,authored_training_example
+noise from a generator at night,other,authored_training_example
+encroachment on the footpath,other,authored_training_example
+stray cattle on the road,other,authored_training_example
+construction debris left on the lane,other,authored_training_example
+public toilet is unusable,other,authored_training_example
+signboard has fallen on the pavement,other,authored_training_example
+illegal parking blocking the gate,other,authored_training_example

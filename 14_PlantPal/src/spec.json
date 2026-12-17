@@ -1,0 +1,91 @@
+{
+  "title": "PlantPal",
+  "mark": "PP",
+  "icon": "\u2740",
+  "kicker": "Plant image measurements",
+  "tagline": "Look at a leaf photograph with the limits of the method written on the page.",
+  "colors": {
+    "base": "light",
+    "bg": "#f6f7f2",
+    "panel": "#fffcf5",
+    "ink": "#1f2a1f",
+    "muted": "#4d7c0f",
+    "accent": "#3f6212",
+    "on_accent": "#f7fee7",
+    "warn": "#854d0e",
+    "line": "#e4ecd4"
+  },
+  "banner": "An image measurement is not a disease diagnosis. Do not apply a chemical because of this page.",
+  "primary_file": "data/collected/observations.csv",
+  "search_cols": [
+    "plant_name",
+    "health_category"
+  ],
+  "insight_kind": "collected",
+  "kpi_measures": [],
+  "charts": [
+    {
+      "type": "bar_count",
+      "x": "health_category",
+      "y": "notes",
+      "title": "Labels saved by the group"
+    }
+  ],
+  "vision_warning": "This page does not name a disease. PlantVillage-style models need their own labeled test set before a class percentage is meaningful, and even then a field photograph can fool them.",
+  "no_model_message": "No plant-disease weights are saved in this project. A pretrained network was not downloaded, so none is described as fine-tuned or as trained from scratch.",
+  "form_fields": [
+    {
+      "name": "image_file",
+      "label": "File name",
+      "kind": "text"
+    },
+    {
+      "name": "plant_name",
+      "label": "Plant, if you know it",
+      "kind": "text"
+    },
+    {
+      "name": "health_category",
+      "label": "What you observe",
+      "kind": "select",
+      "options": [
+        "looks healthy",
+        "spots",
+        "yellowing",
+        "wilting",
+        "pest damage",
+        "not sure"
+      ]
+    },
+    {
+      "name": "notes",
+      "label": "Care note you want to remember",
+      "kind": "text"
+    }
+  ],
+  "students": [
+    "Roohan Sharma \u2014 XII B",
+    "Shreyas Kaul \u2014 XII B",
+    "Shubh Bareja \u2014 XII B"
+  ],
+  "empty_message": "No plant notes have been saved.",
+  "quality_note": "Labels are the group's own words. They are not a laboratory confirmation.",
+  "about": [
+    {
+      "heading": "Problem",
+      "body": "Garden and school plants show spots and yellowing that students want to understand. A phone photograph does not replace a diagnosis."
+    },
+    {
+      "heading": "What you can trust today",
+      "body": "The file opened, and the page can describe sharpness and colour. That shows the image pipeline works."
+    },
+    {
+      "heading": "What you cannot trust today",
+      "body": "Any disease name, any spray recommendation, or any accuracy percentage. Those require a labeled dataset, a held-out test, and a clear statement of the plant species the model has seen."
+    },
+    {
+      "heading": "Care",
+      "body": "If a plant is part of a study, record the species only when someone who knows it has confirmed it. Do not invent a Latin name."
+    }
+  ]
+}

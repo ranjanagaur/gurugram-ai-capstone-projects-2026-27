@@ -1,0 +1,619 @@
+osm_type,osm_id,name,green_class,leisure,landuse,natural,amenity,recycling_type,construction,highway,lanes,maxspeed,surface,latitude,longitude,area_m2,source,zone,data_origin
+way,189047496,,park,park,,,,,,,,,,28.3727729,76.9204197,,OpenStreetMap Overpass,New Gurugram,openstreetmap
+way,189047498,,park,park,,,,,,,,,,28.3716587,76.9186813,,OpenStreetMap Overpass,New Gurugram,openstreetmap
+way,189047500,,park,park,,,,,,,,,,28.372896,76.9183912,,OpenStreetMap Overpass,New Gurugram,openstreetmap
+way,189050374,,park,park,,,,,,,,,,28.3646661,76.9498442,,OpenStreetMap Overpass,Manesar and industrial areas,openstreetmap
+way,189050375,,park,park,,,,,,,,,,28.3646722,76.9484607,,OpenStreetMap Overpass,Manesar and industrial areas,openstreetmap
+way,189050376,,park,park,,,,,,,,,,28.3632112,76.9478039,,OpenStreetMap Overpass,Manesar and industrial areas,openstreetmap
+way,189050377,,park,park,,,,,,,,,,28.3665633,76.9484865,,OpenStreetMap Overpass,Manesar and industrial areas,openstreetmap
+way,189050378,,park,park,,,,,,,,,,28.3665363,76.9498602,,OpenStreetMap Overpass,Manesar and industrial areas,openstreetmap
+way,189050379,,park,park,,,,,,,,,,28.3634445,76.9432937,,OpenStreetMap Overpass,Manesar and industrial areas,openstreetmap
+way,272211029,,park,park,,,,,,,,,,28.3678535,76.9463047,,OpenStreetMap Overpass,Manesar and industrial areas,openstreetmap
+way,272403956,,park,park,,,,,,,,,,28.376133,76.9007354,,OpenStreetMap Overpass,New Gurugram,openstreetmap
+way,272522250,,park,park,,,,,,,,,,28.3640516,76.9364371,,OpenStreetMap Overpass,Manesar and industrial areas,openstreetmap
+way,272539540,,park,park,,,,,,,,,,28.3787552,76.8888832,,OpenStreetMap Overpass,New Gurugram,openstreetmap
+way,272539541,,park,park,,,,,,,,,,28.3768516,76.8888576,,OpenStreetMap Overpass,New Gurugram,openstreetmap
+way,314606450,,park,park,,,,,,,,,,28.2069021,76.80995,,OpenStreetMap Overpass,Pataudi,openstreetmap
+way,314606451,,park,park,,,,,,,,,,28.2073291,76.8130321,,OpenStreetMap Overpass,Pataudi,openstreetmap
+way,314613828,,park,park,,,,,,,,,,28.2115998,76.8011403,,OpenStreetMap Overpass,Pataudi,openstreetmap
+way,314613829,,park,park,,,,,,,,,,28.2109525,76.80113,,OpenStreetMap Overpass,Pataudi,openstreetmap
+way,314613830,,park,park,,,,,,,,,,28.2160839,76.7998898,,OpenStreetMap Overpass,Pataudi,openstreetmap
+way,314613831,,park,park,,,,,,,,,,28.2108999,76.8023005,,OpenStreetMap Overpass,Pataudi,openstreetmap
+way,314613832,,park,park,,,,,,,,,,28.2118197,76.8023382,,OpenStreetMap Overpass,Pataudi,openstreetmap
+way,314619855,,park,park,,,,,,,,,,28.2084158,76.7902737,,OpenStreetMap Overpass,Pataudi,openstreetmap
+way,321278646,,park,park,,,,,,,,,,28.204167,76.8433612,,OpenStreetMap Overpass,Pataudi,openstreetmap
+way,401251826,,park,park,,,,,,,,,,28.3443776,76.9424771,,OpenStreetMap Overpass,Manesar and industrial areas,openstreetmap
+way,1082525975,,park,park,,,,,,,,,,28.2879397,76.8573554,,OpenStreetMap Overpass,Manesar and industrial areas,openstreetmap
+way,1157843976,Green Zone,park,park,,,,,,,,,,28.2006083,76.7776751,,OpenStreetMap Overpass,Pataudi,openstreetmap
+way,1227687509,,park,park,,,,,,,,,,28.3671254,76.9491682,,OpenStreetMap Overpass,Manesar and industrial areas,openstreetmap
+way,1227687512,,park,park,,,,,,,,,,28.3674957,76.9483525,,OpenStreetMap Overpass,Manesar and industrial areas,openstreetmap
+way,1227687513,,park,park,,,,,,,,,,28.3660978,76.9477894,,OpenStreetMap Overpass,Manesar and industrial areas,openstreetmap
+way,1298616320,,park,park,,,,,,,,,,28.3992552,76.9147977,,OpenStreetMap Overpass,New Gurugram,openstreetmap
+way,1299461620,,park,park,,,,,,,,,,28.2492207,76.8158928,,OpenStreetMap Overpass,Pataudi,openstreetmap
+way,1360363323,,park,park,,,,,,,,,,28.3335004,76.8811546,,OpenStreetMap Overpass,Manesar and industrial areas,openstreetmap
+way,1360363555,,park,park,,,,,,,,,,28.3333229,76.8837598,,OpenStreetMap Overpass,Manesar and industrial areas,openstreetmap
+way,152844645,,garden,garden,,,,,,,,,,28.3675473,76.8904446,,OpenStreetMap Overpass,New Gurugram,openstreetmap
+way,426762197,Gaushala - PedalYatri,park,park,,,,,,,,,,28.3986244,77.109884,,OpenStreetMap Overpass,Golf Course Extension Road corridor,openstreetmap
+way,469563648,,park,park,,,,,,,,,,28.266409,77.0647533,,OpenStreetMap Overpass,Sohna and surrounding areas,openstreetmap
+way,592323494,,park,park,,,,,,,,,,28.399564,77.052149,,OpenStreetMap Overpass,Golf Course Extension Road corridor,openstreetmap
+way,795879635,,park,park,,,,,,,,,,28.2152395,77.0605975,,OpenStreetMap Overpass,Sohna and surrounding areas,openstreetmap
+way,1227687510,,park,park,,,,,,,,,,28.3670629,76.9505159,,OpenStreetMap Overpass,Manesar and industrial areas,openstreetmap
+way,1227687511,,park,park,,,,,,,,,,28.3655383,76.9505855,,OpenStreetMap Overpass,Manesar and industrial areas,openstreetmap
+way,1247506035,King's Park,park,park,recreation_ground,,,,,,,,,28.3860342,77.0642276,,OpenStreetMap Overpass,Golf Course Extension Road corridor,openstreetmap
+way,1247511524,Queen's Park,park,park,recreation_ground,,,,,,,,,28.3851891,77.0638596,,OpenStreetMap Overpass,Golf Course Extension Road corridor,openstreetmap
+way,1247513931,,park,park,recreation_ground,,,,,,,,,28.3858131,77.0610598,,OpenStreetMap Overpass,Golf Course Extension Road corridor,openstreetmap
+way,1247545901,O3 Park,park,park,recreation_ground,,,,,,,,,28.3865251,77.0591003,,OpenStreetMap Overpass,Golf Course Extension Road corridor,openstreetmap
+way,1247545902,,park,park,,,,,,,,,,28.3869496,77.0585027,,OpenStreetMap Overpass,Golf Course Extension Road corridor,openstreetmap
+way,1247545903,Tranquile Groove,park,park,,,,,,,,,,28.3849618,77.0585594,,OpenStreetMap Overpass,Sohna Road,openstreetmap
+way,1247545904,,park,park,,,,,,,,,,28.3832491,77.0585075,,OpenStreetMap Overpass,Sohna Road,openstreetmap
+way,1247545905,Hyde Park,park,park,recreation_ground,,,,,,,,,28.382419,77.0592238,,OpenStreetMap Overpass,Sohna Road,openstreetmap
+way,1247545906,Eco Grove Park,park,park,recreation_ground,,,,,,,,,28.3823961,77.0635242,,OpenStreetMap Overpass,Golf Course Extension Road corridor,openstreetmap
+way,1247550805,H2O Park,park,park,recreation_ground,,,,,,,,,28.3872564,77.0604155,,OpenStreetMap Overpass,Golf Course Extension Road corridor,openstreetmap
+way,1247550806,O2 Park,park,park,recreation_ground,,,,,,,,,28.3878699,77.0586433,,OpenStreetMap Overpass,Golf Course Extension Road corridor,openstreetmap
+way,1247552530,,park,park,,,,,,,,,,28.3904106,77.0574489,,OpenStreetMap Overpass,Golf Course Extension Road corridor,openstreetmap
+way,1247552531,,park,park,,,,,,,,,,28.3905095,77.0582496,,OpenStreetMap Overpass,Golf Course Extension Road corridor,openstreetmap
+way,1247552532,,park,park,,,,,,,,,,28.3897192,77.0580302,,OpenStreetMap Overpass,Golf Course Extension Road corridor,openstreetmap
+way,1247552533,,park,park,,,,,,,,,,28.3872202,77.0638148,,OpenStreetMap Overpass,Golf Course Extension Road corridor,openstreetmap
+way,1247552535,,park,park,,,,,,,,,,28.3865239,77.0637893,,OpenStreetMap Overpass,Golf Course Extension Road corridor,openstreetmap
+way,1521272162,,park,park,,,,,,,,,,28.3573257,77.076994,,OpenStreetMap Overpass,Sohna and surrounding areas,openstreetmap
+way,1551937598,,park,park,,,,,,,,,,28.3793632,77.0605812,,OpenStreetMap Overpass,Sohna Road,openstreetmap
+way,1298616319,,park,park,,,,,,,,,,28.4029406,76.9103345,,OpenStreetMap Overpass,New Gurugram,openstreetmap
+way,23505316,,park,park,,,,,,,,,,28.4944482,77.0985008,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,24501701,Leisure Valley Park,park,park,,,,,,,,,,28.4691967,77.0660875,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,24530530,,park,park,,,,,,,,,,28.4191093,77.0443208,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,24530533,,park,park,,,,,,,,,,28.4194338,77.0436252,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,24530535,,park,park,,,,,,,,,,28.4198292,77.0429486,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,24636425,,park,park,,,,,,,,,,28.4556252,77.0523543,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,24636515,,park,park,,,,,,,,,,28.4181434,77.0583095,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,24636531,,park,park,,,,,,,,,,28.4161655,77.0443357,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,24636550,,park,park,,,,,,,,,,28.4166261,77.0436582,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,24636553,,park,park,,,,,,,,,,28.4171823,77.0532676,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,24636558,,park,park,,,,,,,,,,28.4168947,77.0522839,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,24636575,,park,park,,,,,,,,,,28.4488297,77.0377639,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,24636576,,park,park,,,,,,,,,,28.4512284,77.0401675,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,24636578,,park,park,,,,,,,,,,28.4553131,77.0439894,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,24636579,,park,park,,,,,,,,,,28.4591943,77.0461635,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,24636597,HUDA Garden,park,park,,,,,,,,,,28.4747832,77.0532713,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,24636676,,park,park,,,,,,,,,,28.4772716,77.0555801,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,24636700,,park,park,,,,,,,,,,28.4747356,77.0549847,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,24636726,,park,park,,,,,,,,,,28.4807361,77.0664736,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,24636733,,park,park,,,,,,,,,,28.479056,77.0686049,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,24636744,,park,park,,,,,,,,,,28.476234,77.0651655,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,24636745,,park,park,,,,,,,,,,28.4764922,77.0658735,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,24636783,,park,park,,,,,,,,,,28.4770227,77.0475335,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,24636817,,park,park,,,,,,,,,,28.4715042,77.0451619,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,24636830,,park,park,,,,,,,,,,28.4748461,77.0470014,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,24672087,,park,park,,,,,,,,,,28.4580051,77.0842619,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,24672091,,park,park,,,,,,,,,,28.455426,77.0860579,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,24672094,,park,park,,,,,,,,,,28.4560167,77.0761681,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,24672095,Dhyaan Vatika,park,park,,,,,,,,,,28.4621628,77.075417,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,25657420,,park,park,,,,,,,,,,28.4193247,77.0555752,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,28845738,,park,park,grass,,,,,,,,,28.4189867,77.0538574,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,34940769,Sector 45 Community park,park,park,,,,,,,,,,28.442319,77.067409,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,34940770,,park,park,,,,,,,,,,28.4415927,77.0682456,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,35463239,Tau Devi Lal Park,park,park,,,,,,,,,,28.5021059,77.0568284,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,35538751,,park,park,,,,,,,,,,28.4547455,77.0321625,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,38170389,Vasant Vatika,park,park,,,,,,,,,,28.5343544,77.146301,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,42917634,,park,park,,,,,,,,,,28.4934042,77.105937,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,42917636,,park,park,,,,,,,,,,28.4938187,77.1076843,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,45098399,,park,park,,,,,,,,,,28.4179532,77.0470275,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,45098400,,park,park,,,,,,,,,,28.4183393,77.045745,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,45252709,,park,park,grass,,,,,,,,,28.4299539,77.0573011,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,45252710,,park,park,grass,,,,,,,,,28.4313718,77.0554473,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,45300932,,park,park,grass,,,,,,,,,28.4315685,77.0590404,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,45769060,,park,park,grass,,,,,,,,,28.4325138,77.0565304,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,45769378,Sector 46 Central Park,park,park,,,,,,,,,,28.4343974,77.0607294,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,45769386,,park,park,grass,,,,,,,,,28.4366758,77.0608989,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,61370308,Tau Devi Lal Bio-Diversity and Botonical Garden,park,park,,,,,,,,,,28.4327439,77.0931117,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,144068823,,park,park,,,,,,,,,,28.4445881,77.0353389,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,154343505,,park,park,,,,,,,,,,28.439009,77.0673908,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,168928794,,park,park,,,,,,,,,,28.4237311,77.0774905,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,189074966,,park,park,,,,,,,,,,28.4789009,77.0138602,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,189074970,,park,park,,,,,,,,,,28.471364,77.0083749,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,189074972,,park,park,,,,,,,,,,28.4755481,77.0067929,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,189074978,,park,park,,,,,,,,,,28.4719761,77.0056828,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,189074981,,park,park,,,,,,,,,,28.4724969,77.0124865,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,189074985,,park,park,,,,,,,,,,28.4771692,77.0064973,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,189075009,,park,park,,,,,,,,,,28.4778278,77.0097789,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,189075012,,park,park,,,,,,,,,,28.4750386,77.0159974,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,189075016,,park,park,,,,,,,,,,28.4744178,77.0039979,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,189075019,,park,park,,,,,,,,,,28.4769573,77.0122936,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,189075026,,park,park,,,,,,,,,,28.4758845,77.0039262,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,189075029,,park,park,,,,,,,,,,28.4728882,77.0049067,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,189075033,,park,park,,,,,,,,,,28.4728061,77.0145577,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,189088291,,park,park,,,,,,,,,,28.4713258,77.0020886,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,189088292,,park,park,,,,,,,,,,28.4725465,76.9995264,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,189108363,,park,park,,,,,,,,,,28.5032913,77.0440846,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,189108364,,park,park,,,,,,,,,,28.5056855,77.050821,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,189108365,Ticona Park,park,park,,,,,,,,,,28.5063432,77.0496458,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,189108367,,park,park,,,,,,,,,,28.5045201,77.0374492,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,189108368,,park,park,,,,,,,,,,28.5039803,77.0397483,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,189108369,,park,park,,,,,,,,,,28.5066644,77.0408908,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,189120073,,park,park,,,,,,,,,,28.5070919,77.0536365,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,189120074,,park,park,,,,,,,,,,28.5082509,77.0620529,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,189120075,,park,park,,,,,,,,,,28.5044578,77.0619889,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,189120077,,park,park,,,,,,,,,,28.5067943,77.0590064,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,189120078,,park,park,,,,,,,,,,28.5152772,77.042879,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,189120079,,park,park,,,,,,,,,,28.5066788,77.0620639,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,189120080,,park,park,,,,,,,,,,28.5137624,77.04747,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,189120082,,park,park,,,,,,,,,,28.5142277,77.0523463,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,189120083,,park,park,,,,,,,,,,28.5079418,77.067681,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,189120084,,park,park,,,,,,,,,,28.5110021,77.0445507,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,189120086,,park,park,,,,,,,,,,28.5090528,77.0497671,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,189120087,,park,park,,,,,,,,,,28.5041319,77.0601162,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,189120088,,park,park,,,,,,,,,,28.5040304,77.0642136,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,189120090,,park,park,,,,,,,,,,28.5153723,77.0477139,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,189120091,,park,park,,,,,,,,,,28.5123032,77.0451226,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,189120092,,park,park,,,,,,,,,,28.5071016,77.067696,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,189120094,,park,park,,,,,,,,,,28.5080014,77.051343,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,189120097,,park,park,,,,,,,,,,28.5032495,77.0587015,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,189450657,,park,park,,,,,,,,,,28.5577878,77.0558286,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,189450658,,park,park,,,,,,,,,,28.5597569,77.0602219,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,189450659,,park,park,,,,,,,,,,28.5580056,77.0585387,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,190041765,,park,park,,,,,,,,,,28.4482527,77.0044461,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,190041766,,park,park,,,,,,,,,,28.4417978,77.0038956,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,190041767,,park,park,,,,,,,,,,28.4470505,77.0027987,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,190041768,,park,park,,,,,,,,,,28.4457888,77.0027305,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,190041769,,park,park,,,,,,,,,,28.4448561,77.0074122,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,190041770,,park,park,,,,,,,,,,28.4474842,77.0016186,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,190041771,,park,park,,,,,,,,,,28.4487316,76.9987918,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,190041772,,park,park,,,,,,,,,,28.4476088,77.0064053,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,190041773,,park,park,,,,,,,,,,28.442515,77.0020845,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,190041774,,park,park,,,,,,,,,,28.4402974,77.0041448,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,190041775,,park,park,,,,,,,,,,28.4470646,77.0051005,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,190041776,,park,park,,,,,,,,,,28.4449928,77.0033628,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,190041777,,park,park,,,,,,,,,,28.4460504,77.0060706,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,190041778,,park,park,,,,,,,,,,28.4406481,77.0057667,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,190041779,,park,park,,,,,,,,,,28.4466972,77.0005793,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,190045085,,park,park,,,,,,,,,,28.4545086,77.0080843,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,190045086,,park,park,,,,,,,,,,28.4524937,76.9962826,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,190045087,,park,park,,,,,,,,,,28.4543332,77.0061434,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,190045088,,park,park,,,,,,,,,,28.4540277,76.9970133,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,190045092,,park,park,,,,,,,,,,28.4545159,77.0073909,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,190045093,,park,park,,,,,,,,,,28.453982,76.9955565,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,190244450,,park,park,,,,,,,,,,28.4322671,77.0432579,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,190244452,,park,park,,,,,,,,,,28.4336761,77.0437543,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,190244453,,park,park,,,,,,,,,,28.4345384,77.0420747,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,190293838,,park,park,,,,,,,,,,28.5351703,77.1496653,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,190293839,,park,park,,,,,,,,,,28.5335398,77.1473792,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,190293840,,park,park,,,,,,,,,,28.5330609,77.1481814,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,190293841,,park,park,,,,,,,,,,28.5316065,77.1490038,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,190293842,,park,park,,,,,,,,,,28.5335743,77.1496595,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,190323353,,park,park,,,,,,,,,,28.5304217,77.1554525,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,190323354,,park,park,,,,,,,,,,28.5315872,77.1567376,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,190323357,,park,park,,,,,,,,,,28.5277383,77.1557835,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,190333716,,park,park,,,,,,,,,,28.5240994,77.1576876,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,190342551,,park,park,,,,,,,,,,28.5235547,77.139414,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,190342552,,park,park,,,place_of_worship,,,,,,,28.5351884,77.1126433,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,191980136,,park,park,,,,,,,,,,28.5593361,77.1598311,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,266156904,,park,park,,,,,,,,,,28.4752341,77.0900382,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,266156907,,park,park,,,,,,,,,,28.4755925,77.0923852,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,266156908,,park,park,,,,,,,,,,28.4751035,77.0914818,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,266156912,,park,park,,,,,,,,,,28.4752145,77.0889735,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,266156913,,park,park,,,,,,,,,,28.4740516,77.0925827,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,266156914,,park,park,,,,,,,,,,28.4742627,77.0908419,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,266156915,,park,park,,,,,,,,,,28.473421,77.0927017,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,267003268,,park,park,,,,,,,,,,28.4994784,77.0984231,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,269649967,,park,park,grass,,,,,,,,,28.4159692,77.0682581,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,272612965,,park,park,,,,,,,,,,28.4456448,77.0927511,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,272612967,,park,park,,,,,,,,,,28.4375687,77.075287,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,272616513,,park,park,,,,,,,,,,28.4397015,77.0745247,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,272616514,,park,park,,,,,,,,,,28.4402412,77.0752667,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,272616515,,park,park,,,,,,,,,,28.4411286,77.0752456,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,272616517,,park,park,,,,,,,,,,28.4420172,77.0752131,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,272749561,,park,park,,,,,,,,,,28.4203987,77.0797616,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,272749571,,park,park,,,,,,,,,,28.4221445,77.0777966,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,273327656,,park,park,,,,,,,,,,28.4073437,77.0154081,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,273327657,,park,park,,,,,,,,,,28.4054801,77.0138525,,OpenStreetMap Overpass,Sohna Road,openstreetmap
+way,273327658,,park,park,,,,,,,,,,28.4074666,77.0177056,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,273327659,,park,park,,,,,,,,,,28.4055599,77.0149713,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,273327661,,park,park,,,,,,,,,,28.4094487,77.0150472,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,273327662,,park,park,,,,,,,,,,28.4078565,77.016734,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,273327664,,park,park,,,,,,,,,,28.4085744,77.0147036,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,273327665,,park,park,,,,,,,,,,28.4070363,77.0140597,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,273409239,,park,park,,,,,,,,,,28.510801,77.0328331,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,273409242,,park,park,,,,,,,,,,28.5218459,77.0451337,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,273409243,,park,park,,,,,,,,,,28.5089319,77.0293339,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,273409244,,park,park,,,,,,,,,,28.5224719,77.0420204,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,273409245,,park,park,,,,,,,,,,28.5069684,77.038067,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,273409246,,park,park,,,,,,,,,,28.5124959,77.038397,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,273409247,,park,park,,,,,,,,,,28.5197891,77.0408967,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,273409248,,park,park,,,,,,,,,,28.5125714,77.0325624,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,273409249,,park,park,,,,,,,,,,28.5220443,77.0420127,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,273409250,,park,park,,,,,,,,,,28.5121297,77.0421528,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,273409251,,park,park,,,,,,,,,,28.5218785,77.044084,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,273409252,,park,park,,,,,,,,,,28.511734,77.0323564,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,273409253,,park,park,,,,,,,,,,28.5138361,77.0344985,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,273409254,,park,park,,,,,,,,,,28.5060596,77.0343946,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,273409256,,park,park,,,,,,,,,,28.5080969,77.0358649,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,273409257,,park,park,,,,,,,,,,28.5230071,77.0429799,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,273409258,,park,park,,,,,,,,,,28.5214007,77.0460808,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,273409259,,park,park,,,,,,,,,,28.5136868,77.0337032,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,273409260,,park,park,,,,,,,,,,28.5044576,77.0285909,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,273409261,,park,park,,,,,,,,,,28.5207791,77.0412704,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,273409262,,park,park,,,,,,,,,,28.5127102,77.0426513,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,273409265,,park,park,,,,,,,,,,28.506302,77.0295784,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,273409266,,park,park,,,,,,,,,,28.5214595,77.0419437,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,273409267,,park,park,,,,,,,,,,28.5207499,77.0469351,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,273409268,,park,park,,,,,,,,,,28.5119327,77.0338092,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,273409269,,park,park,,,,,,,,,,28.510768,77.0378743,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,273409270,,park,park,,,,,,,,,,28.5065332,77.0352925,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,273409271,,park,park,,,,,,,,,,28.5061173,77.0371214,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,273409275,,park,park,,,,,,,,,,28.5243273,77.0423654,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,273409276,,park,park,,,,,,,,,,28.5219815,77.0400858,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,273409277,,park,park,,,,,,,,,,28.5053267,77.0328501,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,273409278,,park,park,,,,,,,,,,28.5046538,77.0296222,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,273409284,,park,park,,,,,,,,,,28.5060013,77.0319113,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,273409285,,park,park,,,,,,,,,,28.5144962,77.0344754,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,273409286,,park,park,,,,,,,,,,28.5108397,77.0304057,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,273409292,,park,park,,,,,,,,,,28.5069376,77.0285193,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,273409293,,park,park,,,,,,,,,,28.5107913,77.0354236,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,273409295,,park,park,,,,,,,,,,28.5150119,77.0339398,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,273409298,,park,park,,,,,,,,,,28.5178453,77.0411309,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,273417183,,park,park,,,,,,,,,,28.4996156,77.020823,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,279962772,,park,park,,,,,,,,,,28.5608306,77.0582959,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,280018227,,park,park,,,,,,,,,,28.5381613,77.1502397,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,282431807,,park,park,,,,,,,,,,28.4453624,77.0080176,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,297353904,Triangle Park,park,park,,,,,,,,,,28.4443401,77.0635857,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,297353910,Triangle Children Park,park,park,,,,,,,,,,28.4443271,77.0641678,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,297693704,"Central Park, Sector B, Pocket 7, Vasant Kunj",park,park,,,,,,,,,,28.5265462,77.1566699,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,297693706,"Children's Park, Sector B, Pocket 7",park,park,,,,,,,,,,28.5264559,77.15756,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,340400594,D 6 Park,park,park,,,,,,,,,,28.5260861,77.1467924,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,349910266,,park,park,,,,,,,,,,28.5052145,77.0468073,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,349910269,,park,park,,,,,,,,,,28.5047454,77.0473607,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,349910273,,park,park,,,,,,,,,,28.5062387,77.0473127,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,411357284,,park,park,,,,,,,,,,28.4454463,77.0728795,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,411357289,,park,park,,,,,,,,,,28.4445522,77.0732001,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,414178866,Candor Badminton Court And Park,park,park,,,,,,,,,,28.5106112,77.0721605,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,420275291,,park,park,,,,,,,,,,28.5052367,77.0579204,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,420981892,,park,park,grass,,,,,,,,,28.4586927,77.0414936,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,422805420,,park,park,,,,,,,,,,28.4432626,77.0704142,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,423057677,,park,park,grass,,,,,,,,,28.4365607,77.0623169,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,423061730,,park,park,,,,,,,,,,28.453838,77.0699673,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,423067661,,park,park,,,,,,,,,,28.4541413,77.0635836,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,423108017,,park,park,grass,,,,,,,,,28.4367693,77.0655819,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,423115180,N Block Central Park,park,park,,,,,,,,,,28.4263361,77.0619209,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,423116763,,park,park,grass,,,,,,,,,28.4352591,77.064072,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,423270301,,park,park,grass,,,,,,,,,28.4039292,77.0684054,,OpenStreetMap Overpass,Golf Course Extension Road corridor,openstreetmap
+way,423270304,,park,park,grass,,,,,,,,,28.4063313,77.0706366,,OpenStreetMap Overpass,Golf Course Extension Road corridor,openstreetmap
+way,423270305,,park,park,grass,,,,,,,,,28.4070315,77.0699688,,OpenStreetMap Overpass,Golf Course Extension Road corridor,openstreetmap
+way,423270308,,park,park,grass,,,,,,,,,28.4063377,77.0707399,,OpenStreetMap Overpass,Golf Course Extension Road corridor,openstreetmap
+way,423343434,,park,park,grass,,,,,,,,,28.4171561,77.0771438,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,423531272,,park,park,,,,,,,,,,28.4141609,77.0666314,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,423531273,,park,park,grass,,,,,,,,,28.4193012,77.063866,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,423531274,,park,park,grass,,,,,,,,,28.4183093,77.0608456,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,423531275,,park,park,grass,,,,,,,,,28.4152797,77.0659978,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,423531276,,park,park,grass,,,,,,,,,28.4166379,77.0651622,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,423531277,,park,park,grass,,,,,,,,,28.4120896,77.0651844,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,423531278,,park,park,grass,,,,,,,,,28.4180923,77.0641316,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,423531565,,park,park,grass,,,,,,,,,28.4118731,77.0631519,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,423594856,,park,park,grass,,,,,,,,,28.4544731,77.0413846,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,423594857,,park,park,grass,,,,,,,,,28.457123,77.0401093,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,423594858,,park,park,,,,,,,,,,28.4591121,77.0478375,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,423619136,,park,park,,,,,,,,,,28.4411982,77.0471876,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,423619154,,park,park,grass,,,,,,,,,28.4412991,77.0478883,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,423734334,,park,park,grass,,,,,,,,,28.4546087,77.0455677,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,423734335,Silver Jubilee Park,park,park,,,,,,,,,,28.4575953,77.0483509,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,423734336,,park,park,grass,,,,,,,,,28.4569329,77.0543685,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,423734337,,park,park,grass,,,,,,,,,28.4530711,77.0440335,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,423742697,,park,park,grass,,,,,,,,,28.4508342,77.0510759,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,442956526,,park,park,,,,,,,,,,28.4518896,77.0590603,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,442957603,,park,park,,,,,,,,,,28.4503006,77.0618478,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,442957604,,park,park,,,,,,,,,,28.4486123,77.0609802,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,442957606,,park,park,,,,,,,,,,28.453081,77.0649652,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,442969479,,park,park,,,,,,,,,,28.4650539,77.0866013,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,442969480,,park,park,,,,,,,,,,28.464806,77.0835853,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,469561029,,park,park,,,,,,,,,,28.4857142,77.1072942,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,469561030,,park,park,,,,,,,,,,28.4857096,77.107289,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,469561479,,park,park,,,,,,,,,,28.4844721,77.1073633,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,469561517,,park,park,,,,,,,,,,28.4846813,77.1072024,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,469561715,,park,park,,,,,,,,,,28.4843842,77.1070648,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,471501657,Malibu Town Tower 3-4 Park,park,park,,,,,,,,,,28.4230835,77.0399306,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,471501661,Imperia Towers Park,park,park,,,,,,,,,,28.4229993,77.0414895,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,471502959,Malibu Town Parks,park,park,,,,,,,,,,28.4209658,77.0425652,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,473960925,,park,park,,,,,,,,,,28.4620717,77.0427154,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,473960926,,park,park,,,,,,,,,,28.463406,77.0450716,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,473960927,,park,park,,,,,,,,,,28.4637545,77.0440645,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,473960928,,park,park,,,,,,,,,,28.4631292,77.0460628,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,473960929,,park,park,,,,,,,,,,28.4632484,77.0430256,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,473960930,,park,park,,,,,,,,,,28.4638747,77.0418677,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,473960931,,park,park,,,,,,,,,,28.4633063,77.0424076,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,482822215,RK Convent Park,park,park,,,,,,,,,,28.4912581,77.0947872,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,483520532,,park,park,,,,,,,,,,28.5170476,77.0446176,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,490407162,Herbal Garden,park,park,,,,,,,,,,28.5089738,77.088791,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,492728960,Huda Park,park,park,,,,,,,,,,28.4288235,77.0957191,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,492742442,Dussehra Ground,park,park,,,,,,,,,,28.4653455,77.0149421,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,492742443,Jitender Bahl Municipal Park,park,park,,,,,,,,,,28.4656266,77.0171431,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,502480491,,park,park,,,,,,,,,,28.421728,77.1069901,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,525918450,,park,park,,,,,,,,,,28.436643,77.1147826,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,525918451,,park,park,,,,,,,,,,28.4375275,77.1128099,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,525918452,,park,park,,,,,,,,,,28.4363942,77.1135528,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,525918453,,park,park,,,,,,,,,,28.43711,77.1110906,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,525918454,,park,park,,,,,,,,,,28.4367598,77.1094491,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,525918455,,park,park,,,,,,,,,,28.4340839,77.1107177,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,525922260,,park,park,,,,,,,,,,28.434819,77.1124339,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,544127170,Radha Krishna Park,park,park,,,,,,,,,,28.4556157,77.0487534,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,545162107,,park,park,,,,,,,,,,28.4047097,77.0436203,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,546519112,Royal Presidency Park,park,park,,,,,,,,,,28.4420411,77.0638215,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,546519114,"Sports Complex, Sector 45",park,park,,,,,,,,,,28.4413046,77.0656417,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,546520217,Park behind St. Angel's school,park,park,,,,,,,,,,28.4411732,77.0694313,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,546520572,,park,park,,,,,,,,,,28.4426148,77.070875,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,546520573,,park,park,,,,,,,,,,28.4401035,77.0714441,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,546520574,,park,park,,,,,,,,,,28.4395715,77.0655628,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,547679447,C-6 Vasant Kunj Park,park,park,,,,,,,,,,28.5370482,77.1467197,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,547679448,Central Park C-6,park,park,,,,,,,,,,28.5367425,77.1454071,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,547679449,Back Park C-6,park,park,,,,,,,,,,28.5362315,77.146288,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,557700825,Sector 52 Park,park,park,,,,,,,,,,28.4355837,77.088811,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,581309919,Karanvir Towers Park,park,park,,,,,,,,,,28.4352519,77.08955,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,581313140,Golden Crest park and green area,park,park,,,,,,,,,,28.4357155,77.0894684,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,581313412,Butterfly Park Gurgaon,park,park,,,,,,,,,,28.4364522,77.0919942,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,589014180,Central Park,park,park,Pink Town House,,,,,,,,,28.4944482,77.0985008,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,592315617,Palm Drive Gardens,park,park,,,,,,,,,,28.4016387,77.0525854,,OpenStreetMap Overpass,Golf Course Extension Road corridor,openstreetmap
+way,592316728,,park,park,,,,,,,,,,28.4030722,77.0511201,,OpenStreetMap Overpass,Golf Course Extension Road corridor,openstreetmap
+way,592721845,,park,park,,,,,,,,,,28.4923795,77.09267,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,615614840,Secctor 23 Maarket Park,park,park,,,,,,,,,,28.5108379,77.0507141,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,615615431,Community Park S2302,park,park,,,,,,,,,,28.5122073,77.0565774,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,625513669,Common Park,park,park,,,,,,,,,,28.4426206,77.0654235,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,629362237,,park,park,,,,,,,,,,28.424604,77.0348058,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,629413037,Nile's Central Park,park,park,,,,,,,,,,28.4101823,77.0502963,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,630236232,,park,park,,,,,,,,,,28.4136839,77.0457397,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,630236234,,park,park,,,,,,,,,,28.4156632,77.0461726,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,630421732,,park,park,,,,,,,,,,28.4129822,77.0479822,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,651388658,White Wood Central Park,park,park,,,,,,,,,,28.4264667,77.0494069,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,689295726,S Block Park,park,park,,,,,,,,,,28.4864731,77.1036275,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,692838409,Rose Garden,park,park,,,,,,,,,grass,28.4148525,77.0920604,,OpenStreetMap Overpass,Golf Course Extension Road corridor,openstreetmap
+way,692838411,Flower Park,park,park,,,,,,,,,grass,28.414286,77.0922374,,OpenStreetMap Overpass,Golf Course Extension Road corridor,openstreetmap
+way,738481365,,park,park,,,,,,,,,,28.4712276,76.9996612,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,738481366,,park,park,,,,,,,,,,28.4712276,76.9998235,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,738481367,,park,park,,,,,,,,,,28.4720078,76.9973655,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,742628572,samadhan hub park,park,park,,,,,,,,,,28.4552416,77.0892282,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,748812233,RWA Park,park,park,,,,,,,,,,28.4889864,77.0946493,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,754941764,Warizabad Ecorestoration Park,park,park,,,,,,,,,,28.4553289,77.0892076,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,754941765,Warizabad Ecorestoration Park,park,park,,,,,,,,,,28.4540738,77.0891527,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,758379945,Chaupal Chowk,park,park,,,,,,,,,,28.5454285,77.1295672,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,758582430,,park,park,,,,,,,,,,28.5473816,77.1312174,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,758583845,,park,park,,,,,,,,,,28.5427048,77.1268549,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,758748977,,park,park,,,,,,,,,,28.5425649,77.0507811,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,815248050,,park,park,,,,,,,,,,28.5500789,77.1595183,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,818968322,Chhati Mayia Ground,park,park,,,,,,,,,,28.4712762,77.1296105,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,818969083,Baba Mangaldas Park,park,park,,,,,,,,,,28.4717455,77.1292458,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,818970759,Aya Nagar Central Park,park,park,,,,,,,,,,28.4712404,77.1288752,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,818971505,Kids playing park,park,park,,,,,,,,,,28.4708241,77.1284697,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,818972303,Shiv mandir and park,park,park,,,,,,,,,,28.4714222,77.1298478,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,818981309,Lalit garden,park,park,,,,,,,,,,28.4714914,77.1316732,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,818981609,Local park,park,park,,,,,,,,,,28.4708003,77.1316567,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,818982446,J.M.D Garden,park,park,,,,,,,,,,28.4722176,77.1345737,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,843253867,,park,park,,,,,,,,,,28.4455067,77.064914,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,860021400,,park,park,,,,,,,,,,28.4612633,77.0574863,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,982039384,Gulab Park,park,park,,,,,,,,,,28.4551942,77.0815205,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,982729135,Childrens Park,park,park,,,,,,,,,,28.5243167,77.1488782,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1042625416,Kid's Park,park,park,,,,,,,,,,28.4989562,77.095214,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1076312325,Major Vinod Rana Park,park,park,,,,,,,,,,28.5113937,77.0268653,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,1076434964,Central Greens,park,park,,,,,,,,,,28.5128979,77.026718,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,1076435578,Netaji Subhash Chandra Bose Park,park,park,,,,,,,,,,28.5130802,77.0255075,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,1079172957,,park,park,,,,,,,,,,28.4085282,77.0402016,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1108051690,,park,park,,,,,,,,,,28.4770218,77.0907563,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1168785739,,park,park,,,,,,,,,,28.4598142,77.0994697,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1168785740,,park,park,,,,,,,,,,28.4611406,77.1021386,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1182767452,,park,park,,,,,,,,,,28.5533328,77.0973837,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1182767453,,park,park,,,,,,,,,,28.5536407,77.0975053,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1182767454,,park,park,,,,,,,,,,28.5539139,77.0959974,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1182767455,,park,park,,,,,,,,,,28.5530843,77.0999325,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1182768135,,park,park,,,,,,,,,,28.5555522,77.091096,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1182768136,,park,park,,,,,,,,,,28.5558223,77.0900382,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1182768137,,park,park,,,,,,,,,,28.5545484,77.0955474,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1182768138,,park,park,,,,,,,,,,28.5534635,77.1000396,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1182768139,,park,park,,,,,,,,,,28.552689,77.1035563,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1182816507,,park,park,,,,,,,,,,28.5535913,77.0859421,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1182816508,,park,park,,,,,,,,,,28.5534673,77.0860794,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1182816509,,park,park,,,,,,,,,,28.5536282,77.085681,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1182816510,,park,park,,,,,,,,,,28.5537585,77.0862516,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1182816512,,park,park,,,,,,,,,,28.5540447,77.0860916,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1182816513,,park,park,,,,,,,,,,28.5540137,77.0865139,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1182816514,,park,park,,,,,,,,,,28.5536732,77.0873074,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1182816515,,park,park,,,,,,,,,,28.553569,77.0872897,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1182817817,,park,park,,,,,,,,,,28.5510418,77.0967444,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1182818011,,park,park,,,,,,,,,,28.5518126,77.0932699,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1182818012,,park,park,,,,,,,,,,28.5523074,77.09326,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1182818013,,park,park,,,,,,,,,,28.5529177,77.0934407,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1182818014,,park,park,,,,,,,,,,28.5535677,77.0936329,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1182818984,,park,park,,,,,,,,,,28.5532075,77.0928562,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1183406526,,park,park,,,,,,,,,,28.5560456,77.0912254,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1188645981,,park,park,,,,,,,,,,28.4297892,77.0920722,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1195003748,,park,park,,,,,,,,,,28.4260194,77.0665875,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1195171935,,park,park,,,,,,,,,,28.4708937,77.0881088,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1195171946,Park Number 5,park,park,,,,,,,,,,28.4274611,77.0654022,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1195179949,,park,park,,,,,,,,,,28.4573441,77.0955357,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1195179955,,park,park,,,,,,,,,,28.461679,77.0938274,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1217686711,,park,park,,,,,,,,,,28.4638585,77.0900731,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1217691768,,park,park,,,,,,,,,,28.4614785,77.0913814,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1217765669,,park,park,,,,,,,,,,28.4256751,77.0924839,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1220968209,Manav Rachna Playground cum C Block Main Park,park,park,,,,,,,,,,28.4224938,77.0612097,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1220968333,,park,park,,,,,,,,,,28.4251499,77.0784282,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1220968499,,park,park,,,,,,,,,,28.4728688,77.0773849,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1220968628,,park,park,,,,,,,,,,28.4735357,77.0820375,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1220968972,,park,park,,,,,,,,,,28.474688,77.0796251,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1220969274,,park,park,,,,,,,,,,28.4742733,77.0807715,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1222327377,,park,park,,,,,,,,,,28.4284509,77.056176,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1222327378,,park,park,,,,,,,,,,28.4290277,77.0535821,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1223763806,,park,park,,,,,,,,,,28.4452503,77.1048805,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1224672242,Gulmohar Marg Park,park,park,,,,,,,,,,28.4810507,77.0737366,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1226655024,,park,park,,,,,,,,,,28.4301372,77.0627726,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1227950252,,park,park,,,,,,,,,,28.4263705,77.0655465,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1228658282,,park,park,,,,,,,,,,28.4301033,77.0661786,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1228658283,,park,park,,,,,,,,,,28.4307766,77.0676438,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1228658285,,park,park,,,,,,,,,,28.4315185,77.0674707,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1228658286,,park,park,,,,,,,,,,28.4319197,77.0682726,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1228658290,,park,park,,,,,,,,,,28.4324943,77.0682565,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1228658298,,park,park,,,,,,,,,,28.4306014,77.0670525,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1244261070,,park,park,,,,,,,,,,28.4160725,77.0379918,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1244261073,,park,park,,,,,,,,,,28.4166798,77.0389421,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1244261074,,park,park,,,,,,,,,,28.4168155,77.0364116,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1253892528,,park,park,,,,,,,,,,28.4398177,77.041164,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,1253892529,,park,park,,,,,,,,,,28.4401678,77.0404203,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,1253892530,,park,park,,,,,,,,,,28.4394183,77.0416042,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,1257188599,Vijay Singh Park,park,park,,,,,,,,,,28.5133174,77.1209371,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1260741044,Main Triangular Park,park,park,,,,,,,,,,28.4225693,77.0643163,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1260743940,Joggers Park,park,park,,,,,,,,,,28.4233103,77.0629703,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1260750144,Temple Park,park,park,,,,,,,,,,28.4264676,77.060624,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1260759155,Housing Board Park N Block,park,park,,,,,,,,,,28.4264818,77.063093,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1270574306,,park,park,,,,,,,,,,28.466319,77.018276,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,1270574308,,park,park,,,,,,,,,,28.4673393,77.0158391,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,1270574309,,park,park,,,,,,,,,,28.4686365,77.016645,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,1270574310,,park,park,,,,,,,,,,28.4694578,77.0005491,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,1270574311,,park,park,,,,,,,,,,28.4682194,76.9988723,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,1270574326,,park,park,,,,,,,,,,28.4309134,77.0638847,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1270574327,,park,park,,,,,,,,,,28.4312569,77.0638143,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1270574328,,park,park,,,,,,,,,,28.4306377,77.0622302,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1270574329,,park,park,,,,,,,,,,28.4386252,77.0552969,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1270694619,,park,park,,,,,,,,,,28.4344904,77.0699121,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1270694621,,park,park,,,,,,,,,,28.4336716,77.06775,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1271122115,,park,park,,,,,,,,,,28.4242233,77.0818462,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1271122118,,park,park,,,,,,,,,,28.4284479,77.0855747,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1271122120,,park,park,,,,,,,,,,28.4281676,77.0880865,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1271124846,,park,park,,,,,,,,,,28.4317975,77.0756902,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1271124847,,park,park,,,,,,,,,,28.4331733,77.0736922,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1271124848,,park,park,,,,,,,,,,28.4372135,77.0706754,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1271124850,,park,park,,,,,,,,,,28.4494319,77.0829166,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1271124851,,park,park,,,,,,,,,,28.4489377,77.0814275,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1271124852,,park,park,,,,,,,,,,28.4548765,77.0782953,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1292851641,,park,park,,,,,,,,,,28.52468,77.1463945,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1296966884,,park,park,,,,,,,,,,28.4235,77.0625406,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1300397431,,park,park,,,,,,,,,,28.427471,77.0649269,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1305388327,,park,park,,,,,,,,,,28.4567251,77.074541,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1313203041,,park,park,,,,,,,,,,28.4322586,77.0670916,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1315446100,,park,park,,,,,,,,,,28.4208947,77.0740147,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1331281992,,park,park,,,,,,,,,,28.4756529,76.9692261,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,1337326032,,park,park,,,,,,,,,,28.4301935,77.0618183,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1337326040,,park,park,,,,,,,,,,28.4245142,77.0756153,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1337326046,,park,park,,,,,,,,,,28.4086396,77.0364771,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1383659344,,park,park,,,,,,,,,,28.4477471,77.056898,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,1383661790,,park,park,,,,,,,,,,28.4323107,77.0191736,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,1387719418,Park 2,park,park,,,,,,,,,,28.4253037,77.0660497,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1387719422,,park,park,,,,,,,,,,28.4225971,77.0565623,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1408776567,F Block Park,park,park,,,,,,,,,,28.4165564,77.0548196,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1408777029,F Block Open Gym,park,park,,,,,,,,,,28.4157867,77.05492,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1418900639,,park,park,,,,,,,,,,28.498861,77.0939125,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1420164521,,park,park,,,,,,,,,,28.5008224,77.0928151,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1422826986,Upvan Park,park,park,,,,,,,,,,28.4548007,77.0915745,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1422826987,,park,park,,,,,,,,,,28.4558794,77.0927116,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1422826988,,park,park,,,,,,,,,,28.4546974,77.0930204,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1422826989,,park,park,,,,,,,,,,28.4737692,77.0745314,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1422826990,,park,park,,,,,,,,,,28.4717739,77.0739231,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1422826991,,park,park,,,,,,,,,,28.4737961,77.0772614,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1423287504,,park,park,,,,,,,,,,28.4511056,77.0759149,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1426715203,,park,park,,,,,,,,,,28.4685897,77.105039,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1427565421,,park,park,,,,,,,,,,28.4283502,77.093005,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1427641008,,park,park,,,,,,,,,,28.4621228,77.0864381,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1430856178,,park,park,,,,,,,,,,28.551815,77.1074253,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1430856181,,park,park,,,,,,,,,,28.5511429,77.1101725,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1430856186,,park,park,,,,,,,,,,28.5496363,77.1163396,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1433746741,,park,park,,,,,,,,,,28.4670046,77.0899917,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1434663373,,park,park,,,,,,,,,,28.4767933,77.0977888,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1434663374,,park,park,,,,,,,,,,28.4765868,77.0973396,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1434681189,,park,park,,,,,,,,,,28.4286076,77.0819025,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1442593455,,park,park,,,,,,,,,,28.4223755,77.0859139,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1486480802,Mayur garden,park,park,,,,,,,,,,28.4528039,77.0892811,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1491394004,Deerwood Park,park,park,,,,,,,,,,28.4149902,77.0633406,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1491394560,DeerWood Park - 2,park,park,,,,,,,,,,28.4138886,77.0622753,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1491395009,,park,park,,,,,,,,,,28.4135118,77.0608899,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1510535369,,park,park,,,,,,,,,,28.4694704,77.0856335,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1531177193,"Tikona Park, A Block,",park,park,,,,,,,,,,28.4168208,77.0804004,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1531411563,,park,park,,,,,,,,,,28.4304178,77.1072296,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1531420293,,park,park,,,,,,,,,,28.4227872,77.099398,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1535485858,Central Park,park,park,,,,,,,,,,28.4378561,77.0800434,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1544839701,,park,park,,,,,,,,,,28.4679093,77.0302991,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,1544840448,,park,park,,,,,,,,,,28.480087,76.9695296,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,1544848338,,park,park,,,,,,,,,,28.5450432,77.0449303,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,1544852912,,park,park,,,,,,,,,,28.5438029,77.0441294,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,1553765475,,park,park,,,,,,,,,,28.4547498,76.950936,,OpenStreetMap Overpass,New Gurugram,openstreetmap
+way,1562257763,,park,park,,,,,,,,,,28.4741367,77.0610799,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,1564826862,Park Way Park,park,park,,,,,,,,,,28.463157,76.9920568,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,1564826863,Huda Park 2,park,park,,,,,,,,,,28.4639801,76.9943813,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,1564826864,MCG Park no. 3,park,park,,,,,,,,,,28.4649551,76.9975126,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,1564826865,Huda Park 1,park,park,,,,,,,,,,28.4638988,76.9925042,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,1564826866,Huda Park 2,park,park,,,,,,,,,,28.4645921,76.9916856,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,1564826867,Park 132,park,park,,,,,,,,,,28.4666442,76.9902711,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,1564826868,Society Park,park,park,,,,,,,,,,28.4654979,76.9918967,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,1564826870,Greenwood Park,park,park,,,,,,,,,,28.4621831,76.991659,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,1565130216,Huda Community Center Park,park,park,,,,,,,,,,28.4635461,76.9967046,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,1565130217,Mohit Narwal Academy,park,park,,,,,,,,,,28.462592,76.9971208,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,1565130220,Huda Park,park,park,,,,,,,,,,28.465752,76.9992698,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,1565130221,Sector 9 Park,park,park,,,,,,,,,,28.4652972,77.0011456,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,1565130222,Saheed Uddham Singh Park,park,park,,,,,,,,,,28.463236,77.0012219,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,1565130223,Sector 9 HUDA Park,park,park,,,,,,,,,,28.463783,77.0008142,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,1565130224,Park 5,park,park,,,,,,,,,,28.4662138,77.0012003,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,1565130225,Sector 9 Ground,park,park,,,,,,,,,,28.4606268,76.9989863,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,1565130227,1221 Huda Park,park,park,,,,,,,,,,28.461443,76.9983019,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,1565130229,Housing Board Colony Park,park,park,,,,,,,,,,28.4610207,76.9962596,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,1568216184,,park,park,,,,,,,,,,28.4653903,77.0893668,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,42240844,,garden,garden,,,,,,,,,,28.4167902,77.0460687,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,120109413,,garden,garden,,,,,,,,,,28.4956112,77.0674035,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,120109414,,garden,garden,,,,,,,,,,28.496829,77.0644579,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,120109415,,garden,garden,,,,,,,,,,28.4954051,77.0633796,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,120110598,,garden,garden,,,,,,,,,,28.4956684,77.06472,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,120110599,,garden,garden,,,,,,,,,,28.4959335,77.0647281,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,120110601,,garden,garden,,,,,,,,,,28.4951598,77.0647287,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,120110602,,garden,garden,,,,,,,,,,28.4954169,77.0647528,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,120110604,,garden,garden,,,,,,,,,,28.4948125,77.0644634,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,120117712,,garden,garden,,,,,,,,,,28.4958164,77.0670774,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,120117713,,garden,garden,,,,,,,,,,28.4956065,77.0710945,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,121269937,,garden,garden,,,,,,,,,,28.446815,77.1051926,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,127237416,,garden,garden,,,,,,,,,,28.4943598,77.088019,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,127237417,,garden,garden,,,,,,,,,,28.4937728,77.0885193,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,127237421,,garden,garden,,,,,,,,,,28.4947289,77.0877034,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,127237422,,garden,garden,,,,,,,,,,28.493623,77.0886483,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,127237423,,garden,garden,,,,,,,,,,28.493698,77.0885837,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,127237425,,garden,garden,,,,,,,,,,28.494913,77.0875459,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,127237426,,garden,garden,,,,,,,,,,28.4941103,77.088231,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,127237431,,garden,garden,,,,,,,,,,28.4944212,77.0879665,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,127237432,,garden,garden,,,,,,,,,,28.4939156,77.0884027,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,127237435,,garden,garden,,,,,,,,,,28.4939803,77.0883471,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,127237438,,garden,garden,,,,,,,,,,28.4949572,77.0874945,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,127237441,,garden,garden,,,,,,,,,,28.494481,77.0879155,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,127237444,,garden,garden,,,,,,,,,,28.4942395,77.088122,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,127237447,,garden,garden,,,,,,,,,,28.4941769,77.0881756,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,127237449,,garden,garden,,,,,,,,,,28.4945442,77.0878614,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,127237450,,garden,garden,,,,,,,,,,28.494605,77.0878094,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,127237452,,garden,garden,,,,,,,,,,28.4946667,77.0877566,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,127237455,,garden,garden,,,,,,,,,,28.494045,77.0882925,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,127237458,,garden,garden,,,,,,,,,,28.4948517,77.0875984,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,127237460,,garden,garden,,,,,,,,,,28.4938432,77.0884607,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,127237464,,garden,garden,,,,,,,,,,28.4947899,77.0876513,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,127237465,,garden,garden,,,,,,,,,,28.4943002,77.0880701,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,142945292,,garden,garden,,,,,,,,,,28.4933966,77.0797505,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,151993556,,garden,garden,,,,,,,,,,28.4898447,77.0663826,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,151993570,,garden,garden,,,,,,,,,,28.479246,77.0746172,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,151993576,,garden,garden,,,,,,,,,,28.4894161,77.0599016,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,152002370,,garden,garden,,,,,,,,,,28.4902516,77.0720707,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,152002376,,garden,garden,,,,,,,,,,28.4905049,77.0717996,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,152002377,,garden,garden,,,,,,,,,,28.4905517,77.0720623,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,152002378,,garden,garden,,,,,,,,,,28.4906493,77.0717965,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,152002379,,garden,garden,,,,,,,,,,28.4905601,77.0723281,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,152007428,,garden,garden,,,,,,,,,,28.4962289,77.0644214,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,152007429,,garden,garden,,,,,,,,,,28.4961657,77.0646878,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,192230274,,garden,garden,,,,,,,,,,28.486655,77.0644576,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,224345884,,garden,garden,,,,,,,,,,28.4677372,77.066276,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,224879836,,garden,garden,,,,,,,,,,28.4676469,77.065005,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,224879843,,garden,garden,,,,,,,,,,28.4675305,77.065551,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,224879845,,garden,garden,,,,,,,,,,28.4674108,77.065276,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,262969151,,garden,garden,,,,,,,,,,28.4969428,77.0933068,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,369836651,,garden,garden,,,,,,,,,,28.5108407,77.0746665,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,420438975,,garden,garden,,,,,,,,,,28.4854492,77.0652485,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,539546562,,garden,garden,,,,,,,,,,28.4351967,77.1051753,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,539546563,,garden,garden,,,,,,,,,,28.4350396,77.107468,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,607223067,Buddha Circle,garden,garden,,,,,,,,,,28.4157717,77.0603136,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,614791271,,garden,garden,,,,,,,,,,28.4153001,77.0596179,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,614791877,,garden,garden,,,,,,,,,,28.414868,77.059584,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,614791878,,garden,garden,,,,,,,,,,28.414999,77.0594352,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,614791879,,garden,garden,,,,,,,,,,28.4150768,77.0602003,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,614791880,,garden,garden,,,,,,,,,,28.4152838,77.0600138,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,672397102,M Block Park,garden,garden,,,,,,,,,,28.4904357,77.0854908,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,982729145,Yamuna - Common garden,garden,garden,,,,,,,,,,28.5238286,77.1496146,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,982729146,,garden,garden,,,,,,,,,,28.5241422,77.1505542,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1076698254,,garden,garden,,,,,,,,,,28.5123087,77.0278967,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,1076698255,,garden,garden,,,,,,,,,,28.5119241,77.0270511,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,1076698256,,garden,garden,,,,,,,,,,28.5121617,77.0266706,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,1076698257,,garden,garden,,,,,,,,,,28.5138111,77.0271212,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,1076700155,,garden,garden,,,,,,,,,,28.5121696,77.0273665,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,1383661788,,garden,garden,,,,,,,,,,28.4317532,77.018684,,OpenStreetMap Overpass,Old Gurugram,openstreetmap

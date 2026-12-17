@@ -1,0 +1,61 @@
+{
+  "selected_model": "Linear regression",
+  "selection_rule": "Lowest validation MAE. Linear regression is kept when its validation MAE is within 2 percent of the best model.",
+  "validation_comparison": [
+    {
+      "model": "Linear regression",
+      "val_mae": 20.53066699681402,
+      "val_rmse": 28.746494331281532,
+      "val_r2": 0.5280480243302371
+    },
+    {
+      "model": "Gradient boosting",
+      "val_mae": 21.404382918083833,
+      "val_rmse": 30.093076273946625,
+      "val_r2": 0.4827968024600162
+    },
+    {
+      "model": "Random forest",
+      "val_mae": 22.416150854621392,
+      "val_rmse": 32.28364249873856,
+      "val_r2": 0.40475865659889154
+    },
+    {
+      "model": "Historical mean baseline",
+      "val_mae": 36.483415285929055,
+      "val_rmse": 50.13387686988042,
+      "val_r2": -0.4354583949201203
+    }
+  ],
+  "test_mae": 22.60760504807156,
+  "test_rmse": 32.862844788063725,
+  "test_r2": 0.6237983366627504,
+  "baseline_test_mae": 43.58633416048971,
+  "baseline_test_rmse": 59.417085572264206,
+  "baseline_test_r2": -0.22979604360092853,
+  "train_rows": 11653,
+  "validation_rows": 2343,
+  "test_rows": 2343,
+  "features": [
+    "pm2_5",
+    "pm10",
+    "no2",
+    "so2",
+    "co_mg",
+    "o3",
+    "temperature_2m_mean",
+    "relative_humidity_2m_mean",
+    "wind_speed_10m_max",
+    "precipitation_sum",
+    "latitude",
+    "longitude",
+    "zone"
+  ],
+  "target": "pm2_5_next",
+  "seed": 42,
+  "training_date": "2026-11-27",
+  "evaluation_domain": "real_held_out_records",
+  "task": "Next-day PM2.5 regression",
+  "split": "Time split by date. Train before 2025-09-20 00:00:00, validation from 2025-09-20 00:00:00 to 2026-04-21 00:00:00, test on 2026-04-21 00:00:00 and after. The same calendar dates are not shared across splits.",
+  "limitation": "Training data are CAMS model concentrations from the Open-Meteo Air Quality API, not CPCB station monitors. Nearby zones can fall in the same atmospheric grid cell. The indicative AQI uses daily means and CPCB breakpoints, and it is not an official CPCB bulletin."
+}

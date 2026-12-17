@@ -1,0 +1,67 @@
+{
+  "title": "LibraryLens",
+  "mark": "LL",
+  "icon": "\u2261",
+  "kicker": "Open catalogue",
+  "tagline": "Search Open Library works and see similar subjects. School copies are a separate import.",
+  "colors": {
+    "base": "light",
+    "bg": "#fbf7f1",
+    "panel": "#fffdf9",
+    "ink": "#2a2118",
+    "muted": "#7c5c3b",
+    "accent": "#7f1d1d",
+    "on_accent": "#f5efe6",
+    "warn": "#a16207",
+    "line": "#e7d7c3"
+  },
+  "banner": "This catalogue is Open Library metadata. A book listed here is not necessarily on the school shelf.",
+  "primary_file": "data/processed/catalogue.csv",
+  "search_cols": [
+    "title",
+    "authors",
+    "subjects",
+    "isbn"
+  ],
+  "insight_kind": "books",
+  "kpi_measures": [
+    [
+      "first_publish_year",
+      "Mean first-publish year",
+      0
+    ]
+  ],
+  "charts": [
+    {
+      "type": "hist",
+      "x": "title",
+      "y": "first_publish_year",
+      "title": "First publication year in the current filter"
+    }
+  ],
+  "students": [
+    "Hridya Sharma \u2014 XII B",
+    "Nitya Agarwal \u2014 XII B",
+    "Shivi Arora \u2014 XII B"
+  ],
+  "empty_message": "Open Library extract not found.",
+  "quality_note": "Works were deduplicated on the Open Library work key. Subjects are truncated to the first eight returned by the API. Cover images were not stored.",
+  "about": [
+    {
+      "heading": "Problem",
+      "body": "Readers find books more easily when subject, author and similar titles can be searched. The school catalogue and a public bibliography are different collections."
+    },
+    {
+      "heading": "Data",
+      "body": "Eight Open Library search queries were saved: Gurugram, environment, Indian history, mathematics, computer science, public health, climate, and water conservation. The access date is in the data notes."
+    },
+    {
+      "heading": "Recommendation",
+      "body": "TF-IDF vectors were fit on 80 percent of the works. Precision at 5 measures whether a recommendation shares the query work's first subject. It does not measure whether a student enjoyed the book."
+    },
+    {
+      "heading": "School shelf",
+      "body": "Import accession, title, copies and copies available. Until that file is loaded, availability stays unknown."
+    }
+  ]
+}

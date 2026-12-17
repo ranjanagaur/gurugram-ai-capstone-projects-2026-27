@@ -1,0 +1,22 @@
+{
+  "task": "Classify authored civic sentences",
+  "algorithm": "TF-IDF + logistic regression",
+  "trained": true,
+  "evaluation_domain": "authored_training_examples",
+  "train_rows": 42,
+  "test_rows": 14,
+  "test_accuracy": 0.21428571428571427,
+  "test_macro_f1": 0.18571428571428572,
+  "classes": [
+    "drainage",
+    "other",
+    "park",
+    "road",
+    "streetlight",
+    "waste",
+    "water"
+  ],
+  "split": "Stratified 75/25 split of authored example sentences, seed 42. The saved file is refit on all of those examples after the score is calculated.",
+  "limitation": "The sentences were written for this project. They are not complaints submitted to MCG, GMDA, or any other authority. Accuracy describes this example set only.",
+  "seed": 42
+}

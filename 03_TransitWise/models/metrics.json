@@ -1,0 +1,58 @@
+{
+  "selected_model": "Gradient boosting",
+  "selection_rule": "Lowest validation MAE. Linear regression is kept when its validation MAE is within 2 percent of the best model.",
+  "validation_comparison": [
+    {
+      "model": "Gradient boosting",
+      "val_mae": 64.90626953484853,
+      "val_rmse": 89.29429827553108,
+      "val_r2": -0.24675637129889383
+    },
+    {
+      "model": "Historical mean baseline",
+      "val_mae": 66.2589843301023,
+      "val_rmse": 85.94926291789568,
+      "val_r2": -0.15509698995309162
+    },
+    {
+      "model": "Random forest",
+      "val_mae": 67.39650588405458,
+      "val_rmse": 91.943477080076,
+      "val_r2": -0.32183116254720323
+    },
+    {
+      "model": "Linear regression",
+      "val_mae": 71.76469589408707,
+      "val_rmse": 90.83075223939188,
+      "val_r2": -0.2900304476210349
+    }
+  ],
+  "test_mae": 48.559319316312155,
+  "test_rmse": 58.9474055188591,
+  "test_r2": 0.001885403522612128,
+  "baseline_test_mae": 50.237826930388074,
+  "baseline_test_rmse": 60.59839787110249,
+  "baseline_test_r2": -0.05480772365337527,
+  "train_rows": 607,
+  "validation_rows": 172,
+  "test_rows": 338,
+  "features": [
+    "latitude",
+    "longitude",
+    "zone"
+  ],
+  "target": "trips",
+  "seed": 42,
+  "training_date": "2026-11-27",
+  "evaluation_domain": "real_held_out_records",
+  "task": "Bus-stop service intensity regression",
+  "target_meaning": "Number of distinct GTFS trips that list the stop. This is scheduled service, not observed passenger demand.",
+  "split": "Group split by sampling zone so entire zones are held out of training.",
+  "test_zones": [
+    "Central Gurugram",
+    "Manesar and industrial areas",
+    "Sohna and surrounding areas"
+  ],
+  "limitation": "A model can describe how scheduled service varies with location. It cannot estimate ridership until passenger counts are collected.",
+  "interpretation": "Test R-squared is about zero. The model is only slightly closer than predicting the average number of trips. For the demonstration, use the stop map and the trip counts, not this geographic prediction."
+}

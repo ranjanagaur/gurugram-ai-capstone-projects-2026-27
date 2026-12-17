@@ -1,0 +1,60 @@
+{
+  "selected_model": "Random forest",
+  "selection_rule": "Lowest validation MAE. Linear regression is kept when its validation MAE is within 2 percent of the best model.",
+  "validation_comparison": [
+    {
+      "model": "Random forest",
+      "val_mae": 1.2300954747478223,
+      "val_rmse": 3.8271038047929586,
+      "val_r2": -0.16259689537013422
+    },
+    {
+      "model": "Gradient boosting",
+      "val_mae": 1.3243594763164297,
+      "val_rmse": 3.706396860590178,
+      "val_r2": -0.0904167485107501
+    },
+    {
+      "model": "Linear regression",
+      "val_mae": 1.697352584277707,
+      "val_rmse": 3.99678796965437,
+      "val_r2": -0.26797559243345526
+    },
+    {
+      "model": "Historical mean baseline",
+      "val_mae": 2.5605785818938096,
+      "val_rmse": 3.886255032879067,
+      "val_r2": -0.19881251970303193
+    }
+  ],
+  "test_mae": 4.456456872303057,
+  "test_rmse": 9.470323157310471,
+  "test_r2": -0.3270620822419079,
+  "baseline_test_mae": 4.026028331602385,
+  "baseline_test_rmse": 8.287082243024951,
+  "baseline_test_r2": -0.016166657431277764,
+  "train_rows": 11916,
+  "validation_rows": 2556,
+  "test_rows": 2556,
+  "features": [
+    "precipitation_sum",
+    "rain_sum",
+    "temperature_2m_mean",
+    "temperature_2m_max",
+    "wind_speed_10m_max",
+    "month",
+    "latitude",
+    "longitude",
+    "zone"
+  ],
+  "target": "rain_next",
+  "seed": 42,
+  "training_date": "2026-11-27",
+  "evaluation_domain": "real_held_out_records",
+  "persistence_test_mae": 3.5460093896713616,
+  "persistence_test_rmse": 8.629156366245441,
+  "task": "Next-day rainfall regression",
+  "split": "Time split. Train before 2025-09-20 00:00:00, validation 2025-09-20 00:00:00 to 2026-04-21 00:00:00, test on 2026-04-21 00:00:00 and after.",
+  "limitation": "This predicts rainfall amount. It does not predict waterlogging. No verified waterlogging-incident register was available, so incident risk is not modelled.",
+  "interpretation": "On the held-out period, yesterday's rainfall (persistence) had a lower MAE than the selected machine-learning model. The app therefore shows the machine-learning prediction beside the persistence baseline and does not claim that the model is the better rainfall forecast. The historical-mean baseline also had a lower test MAE than the random forest. Rainfall amount on the next day is not reliably improved by this model."
+}

@@ -1,0 +1,130 @@
+{
+  "title": "JalTrack",
+  "mark": "JT",
+  "icon": "\u25cc",
+  "kicker": "Groundwater records",
+  "tagline": "CGWB groundwater levels in the Gurugram area. Municipal supply hours are a separate log.",
+  "colors": {
+    "base": "light",
+    "bg": "#f3f8fc",
+    "panel": "#ffffff",
+    "ink": "#0b1f33",
+    "muted": "#5c7793",
+    "accent": "#0277bd",
+    "on_accent": "#e1f5fe",
+    "warn": "#01579b",
+    "line": "#d6e4f0"
+  },
+  "banner": "A groundwater level is not the number of hours water came in a sector's taps.",
+  "primary_file": "data/processed/gurugram_groundwater.csv",
+  "date_col": "source_date",
+  "zone_col": "zone",
+  "lat_col": "latitude",
+  "lon_col": "longitude",
+  "map_value": "water_level_m",
+  "popup_cols": [
+    "well_id",
+    "district",
+    "block",
+    "water_level_m",
+    "year",
+    "zone"
+  ],
+  "search_cols": [
+    "well_id",
+    "district",
+    "block",
+    "zone"
+  ],
+  "insight_kind": "groundwater",
+  "model_file": "models/groundwater_level.joblib",
+  "predict_title": "Groundwater level from the previous reading",
+  "predict_label": "Predicted level (source unit)",
+  "kpi_measures": [
+    [
+      "water_level_m",
+      "Mean reported level",
+      2
+    ]
+  ],
+  "charts": [
+    {
+      "type": "bar_mean",
+      "x": "zone",
+      "y": "water_level_m",
+      "title": "Mean reported groundwater level by sampling zone"
+    },
+    {
+      "type": "scatter",
+      "x": "year",
+      "y": "water_level_m",
+      "color": "zone",
+      "title": "Reported level by year"
+    }
+  ],
+  "form_fields": [
+    {
+      "name": "date",
+      "label": "Date",
+      "kind": "date"
+    },
+    {
+      "name": "location_name",
+      "label": "Sector or society",
+      "kind": "text"
+    },
+    {
+      "name": "zone",
+      "label": "Sampling zone",
+      "kind": "text"
+    },
+    {
+      "name": "supply_hours",
+      "label": "Hours of supply you recorded",
+      "kind": "number"
+    },
+    {
+      "name": "interruption_reported",
+      "label": "Interruption",
+      "kind": "select",
+      "options": [
+        "none observed",
+        "low pressure",
+        "no supply",
+        "not sure"
+      ]
+    },
+    {
+      "name": "notes",
+      "label": "How you measured the hours",
+      "kind": "text"
+    }
+  ],
+  "collect_help": "Write supply hours only for a tap or tank you actually timed. This log is kept apart from the CGWB well file.",
+  "students": [
+    "Krishang Sharma \u2014 XII C",
+    "Tanishq Kapoor \u2014 XII C",
+    "Harshit Yadav \u2014 XII B",
+    "Konark Sharma \u2014 XII A"
+  ],
+  "empty_message": "No Gurugram-area groundwater table was produced. Check data/raw and the research log before treating any chart as city coverage.",
+  "quality_note": "Wells were kept when the district name contained Gurugram or Gurgaon, or when coordinates fell inside latitude 28.20\u201328.56 and longitude 76.60\u201377.16. The level column is the numeric field identified in the CGWB file. Confirm the unit from that file before comparing wells.",
+  "about": [
+    {
+      "heading": "Problem",
+      "body": "Households talk about supply cuts, while government tables talk about groundwater. Mixing the two produces a confident and wrong story."
+    },
+    {
+      "heading": "Source",
+      "body": "Quarterly manual groundwater files for Haryana were downloaded from the National Water Data Portal (CGWB). Rows were limited to the Gurugram area by district name or coordinate box. The original CSV is kept under data/raw."
+    },
+    {
+      "heading": "Model",
+      "body": "Where there were enough dated readings, a model predicts the current level from the previous level at the same well, the year and the coordinates. The split is by time. Supply-hour prediction is not attempted from this file."
+    },
+    {
+      "heading": "Supply log",
+      "body": "Hours and interruptions appear only after the group enters them."
+    }
+  ]
+}

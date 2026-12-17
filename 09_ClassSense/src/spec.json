@@ -1,0 +1,76 @@
+{
+  "title": "ClassSense",
+  "mark": "CS",
+  "icon": "\u2301",
+  "kicker": "Reference energy series",
+  "tagline": "A public house-energy dataset for method practice, and an empty slot for real classroom meters.",
+  "colors": {
+    "base": "light",
+    "bg": "#f5f7ff",
+    "panel": "#ffffff",
+    "ink": "#1e1b4b",
+    "muted": "#6366f1",
+    "accent": "#4f46e5",
+    "on_accent": "#eef2ff",
+    "warn": "#7c3aed",
+    "line": "#e0e7ff"
+  },
+  "banner": "The charts below are the UCI Appliances Energy Prediction house in Stambruges, Belgium. They are not Delhi Public School classrooms.",
+  "primary_file": "data/processed/reference_hourly_energy.csv",
+  "date_col": "date",
+  "search_cols": [],
+  "insight_kind": "energy",
+  "model_file": "models/reference_next_hour.joblib",
+  "predict_title": "Next-hour appliances in the reference house",
+  "predict_label": "Predicted watt-hours",
+  "kpi_measures": [
+    [
+      "Appliances",
+      "Mean appliance Wh",
+      1
+    ],
+    [
+      "T_out",
+      "Mean outdoor \u00b0C",
+      1
+    ]
+  ],
+  "charts": [
+    {
+      "type": "line",
+      "x": "date",
+      "y": "Appliances",
+      "title": "Reference house: hourly appliance energy"
+    },
+    {
+      "type": "scatter",
+      "x": "T_out",
+      "y": "Appliances",
+      "title": "Appliances and outdoor temperature"
+    }
+  ],
+  "students": [
+    "Aliya Trikha \u2014 XII A",
+    "Hanshika Singh \u2014 XII A"
+  ],
+  "empty_message": "Reference energy file not found. The school import page can still accept a classroom CSV.",
+  "quality_note": "The UCI file was aggregated from 10-minute rows to hours. School data must not be pasted into this file. Use the School Import page.",
+  "about": [
+    {
+      "heading": "Problem",
+      "body": "A classroom energy project needs meter readings by room, period and occupancy. Those readings are not in any public dataset for this school."
+    },
+    {
+      "heading": "Reference corpus",
+      "body": "The UCI Appliances Energy Prediction dataset records one house. It is used so the group can practise a time-based split, a mean baseline and an error metric. The model page is labeled with that geography."
+    },
+    {
+      "heading": "School file",
+      "body": "Import a CSV with date, room, units_kwh and occupancy. The import page does not send those rows to the Belgian model."
+    },
+    {
+      "heading": "Ethics",
+      "body": "Do not publish a cost saving for the school until the school's own meters have been summarised."
+    }
+  ]
+}

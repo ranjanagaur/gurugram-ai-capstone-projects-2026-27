@@ -1,0 +1,129 @@
+osm_type,osm_id,name,green_class,leisure,landuse,natural,amenity,recycling_type,construction,highway,lanes,maxspeed,surface,latitude,longitude,area_m2,source,zone,data_origin
+way,1247512614,,construction,,construction,,,,,,,,,28.4006537,76.8604247,,OpenStreetMap Overpass,New Gurugram,openstreetmap
+way,1334509290,,construction,,construction,,,,,,,,,28.381498,76.9173045,,OpenStreetMap Overpass,New Gurugram,openstreetmap
+way,1508747272,,construction,,construction,,,,industrial,,,,,28.2700762,76.8756236,,OpenStreetMap Overpass,Manesar and industrial areas,openstreetmap
+way,1311678792,,construction,,construction,,,,,,,,,28.3937625,76.9908365,,OpenStreetMap Overpass,Sohna Road,openstreetmap
+way,1311678793,,construction,,construction,,,,,,,,,28.3923366,76.9902207,,OpenStreetMap Overpass,Sohna Road,openstreetmap
+way,1311678794,,construction,,construction,,,,,,,,,28.3925091,76.9943222,,OpenStreetMap Overpass,Sohna Road,openstreetmap
+way,1315457333,,construction,,construction,,,,,,,,,28.3934942,77.0369692,,OpenStreetMap Overpass,Sohna Road,openstreetmap
+way,1315457339,,construction,,construction,,,,,,,,,28.3884769,77.0180543,,OpenStreetMap Overpass,Sohna Road,openstreetmap
+way,1315457340,,construction,,construction,,,,,,,,,28.3900625,77.0164209,,OpenStreetMap Overpass,Sohna Road,openstreetmap
+way,1317578727,,construction,,construction,,,,,,,,,28.3845381,77.0669113,,OpenStreetMap Overpass,Golf Course Extension Road corridor,openstreetmap
+way,1352888454,,construction,,construction,,,,,,,,,28.3923302,77.0929025,,OpenStreetMap Overpass,Golf Course Extension Road corridor,openstreetmap
+way,1352888455,,construction,,construction,,,,,,,,,28.2971908,77.0618812,,OpenStreetMap Overpass,Sohna and surrounding areas,openstreetmap
+way,1379318647,,construction,,construction,,,,,,,,,28.3967193,77.0838394,,OpenStreetMap Overpass,Golf Course Extension Road corridor,openstreetmap
+way,1379318649,,construction,,construction,,,,,,,,,28.3989604,77.0745469,,OpenStreetMap Overpass,Golf Course Extension Road corridor,openstreetmap
+way,1387721141,,construction,,construction,,,,,,,,,28.4003971,77.0019235,,OpenStreetMap Overpass,Sohna Road,openstreetmap
+way,1418311318,,construction,,construction,,,,,,,,,28.3926524,77.0850367,,OpenStreetMap Overpass,Golf Course Extension Road corridor,openstreetmap
+way,1551940735,,construction,,construction,,,,,,,,,28.3989609,77.0135543,,OpenStreetMap Overpass,Sohna Road,openstreetmap
+way,1551944223,,construction,,construction,,,,,,,,,28.3843716,76.9915055,,OpenStreetMap Overpass,Sohna Road,openstreetmap
+way,1551944225,,construction,,construction,,,,,,,,,28.379302,76.9897642,,OpenStreetMap Overpass,Sohna Road,openstreetmap
+way,1551944226,,construction,,construction,,,,,,,,,28.3950433,77.0171335,,OpenStreetMap Overpass,Sohna Road,openstreetmap
+way,1551944227,,construction,,construction,,,,,,,,,28.3973433,77.0214969,,OpenStreetMap Overpass,Sohna Road,openstreetmap
+way,1552016977,,construction,,construction,,,,,,,,,28.3975378,77.0626135,,OpenStreetMap Overpass,Golf Course Extension Road corridor,openstreetmap
+way,1552016983,,construction,,construction,,,,,,,,,28.3819273,77.0554308,,OpenStreetMap Overpass,Sohna Road,openstreetmap
+way,1552016993,,construction,,construction,,,,,,,,,28.3985987,77.0417949,,OpenStreetMap Overpass,Sohna Road,openstreetmap
+way,1552199576,,construction,,construction,,,,,,,,,28.3981095,77.0852234,,OpenStreetMap Overpass,Golf Course Extension Road corridor,openstreetmap
+way,1552199578,,construction,,construction,,,,,,,,,28.3816983,77.0530108,,OpenStreetMap Overpass,Sohna Road,openstreetmap
+way,1247511241,,construction,,construction,,,,,,,,,28.4350721,76.9500836,,OpenStreetMap Overpass,New Gurugram,openstreetmap
+way,1247511244,,construction,,construction,,,,,,,,,28.4290408,76.9520568,,OpenStreetMap Overpass,New Gurugram,openstreetmap
+way,1298617707,,construction,,construction,,,,,,,,,28.4074957,76.9484632,,OpenStreetMap Overpass,New Gurugram,openstreetmap
+way,1311446745,,construction,,construction,,,,,,,,,28.4119435,76.9450047,,OpenStreetMap Overpass,New Gurugram,openstreetmap
+way,1331281993,,construction,,construction,,,,,,,,,28.4551108,76.94865,,OpenStreetMap Overpass,New Gurugram,openstreetmap
+way,1331282006,,construction,,construction,,,,,,,,,28.4260037,76.917509,,OpenStreetMap Overpass,New Gurugram,openstreetmap
+way,1395275075,,construction,,construction,,,,,,,,,28.4932292,76.7855682,,OpenStreetMap Overpass,Farrukhnagar,openstreetmap
+way,1395275076,,construction,,construction,,,,,,,,,28.4918895,76.7866711,,OpenStreetMap Overpass,Farrukhnagar,openstreetmap
+way,1534471064,,construction,,construction,,,,,,,,,28.4421637,76.945695,,OpenStreetMap Overpass,New Gurugram,openstreetmap
+way,313544637,Marriot Marquis,construction,,construction,,,,,,,,,28.5496638,77.1214735,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,844303352,,construction,,construction,,,,,,,,,28.4054166,77.1192571,,OpenStreetMap Overpass,Golf Course Extension Road corridor,openstreetmap
+way,948328983,,construction,,construction,,,,,,,,,28.55692,77.0505412,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,948334001,,construction,,construction,,,,,,,,,28.5561275,77.0588338,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,1126657156,,construction,,construction,,,,,,,,,28.5370521,77.1016136,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1162572223,,construction,,construction,,,,,,,,,28.535028,77.1014808,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1163433881,,construction,,construction,,,,,,,,,28.5508687,77.0510298,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,1163433888,,construction,,construction,,,,,,,,,28.5239358,77.02667,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,1163433894,,construction,,construction,,,,,,,,,28.5241549,77.0289605,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,1163433895,,construction,,construction,,,,,,,,,28.5339417,77.0346764,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,1182580863,,construction,,construction,,,,,,,,,28.5531206,77.126951,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1182580864,,construction,,construction,,,,,,,,,28.5515068,77.1276292,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1219856796,,construction,,construction,,,,,,,,,28.5474946,77.059916,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,1223763808,Summit Plaza,construction,,construction,,,,commercial,,,,,28.4459688,77.106077,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1247511235,,construction,,construction,,,,,,,,,28.5374503,77.0304975,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,1247511236,,construction,,construction,,,,,,,,,28.5245839,77.0345994,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,1247511237,,construction,,construction,,,,,,,,,28.5016775,77.0013499,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,1247511238,,construction,,construction,,,,,,,,,28.4842158,76.9943856,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,1247511239,,construction,,construction,,,,,,,,,28.4854262,76.976467,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,1247511246,,construction,,construction,,,,residential,,,,,28.4460227,76.9620931,,OpenStreetMap Overpass,New Gurugram,openstreetmap
+way,1247511248,,construction,,construction,,,,residential,,,,,28.4444843,76.9663726,,OpenStreetMap Overpass,New Gurugram,openstreetmap
+way,1247512611,,construction,,construction,,,,,,,,,28.4717522,76.9700823,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,1247512613,,construction,,construction,,,,,,,,,28.4597372,76.9552921,,OpenStreetMap Overpass,New Gurugram,openstreetmap
+way,1247512615,Global City Gurgaon (u/c),construction,,construction,,,,,,,,,28.4310517,76.9773321,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,1264441233,Max Healthcare,construction,,construction,,,,hospital,,,,,28.4301496,77.099779,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1270565221,Dharav High School,construction,,construction,,school,,,,,,,28.4281648,77.0670094,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1270694618,,construction,,construction,,,,,,,,,28.4339119,77.0703846,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1273171314,Kiran Nadar Museum of Art and Cultural Center,construction,,construction,,,,,,,,,28.5318747,77.1070979,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1273171315,,construction,,construction,,,,,,,,,28.5325514,77.1085202,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1273171332,,construction,,construction,,,,,,,,,28.5514952,77.1247489,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1274598059,,construction,,construction,,,,,,,,,28.4033502,77.0547357,,OpenStreetMap Overpass,Golf Course Extension Road corridor,openstreetmap
+way,1278833334,,construction,,construction,,,,,,,,,28.5489286,77.113776,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1278833335,,construction,,construction,,,,,,,,,28.5470637,77.116579,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1278833337,,construction,,construction,,,,,,,,,28.5455252,77.1143407,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1278833338,,construction,,construction,,,,,,,,,28.5480014,77.114975,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1298617708,,construction,,construction,,,,,,,,,28.407379,76.9513513,,OpenStreetMap Overpass,New Gurugram,openstreetmap
+way,1311678795,,construction,,construction,,,,,,,,,28.4031741,77.0026012,,OpenStreetMap Overpass,Sohna Road,openstreetmap
+way,1315444787,,construction,,construction,,,,,,,,,28.4191725,77.0658886,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1317848344,,construction,,construction,,,,,,,,,28.4992136,77.1009332,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1334509294,,construction,,construction,,,,,,,,,28.4045495,76.9705746,,OpenStreetMap Overpass,New Gurugram,openstreetmap
+way,1337326036,,construction,,construction,,,,,,,,,28.422011,77.0697412,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1374374907,Godrej Astra,construction,,construction,,,,residential,,,,,28.4329302,77.1062374,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1379318627,,construction,,construction,,,,,,,,,28.4627249,77.0962642,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1379318629,,construction,,construction,,,,,,,,,28.4473268,77.1097702,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1379318645,,construction,,construction,,,,,,,,,28.4039734,77.0911856,,OpenStreetMap Overpass,Golf Course Extension Road corridor,openstreetmap
+way,1387719438,,construction,,construction,,,,,,,,,28.4360516,77.1002133,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1418311313,,construction,,construction,,,,,,,,,28.4149401,77.0764593,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1418311314,,construction,,construction,,,,,,,,,28.4090628,77.0809132,,OpenStreetMap Overpass,Golf Course Extension Road corridor,openstreetmap
+way,1418311319,,construction,,construction,,,,,,,,,28.4043101,77.099707,,OpenStreetMap Overpass,Golf Course Extension Road corridor,openstreetmap
+way,1425360085,,construction,,construction,,,,,,,,,28.5295281,77.0299993,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,1426183925,,construction,,construction,,,,,,,,,28.5518562,77.054634,,OpenStreetMap Overpass,Dwarka Expressway corridor,openstreetmap
+way,1434658088,,construction,,construction,,,,,,,,,28.4513875,77.0902249,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1441600441,Experion,construction,,construction,,,,,,,,,28.4323069,77.0980452,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1441600442,Godrej Samaris,construction,,construction,,,,residential,,,,,28.4351106,77.1000243,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1442123108,,construction,,construction,,,,,,,,,28.4512804,77.0742514,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1442123110,,construction,,construction,,,,,,,,,28.449965,77.0732864,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1502820724,,construction,,construction,,,,,,,,,28.5479767,77.1213828,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1531406300,,construction,,construction,,,,,,,,,28.4971172,77.046051,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,1531411564,,construction,,construction,,,,,,,,,28.428844,77.1034616,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1531420289,,construction,,construction,,,,,,,,,28.4249117,77.0973288,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1531420290,,construction,,construction,,,,,,,,,28.4242407,77.0959584,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1531420291,,construction,,construction,,,,,,,,,28.4240258,77.0982797,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1531420292,,construction,,construction,,,,,,,,,28.4229431,77.097135,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1531420295,,construction,,construction,,,,,,,,,28.4377827,77.0981154,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1531420296,,construction,,construction,,,,,,,,,28.4396328,77.0913282,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1531420297,,construction,,construction,,,,,,,,,28.4490835,77.0871592,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1531444846,,construction,,construction,,,,,,,,,28.4472204,77.1307997,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1531444850,,construction,,construction,,,,,,,,,28.4096416,77.1145585,,OpenStreetMap Overpass,Golf Course Extension Road corridor,openstreetmap
+way,1534469506,,construction,,construction,,,,,,,,,28.4399231,77.0389625,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,1534469507,,construction,,construction,,,,,,,,,28.450687,77.0299869,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,1534471045,,construction,,construction,,,,,,,,,28.4459279,76.9652837,,OpenStreetMap Overpass,New Gurugram,openstreetmap
+way,1534471046,,construction,,construction,,,,,,,,,28.4434003,76.9675999,,OpenStreetMap Overpass,New Gurugram,openstreetmap
+way,1550729760,,construction,,construction,,,,,,,,,28.4259346,77.0728125,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1550781662,,construction,,construction,,,,,,,,,28.4132194,77.0746214,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1550781663,,construction,,construction,,,,,,,,,28.4134852,77.0753831,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1550781664,,construction,,construction,,,,,,,,,28.4136118,77.0757892,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1550781667,,construction,,construction,,,,,,,,,28.4097472,77.056921,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1550786147,,construction,,construction,,,,,,,,,28.4097366,77.0740478,,OpenStreetMap Overpass,Golf Course Extension Road corridor,openstreetmap
+way,1550786148,,construction,,construction,,,,,,,,,28.4054059,77.0807764,,OpenStreetMap Overpass,Golf Course Extension Road corridor,openstreetmap
+way,1550786150,,construction,,construction,,,,,,,,,28.4057314,77.0789424,,OpenStreetMap Overpass,Golf Course Extension Road corridor,openstreetmap
+way,1550786152,,construction,,construction,,,,,,,,,28.429937,77.0642495,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1550786153,,construction,,construction,,,,,,,,,28.4293536,77.0895871,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1551917886,,construction,,construction,,,,,,,,,28.4749219,77.0698046,,OpenStreetMap Overpass,Golf Course Road corridor,openstreetmap
+way,1551917887,,construction,,construction,,,,,,,,,28.4718782,77.0658635,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,1551917888,,construction,,construction,,,,,,,,,28.4704788,77.058102,,OpenStreetMap Overpass,Central Gurugram,openstreetmap
+way,1551917890,,construction,,construction,,,,,,,,,28.439694,76.9741668,,OpenStreetMap Overpass,Old Gurugram,openstreetmap
+way,1551917891,,construction,,construction,,,,,,,,,28.4474258,76.9533414,,OpenStreetMap Overpass,New Gurugram,openstreetmap
+way,1551940736,,construction,,construction,,,,,,,,,28.4023511,77.0156518,,OpenStreetMap Overpass,Sohna Road,openstreetmap
+way,1551940737,,construction,,construction,,,,,,,,,28.4045504,77.0192829,,OpenStreetMap Overpass,Sohna Road,openstreetmap
+way,1551944214,,construction,,construction,,,,,,,,,28.4008731,77.0056462,,OpenStreetMap Overpass,Sohna Road,openstreetmap
+way,1552016990,,construction,,construction,,,,,,,,,28.4042477,77.0574381,,OpenStreetMap Overpass,Golf Course Extension Road corridor,openstreetmap
+way,1552016992,,construction,,construction,,,,,,,,,28.40853,77.0505176,,OpenStreetMap Overpass,Southern Gurugram,openstreetmap
+way,1579356984,,construction,,construction,,,,,,,,,28.4103302,76.9562456,,OpenStreetMap Overpass,New Gurugram,openstreetmap

@@ -1,0 +1,127 @@
+{
+  "title": "FoodWise",
+  "mark": "FW",
+  "icon": "\u25d1",
+  "kicker": "Canteen log",
+  "tagline": "Predict food demand only after the canteen's own preparation and leftover weights are recorded.",
+  "colors": {
+    "base": "light",
+    "bg": "#fff8f1",
+    "panel": "#ffffff",
+    "ink": "#3f2a1d",
+    "muted": "#9a3412",
+    "accent": "#ea580c",
+    "on_accent": "#fff7ed",
+    "warn": "#3f6212",
+    "line": "#fed7aa"
+  },
+  "banner": "No canteen register was found online. The dashboard stays empty until the group enters its own weights. Do not type guessed leftovers.",
+  "primary_file": "data/collected/observations.csv",
+  "date_col": "date",
+  "search_cols": [
+    "item",
+    "meal"
+  ],
+  "insight_kind": "collected",
+  "kpi_measures": [
+    [
+      "prepared_kg",
+      "Mean prepared (kg)",
+      2
+    ],
+    [
+      "leftover_kg",
+      "Mean leftover (kg)",
+      2
+    ]
+  ],
+  "charts": [
+    {
+      "type": "line",
+      "x": "date",
+      "y": "leftover_kg",
+      "color": "meal",
+      "title": "Recorded leftovers"
+    },
+    {
+      "type": "bar_mean",
+      "x": "meal",
+      "y": "leftover_kg",
+      "title": "Mean leftover by meal"
+    }
+  ],
+  "no_model_message": "A demand model was not trained. There is no public series of this canteen's portions, and synthetic plates were not created to produce an accuracy number.",
+  "form_fields": [
+    {
+      "name": "date",
+      "label": "Date",
+      "kind": "date"
+    },
+    {
+      "name": "meal",
+      "label": "Meal",
+      "kind": "select",
+      "options": [
+        "breakfast",
+        "lunch",
+        "snack",
+        "other"
+      ]
+    },
+    {
+      "name": "item",
+      "label": "Item",
+      "kind": "text"
+    },
+    {
+      "name": "prepared_kg",
+      "label": "Prepared (kg)",
+      "kind": "number"
+    },
+    {
+      "name": "served_kg",
+      "label": "Served (kg)",
+      "kind": "number"
+    },
+    {
+      "name": "leftover_kg",
+      "label": "Leftover (kg)",
+      "kind": "number"
+    },
+    {
+      "name": "students_present",
+      "label": "Students counted, if known",
+      "kind": "text"
+    },
+    {
+      "name": "notes",
+      "label": "Who weighed it",
+      "kind": "text"
+    }
+  ],
+  "students": [
+    "Ananya Yadav \u2014 XII B",
+    "Anushka Parashar \u2014 XII B",
+    "Harshika Bansal \u2014 XII B"
+  ],
+  "empty_message": "No canteen rows yet. Add a weighed record. Waste percentage can be calculated only when prepared weight is greater than zero.",
+  "quality_note": "Keep one row per item per meal. Do not include student names.",
+  "about": [
+    {
+      "heading": "Problem",
+      "body": "Cooked food that is thrown away is both a cost and a waste of ingredients. The useful prediction is how much of a named item to prepare on a named day."
+    },
+    {
+      "heading": "Why there is no pretrained score",
+      "body": "Public food-demand contests do not describe this school's menu, portion size or attendance. Using them as if they were the canteen would be misleading."
+    },
+    {
+      "heading": "Collection",
+      "body": "Weigh what was prepared, what was served and what remained. Record the meal and the item. After several weeks of real rows, a time-based model can be trained and its error reported separately."
+    },
+    {
+      "heading": "Care",
+      "body": "Do not shame staff or students. Report quantities, not people."
+    }
+  ]
+}

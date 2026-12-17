@@ -1,0 +1,169 @@
+date,classroom,building,kwh,occupancy_percent,equipment_hours,data_origin,dataset_label
+2026-07-01,XII-A,Academic block,8.52,80,6.2,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-01,XII-B,Academic block,6.91,61,5.2,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-01,Physics lab,Science block,14.64,39,5.9,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-01,Computer lab,Science block,15.34,48,5.4,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-01,Library hall,Library block,11.6,23,5.3,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-01,Activity room,Activity block,6.22,26,5.4,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-02,XII-A,Academic block,8.4,75,5.0,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-02,XII-B,Academic block,6.33,67,5.1,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-02,Physics lab,Science block,11.85,33,5.2,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-02,Computer lab,Science block,16.28,24,5.5,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-02,Library hall,Library block,11.79,23,5.1,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-02,Activity room,Activity block,6.18,25,5.3,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-03,XII-A,Academic block,8.87,78,5.4,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-03,XII-B,Academic block,6.73,66,5.6,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-03,Physics lab,Science block,15.23,29,5.1,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-03,Computer lab,Science block,16.79,22,5.6,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-03,Library hall,Library block,11.46,19,6.3,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-03,Activity room,Activity block,6.39,25,5.7,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-06,XII-A,Academic block,9.15,59,5.9,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-06,XII-B,Academic block,7.55,49,5.7,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-06,Physics lab,Science block,13.72,46,5.2,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-06,Computer lab,Science block,17.97,38,5.0,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-06,Library hall,Library block,11.53,24,5.8,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-06,Activity room,Activity block,5.75,28,5.9,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-07,XII-A,Academic block,8.38,75,6.3,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-07,XII-B,Academic block,8.23,51,6.0,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-07,Physics lab,Science block,14.52,39,4.9,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-07,Computer lab,Science block,19.81,25,5.8,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-07,Library hall,Library block,12.15,12,5.3,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-07,Activity room,Activity block,5.37,21,6.4,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-08,XII-A,Academic block,9.88,55,5.2,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-08,XII-B,Academic block,7.61,76,5.8,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-08,Physics lab,Science block,13.16,42,5.5,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-08,Computer lab,Science block,17.71,30,5.7,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-08,Library hall,Library block,11.27,24,5.4,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-08,Activity room,Activity block,5.38,16,6.2,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-09,XII-A,Academic block,8.37,58,6.3,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-09,XII-B,Academic block,7.51,80,5.5,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-09,Physics lab,Science block,13.48,28,6.3,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-09,Computer lab,Science block,21.7,29,5.1,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-09,Library hall,Library block,11.52,18,5.3,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-09,Activity room,Activity block,5.83,21,6.2,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-10,XII-A,Academic block,8.52,77,5.2,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-10,XII-B,Academic block,7.39,46,4.6,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-10,Physics lab,Science block,14.89,35,5.8,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-10,Computer lab,Science block,18.78,46,6.0,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-10,Library hall,Library block,11.89,24,5.1,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-10,Activity room,Activity block,5.65,16,4.8,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-13,XII-A,Academic block,8.13,69,5.7,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-13,XII-B,Academic block,7.0,48,5.5,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-13,Physics lab,Science block,14.25,48,5.8,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-13,Computer lab,Science block,17.07,30,6.7,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-13,Library hall,Library block,11.67,39,6.8,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-13,Activity room,Activity block,5.61,23,5.8,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-14,XII-A,Academic block,8.88,74,5.6,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-14,XII-B,Academic block,7.3,51,5.4,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-14,Physics lab,Science block,13.16,41,5.2,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-14,Computer lab,Science block,18.89,42,5.7,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-14,Library hall,Library block,11.28,25,5.2,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-14,Activity room,Activity block,5.92,16,5.7,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-15,XII-A,Academic block,8.51,74,4.7,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-15,XII-B,Academic block,7.71,57,5.1,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-15,Physics lab,Science block,13.78,35,5.7,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-15,Computer lab,Science block,17.17,27,5.0,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-15,Library hall,Library block,12.15,25,4.8,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-15,Activity room,Activity block,6.0,7,6.6,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-16,XII-A,Academic block,7.46,73,5.8,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-16,XII-B,Academic block,6.36,66,6.1,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-16,Physics lab,Science block,14.52,42,6.1,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-16,Computer lab,Science block,18.23,38,5.4,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-16,Library hall,Library block,11.56,17,6.0,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-16,Activity room,Activity block,5.76,11,5.7,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-17,XII-A,Academic block,9.65,77,5.2,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-17,XII-B,Academic block,7.6,60,5.4,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-17,Physics lab,Science block,14.1,21,5.6,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-17,Computer lab,Science block,16.52,30,4.6,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-17,Library hall,Library block,9.67,17,6.0,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-17,Activity room,Activity block,6.8,19,6.2,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-20,XII-A,Academic block,8.32,54,5.6,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-20,XII-B,Academic block,7.46,60,5.7,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-20,Physics lab,Science block,14.64,33,4.6,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-20,Computer lab,Science block,17.68,34,5.3,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-20,Library hall,Library block,11.87,38,5.3,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-20,Activity room,Activity block,6.34,27,5.9,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-21,XII-A,Academic block,9.21,66,5.9,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-21,XII-B,Academic block,8.37,70,5.1,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-21,Physics lab,Science block,14.68,50,5.7,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-21,Computer lab,Science block,17.19,48,4.8,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-21,Library hall,Library block,11.44,24,4.8,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-21,Activity room,Activity block,6.59,22,4.8,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-22,XII-A,Academic block,8.91,66,4.4,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-22,XII-B,Academic block,6.8,66,5.9,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-22,Physics lab,Science block,14.19,40,5.8,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-22,Computer lab,Science block,17.7,45,5.6,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-22,Library hall,Library block,11.26,29,4.9,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-22,Activity room,Activity block,5.66,32,5.7,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-23,XII-A,Academic block,8.31,72,5.2,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-23,XII-B,Academic block,7.36,58,5.7,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-23,Physics lab,Science block,12.23,50,5.2,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-23,Computer lab,Science block,15.72,34,5.3,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-23,Library hall,Library block,11.13,15,5.7,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-23,Activity room,Activity block,7.74,9,5.7,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-24,XII-A,Academic block,8.29,71,4.4,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-24,XII-B,Academic block,6.54,67,5.5,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-24,Physics lab,Science block,15.83,34,5.6,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-24,Computer lab,Science block,22.19,29,5.0,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-24,Library hall,Library block,10.97,24,6.0,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-24,Activity room,Activity block,6.06,13,5.6,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-27,XII-A,Academic block,10.29,80,3.8,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-27,XII-B,Academic block,7.12,56,5.9,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-27,Physics lab,Science block,13.81,55,6.1,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-27,Computer lab,Science block,19.28,37,5.5,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-27,Library hall,Library block,11.3,35,5.8,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-27,Activity room,Activity block,5.83,30,5.6,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-28,XII-A,Academic block,8.45,63,5.2,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-28,XII-B,Academic block,6.83,41,6.1,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-28,Physics lab,Science block,14.63,38,6.1,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-28,Computer lab,Science block,18.63,38,4.0,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-28,Library hall,Library block,10.79,29,6.5,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-28,Activity room,Activity block,6.88,31,4.8,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-29,XII-A,Academic block,7.01,74,5.5,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-29,XII-B,Academic block,7.75,62,5.6,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-29,Physics lab,Science block,12.32,43,5.2,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-29,Computer lab,Science block,18.5,39,5.4,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-29,Library hall,Library block,11.28,24,6.0,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-29,Activity room,Activity block,6.24,15,5.1,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-30,XII-A,Academic block,9.69,69,6.1,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-30,XII-B,Academic block,7.43,59,5.1,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-30,Physics lab,Science block,14.13,42,5.9,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-30,Computer lab,Science block,16.18,31,5.4,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-30,Library hall,Library block,12.41,6,5.8,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-30,Activity room,Activity block,5.74,23,5.2,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-31,XII-A,Academic block,8.75,82,5.7,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-31,XII-B,Academic block,7.45,66,5.0,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-31,Physics lab,Science block,14.61,38,5.0,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-31,Computer lab,Science block,17.94,34,6.0,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-31,Library hall,Library block,10.96,20,6.4,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-07-31,Activity room,Activity block,6.47,30,5.9,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-08-03,XII-A,Academic block,8.43,66,5.3,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-08-03,XII-B,Academic block,7.75,64,4.6,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-08-03,Physics lab,Science block,13.96,28,5.6,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-08-03,Computer lab,Science block,16.27,25,5.6,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-08-03,Library hall,Library block,10.93,11,5.9,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-08-03,Activity room,Activity block,7.04,8,6.6,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-08-04,XII-A,Academic block,8.03,66,5.4,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-08-04,XII-B,Academic block,6.37,74,5.8,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-08-04,Physics lab,Science block,13.16,37,4.6,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-08-04,Computer lab,Science block,17.5,43,4.5,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-08-04,Library hall,Library block,10.62,26,6.1,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-08-04,Activity room,Activity block,6.65,16,5.1,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-08-05,XII-A,Academic block,8.81,67,5.3,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-08-05,XII-B,Academic block,7.82,77,5.7,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-08-05,Physics lab,Science block,13.78,44,4.4,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-08-05,Computer lab,Science block,17.97,27,6.9,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-08-05,Library hall,Library block,11.63,26,5.4,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-08-05,Activity room,Activity block,4.79,25,6.5,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-08-06,XII-A,Academic block,8.0,75,5.9,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-08-06,XII-B,Academic block,6.31,71,6.3,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-08-06,Physics lab,Science block,14.26,39,6.0,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-08-06,Computer lab,Science block,15.78,36,6.1,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-08-06,Library hall,Library block,9.91,32,5.2,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-08-06,Activity room,Activity block,5.0,19,4.9,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-08-07,XII-A,Academic block,8.72,60,6.1,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-08-07,XII-B,Academic block,6.77,66,5.1,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-08-07,Physics lab,Science block,13.64,49,5.6,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-08-07,Computer lab,Science block,17.43,25,6.2,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-08-07,Library hall,Library block,11.64,22,5.6,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.
+2026-08-07,Activity room,Activity block,5.51,11,5.0,synthetic_demonstration_not_school_meter,Synthetic classroom exercise. Not a DPS meter and not the Belgian reference house.

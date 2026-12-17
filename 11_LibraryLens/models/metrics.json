@@ -1,0 +1,14 @@
+{
+  "task": "Content-based book recommendation",
+  "algorithm": "TF-IDF cosine similarity",
+  "trained": true,
+  "evaluation_domain": "real_open_library_records",
+  "train_rows": 229,
+  "test_rows": 58,
+  "precision_at_5_same_first_subject": 0.25925925925925924,
+  "queries_scored": 54,
+  "split": "Random 80/20 split of Open Library works, seed 42. The vectoriser is fit only on the training works.",
+  "limitation": "Precision here means that a recommendation shares the query book's first Open Library subject. It is not a measure of whether a student liked the book. No school borrowing records were available. School availability is unknown.",
+  "training_date": "2026-11-27",
+  "seed": 42
+}

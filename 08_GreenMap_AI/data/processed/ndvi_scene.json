@@ -1,0 +1,16 @@
+{
+  "scene_id": "S2C_MSIL2A_20251114T053111_R105_T43RGM_20251114T092011",
+  "datetime": "2025-11-14T05:31:11Z",
+  "collection": "sentinel-2-l2a",
+  "cloud_cover_scene": 0.002309,
+  "bbox": [77.07, 28.47, 77.10, 28.50],
+  "place": "A rectangle over part of central Gurugram, about 77.07-77.10 E and 28.47-28.50 N. Not the whole district.",
+  "formula": "(B08-B04)/(B08+B04)",
+  "mean_ndvi": 0.10835479082882213,
+  "min_ndvi": -0.0247229326513214,
+  "max_ndvi": 0.35691868758915835,
+  "median_ndvi": 0.09432544156332207,
+  "std_ndvi": 0.06385562919671703,
+  "pixels": 97969,
+  "source": "Microsoft Planetary Computer, Sentinel-2 L2A bands B04 and B08, statistics request on 28 Nov 2026."
+}

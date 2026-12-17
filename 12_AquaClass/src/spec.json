@@ -1,0 +1,107 @@
+{
+  "title": "AquaClass",
+  "mark": "AC",
+  "icon": "\u25cc",
+  "kicker": "School water log",
+  "tagline": "Litres by block, once the school records them. No city water file is disguised as a school meter.",
+  "colors": {
+    "base": "light",
+    "bg": "#f2fbfb",
+    "panel": "#ffffff",
+    "ink": "#083344",
+    "muted": "#0e7490",
+    "accent": "#0f766e",
+    "on_accent": "#f0fdfa",
+    "warn": "#155e75",
+    "line": "#ccfbf1"
+  },
+  "banner": "There is no downloaded school meter series. Anomaly detection runs only on rows the group enters.",
+  "primary_file": "data/collected/observations.csv",
+  "date_col": "date",
+  "search_cols": [
+    "block",
+    "floor"
+  ],
+  "insight_kind": "collected",
+  "kpi_measures": [
+    [
+      "litres",
+      "Mean litres",
+      1
+    ]
+  ],
+  "charts": [
+    {
+      "type": "line",
+      "x": "date",
+      "y": "litres",
+      "color": "block",
+      "title": "Recorded litres"
+    },
+    {
+      "type": "bar_mean",
+      "x": "block",
+      "y": "litres",
+      "title": "Mean litres by block"
+    }
+  ],
+  "no_model_message": "A leakage model was not trained. Unusual use can be discussed only after the log has a baseline of real metre readings. A z-score on three invented days would not be evidence.",
+  "form_fields": [
+    {
+      "name": "date",
+      "label": "Date",
+      "kind": "date"
+    },
+    {
+      "name": "block",
+      "label": "Block",
+      "kind": "text"
+    },
+    {
+      "name": "floor",
+      "label": "Floor",
+      "kind": "text"
+    },
+    {
+      "name": "litres",
+      "label": "Litres read from the meter or tank log",
+      "kind": "number"
+    },
+    {
+      "name": "student_count",
+      "label": "Student count if it is already recorded by the school",
+      "kind": "text"
+    },
+    {
+      "name": "notes",
+      "label": "Meter id or note",
+      "kind": "text"
+    }
+  ],
+  "students": [
+    "Adit Agarwal \u2014 XII B",
+    "Anay Jain \u2014 XII B",
+    "Archit Jain \u2014 XII B",
+    "Hiten Goyal \u2014 XII B"
+  ],
+  "empty_message": "No school water rows yet. Enter readings from a meter book. Do not estimate litres from a monthly bill unless the bill is the source and the notes say so.",
+  "quality_note": "Litres per student should be calculated only when both litres and a real student count are present.",
+  "about": [
+    {
+      "heading": "Problem",
+      "body": "A leak or a left-open tap is visible only against a block's own history."
+    },
+    {
+      "heading": "Data gap",
+      "body": "Public groundwater tables and city supply timings do not say how many litres Block C used on a Tuesday. Those sources are used in JalTrack, not here."
+    },
+    {
+      "heading": "Method once data exist",
+      "body": "Plot each block, compare weekdays, and flag a day that is far from that block's own median. Report the threshold. Do not call a single high day a confirmed leak."
+    },
+    {
+      "heading": "Privacy",
+      "body": "Do not attach student names to a water row."
+    }
+  ]
+}

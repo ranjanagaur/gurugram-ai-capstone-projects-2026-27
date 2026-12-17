@@ -1,0 +1,143 @@
+{
+  "title": "CleanGurugram",
+  "mark": "CG",
+  "icon": "\u267b",
+  "kicker": "Mapped waste facilities",
+  "tagline": "Public bins and recycling points from OpenStreetMap, plus a log for waste you actually see.",
+  "colors": {
+    "base": "dark",
+    "bg": "#121815",
+    "panel": "#1c2820",
+    "ink": "#e7f2ea",
+    "muted": "#b7c9bc",
+    "accent": "#3f8f5b",
+    "on_accent": "#e8f5e9",
+    "warn": "#d4a017",
+    "line": "#2c4033"
+  },
+  "banner": "A mapped bin is infrastructure. It is not a measurement of garbage on the ground.",
+  "primary_file": "data/processed/waste_facilities.csv",
+  "zone_col": "zone",
+  "lat_col": "latitude",
+  "lon_col": "longitude",
+  "popup_cols": [
+    "amenity",
+    "name",
+    "recycling_type",
+    "zone"
+  ],
+  "search_cols": [
+    "amenity",
+    "name",
+    "zone"
+  ],
+  "insight_kind": "waste",
+  "kpi_measures": [],
+  "charts": [
+    {
+      "type": "bar_count",
+      "x": "amenity",
+      "y": "latitude",
+      "title": "Mapped facilities by type"
+    },
+    {
+      "type": "bar_count",
+      "x": "zone",
+      "y": "latitude",
+      "title": "Mapped facilities by nearest sampling zone"
+    }
+  ],
+  "no_model_message": "Waste volume was not modelled. OpenStreetMap does not contain how full a bin was. A classifier needs labeled photographs from the group.",
+  "form_fields": [
+    {
+      "name": "date",
+      "label": "Date",
+      "kind": "date"
+    },
+    {
+      "name": "location_name",
+      "label": "Place",
+      "kind": "text"
+    },
+    {
+      "name": "zone",
+      "label": "Sampling zone",
+      "kind": "text"
+    },
+    {
+      "name": "latitude",
+      "label": "Latitude, if verified",
+      "kind": "text"
+    },
+    {
+      "name": "longitude",
+      "label": "Longitude, if verified",
+      "kind": "text"
+    },
+    {
+      "name": "waste_type",
+      "label": "What you saw",
+      "kind": "select",
+      "options": [
+        "mixed litter",
+        "household waste",
+        "construction debris",
+        "green waste",
+        "drain blockage",
+        "other"
+      ]
+    },
+    {
+      "name": "accumulation",
+      "label": "Accumulation in your words",
+      "kind": "select",
+      "options": [
+        "small",
+        "moderate",
+        "large",
+        "not sure"
+      ]
+    },
+    {
+      "name": "collection_seen",
+      "label": "Was collection happening?",
+      "kind": "select",
+      "options": [
+        "yes",
+        "no",
+        "not sure"
+      ]
+    },
+    {
+      "name": "notes",
+      "label": "Notes",
+      "kind": "text"
+    }
+  ],
+  "students": [
+    "Sharanya Bhatia \u2014 XII C",
+    "Shrishti Das \u2014 XII C",
+    "Pranjal Singh \u2014 XII C",
+    "Nupur Tamrakar \u2014 XII C"
+  ],
+  "empty_message": "Waste-facility extract not found.",
+  "quality_note": "Nodes tagged amenity=waste_basket, waste_disposal or recycling inside the Gurugram bounding boxes. Absence from this extract is not absence from the street. OpenStreetMap is incomplete and is licensed under the Open Database Licence.",
+  "about": [
+    {
+      "heading": "Problem",
+      "body": "Waste planning needs two facts that are often confused: where a bin is supposed to be, and where waste has actually gathered."
+    },
+    {
+      "heading": "Map",
+      "body": "Facility points come from OpenStreetMap via the Overpass API. The nearest sampling zone is a distance to a geocoded centre, not a ward boundary."
+    },
+    {
+      "heading": "Observations",
+      "body": "Type, amount and whether a collection vehicle was seen are stored only from the form. Photographs should not include faces."
+    },
+    {
+      "heading": "Recommendations",
+      "body": "The insight text names zones with fewer mapped facilities in this extract. It does not call a locality dirty."
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "title": "ShopSmart",
+  "mark": "SS",
+  "icon": "\u25a4",
+  "kicker": "Reference retail series",
+  "tagline": "Weekly units from a public UK online retailer, and an import path for a real local shop.",
+  "colors": {
+    "base": "light",
+    "bg": "#f5f3ff",
+    "panel": "#ffffff",
+    "ink": "#312e81",
+    "muted": "#6d28d9",
+    "accent": "#4c1d95",
+    "on_accent": "#f5f3ff",
+    "warn": "#7c3aed",
+    "line": "#ddd6fe"
+  },
+  "banner": "UCI Online Retail is a UK gift retailer from 2010\u20132011. It is not a shop in Gurugram. Stock alerts need a local inventory column.",
+  "primary_file": "data/processed/reference_weekly_sales.csv",
+  "date_col": "week",
+  "insight_kind": "retail",
+  "model_file": "models/reference_weekly_units.joblib",
+  "predict_title": "Next-week units in the reference dataset",
+  "predict_label": "Predicted units",
+  "kpi_measures": [
+    [
+      "units",
+      "Mean weekly units",
+      0
+    ],
+    [
+      "invoices",
+      "Mean weekly invoices",
+      0
+    ]
+  ],
+  "charts": [
+    {
+      "type": "line",
+      "x": "week",
+      "y": "units",
+      "title": "Reference dataset: units by week"
+    },
+    {
+      "type": "scatter",
+      "x": "invoices",
+      "y": "units",
+      "title": "Units and invoices"
+    }
+  ],
+  "students": [
+    "Akshay Chaudhary \u2014 XII E",
+    "Atharv Verma \u2014 XII E",
+    "Devansh Yadav \u2014 XII E"
+  ],
+  "empty_message": "Reference retail file not found. Use Shop Import for a local CSV.",
+  "quality_note": "Negative quantities in the source were treated as returns and removed before weekly totals. That choice changes the total and is documented.",
+  "about": [
+    {
+      "heading": "Problem",
+      "body": "A neighbourhood shop needs a forecast of its own products, not a national story about retail."
+    },
+    {
+      "heading": "Reference series",
+      "body": "The UCI Online Retail dataset is public teaching data. Weekly units and invoice counts were aggregated. The model predicts next week's units from recent weeks. The test period is the latest part of 2010\u20132011."
+    },
+    {
+      "heading": "Local file",
+      "body": "Import date, product, category, units_sold and stock_on_hand. Shortage alerts are calculated only from stock_on_hand in that file."
+    },
+    {
+      "heading": "Limit",
+      "body": "Do not tell a Gurugram shop to order a quantity that was learned from the UK series."
+    }
+  ]
+}

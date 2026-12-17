@@ -1,0 +1,115 @@
+{
+  "title": "AirScope",
+  "mark": "AS",
+  "icon": "\u25cc",
+  "kicker": "Environmental intelligence",
+  "tagline": "Indicative air quality for Gurugram sampling zones, from a public atmospheric model.",
+  "colors": {
+    "base": "dark",
+    "bg": "#07111f",
+    "panel": "#10243a",
+    "ink": "#e7f0ef",
+    "muted": "#9eb0c3",
+    "accent": "#1fa97a",
+    "on_accent": "#042016",
+    "warn": "#e0a100",
+    "line": "#1d3b52"
+  },
+  "banner": "These concentrations come from the Open-Meteo Air Quality API (CAMS), not from CPCB station monitors. Several zones can share one model cell.",
+  "primary_file": "data/processed/daily_air_quality.csv",
+  "date_col": "date",
+  "zone_col": "zone",
+  "lat_col": "latitude",
+  "lon_col": "longitude",
+  "map_value": "pm2_5",
+  "popup_cols": [
+    "zone",
+    "date",
+    "pm2_5",
+    "pm10",
+    "indicative_aqi",
+    "aqi_category"
+  ],
+  "search_cols": [
+    "zone",
+    "aqi_category",
+    "dominant_pollutant"
+  ],
+  "insight_kind": "air",
+  "model_file": "models/pm25_next_day.joblib",
+  "predict_title": "Next-day PM2.5",
+  "predict_label": "Predicted next-day PM2.5 (\u00b5g/m\u00b3)",
+  "kpi_measures": [
+    [
+      "pm2_5",
+      "Mean PM2.5",
+      1
+    ],
+    [
+      "pm10",
+      "Mean PM10",
+      1
+    ],
+    [
+      "indicative_aqi",
+      "Mean indicative AQI",
+      0
+    ]
+  ],
+  "charts": [
+    {
+      "type": "line",
+      "x": "date",
+      "y": "pm2_5",
+      "color": "zone",
+      "title": "Daily mean PM2.5 by sampling zone"
+    },
+    {
+      "type": "bar_mean",
+      "x": "zone",
+      "y": "pm2_5",
+      "title": "Mean PM2.5 in the current filter"
+    },
+    {
+      "type": "scatter",
+      "x": "relative_humidity_2m_mean",
+      "y": "pm2_5",
+      "color": "zone",
+      "title": "PM2.5 and relative humidity"
+    },
+    {
+      "type": "bar_count",
+      "x": "aqi_category",
+      "y": "pm2_5",
+      "title": "Days by indicative AQI category"
+    }
+  ],
+  "footnote": "Health bands follow CPCB category names. Good: little expected impact. Satisfactory: sensitive people may feel mild discomfort. Moderate: people with asthma, lung disease or heart disease may feel breathing discomfort. Poor: longer exposure may discomfort most people. Very Poor: longer exposure may lead to respiratory illness. Severe: healthy people may be affected, and people who are already ill may be seriously affected. This is a paraphrase of public CPCB guidance, not a medical diagnosis. The indicative index uses daily means. CPCB's published method uses specific averaging periods, at least 16 hours, and at least three pollutants including PM.",
+  "students": [
+    "Aditya Singh \u2014 XII C",
+    "Vibhor Shukla \u2014 XII B",
+    "Kanav Chhabra \u2014 XII C",
+    "Chetan Tiwari \u2014 XII B",
+    "Aarush Pandey \u2014 XII A"
+  ],
+  "empty_message": "Daily air-quality file not found. Run the data build before opening the dashboard.",
+  "quality_note": "A day is given an indicative AQI only when at least 16 hourly values and three pollutants, including PM2.5 or PM10, are present. US AQI from the API is stored as us_aqi_mean and is not shown as the Indian index.",
+  "about": [
+    {
+      "heading": "Problem",
+      "body": "Gurugram residents and students hear a single AQI number, but it is hard to see how particulate pollution and weather moved together over several years, or whether a city-wide model can tell sectors apart."
+    },
+    {
+      "heading": "What this application uses",
+      "body": "Hourly CAMS fields for PM2.5, PM10, nitrogen dioxide, sulphur dioxide, carbon monoxide and ozone were requested from the Open-Meteo Air Quality API for 12 geocoded sampling zones, then averaged to days. Weather comes from the Open-Meteo historical weather archive. Coordinates were returned by Nominatim and checked against a Haryana bounding box."
+    },
+    {
+      "heading": "Model",
+      "body": "The model predicts the next day's mean PM2.5 from the current day's pollutants and weather. Training, validation and test periods are consecutive blocks of dates. A historical-mean baseline is reported beside the selected model. The PM2.5 sub-index is a CPCB formula applied to a prediction; it is not a full official AQI."
+    },
+    {
+      "heading": "What it does not do",
+      "body": "It does not read CPCB or HSPCB monitors. OpenAQ and data.gov.in were not used because they required an API key. Equal values in neighbouring zones must not be described as independent station readings."
+    }
+  ]
+}

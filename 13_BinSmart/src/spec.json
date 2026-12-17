@@ -1,0 +1,86 @@
+{
+  "title": "BinSmart",
+  "mark": "BS",
+  "icon": "\u25a2",
+  "kicker": "Image measurements",
+  "tagline": "Inspect a waste photograph. A class is recorded only when you assign it.",
+  "colors": {
+    "base": "light",
+    "bg": "#f4f7f5",
+    "panel": "#ffffff",
+    "ink": "#1f2933",
+    "muted": "#3f6212",
+    "accent": "#4d7c0f",
+    "on_accent": "#f7fee7",
+    "warn": "#365314",
+    "line": "#d9e7c7"
+  },
+  "banner": "No waste-image model is loaded. Colour and edge figures are not a recycling category.",
+  "primary_file": "data/collected/observations.csv",
+  "search_cols": [
+    "waste_category"
+  ],
+  "insight_kind": "collected",
+  "kpi_measures": [],
+  "charts": [
+    {
+      "type": "bar_count",
+      "x": "waste_category",
+      "y": "notes",
+      "title": "Labels the group has saved"
+    }
+  ],
+  "vision_warning": "Do not read the measurements as paper, plastic, metal or organic. Those classes need a labeled training set and a reported confusion matrix.",
+  "no_model_message": "TrashNet and similar image collections were not downloaded as a verified, licensed training set in this build. Accuracy is therefore not stated.",
+  "form_fields": [
+    {
+      "name": "image_file",
+      "label": "File name",
+      "kind": "text"
+    },
+    {
+      "name": "waste_category",
+      "label": "Category you assign",
+      "kind": "select",
+      "options": [
+        "paper",
+        "plastic",
+        "metal",
+        "glass",
+        "organic",
+        "mixed",
+        "not sure"
+      ]
+    },
+    {
+      "name": "notes",
+      "label": "Where the photo was taken, without personal data",
+      "kind": "text"
+    }
+  ],
+  "students": [
+    "Jaya Krishna Dinesh \u2014 XII B",
+    "Kshitij Chaudhary \u2014 XII B",
+    "Madhav Kocher \u2014 XII B"
+  ],
+  "empty_message": "No labeled waste images have been saved.",
+  "quality_note": "A future training folder should store images under data/raw/labeled_images/<category>/ and keep a manifest CSV. Do not mix unlabeled uploads into the accuracy calculation.",
+  "about": [
+    {
+      "heading": "Problem",
+      "body": "Sorting waste depends on the material, and a photograph is only a clue."
+    },
+    {
+      "heading": "Laboratory",
+      "body": "OpenCV reports sharpness, edge share and mean colour so the group can show that an image was actually processed."
+    },
+    {
+      "heading": "Training standard",
+      "body": "A model should be trained on labeled images, tested on images that were not in training, and shown with a confusion matrix. That standard is not met yet, so no accuracy is displayed."
+    },
+    {
+      "heading": "Guidance",
+      "body": "General recycling practice still matters: keep the photograph of the object, not of a person, and follow the school's own disposal rules rather than a model that has not been trained."
+    }
+  ]
+}

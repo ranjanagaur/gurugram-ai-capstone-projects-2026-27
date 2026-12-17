@@ -1,0 +1,54 @@
+{
+  "selected_model": "Linear regression",
+  "selection_rule": "Lowest validation MAE. Linear regression is kept when its validation MAE is within 2 percent of the best model.",
+  "validation_comparison": [
+    {
+      "model": "Historical mean baseline",
+      "val_mae": 39495.114285714284,
+      "val_rmse": 48574.44303636492,
+      "val_r2": -1.5980491650276027
+    },
+    {
+      "model": "Linear regression",
+      "val_mae": 39823.21925103776,
+      "val_rmse": 51513.31228788079,
+      "val_r2": -1.921935720288909
+    },
+    {
+      "model": "Random forest",
+      "val_mae": 40040.93916021826,
+      "val_rmse": 50741.903057553245,
+      "val_r2": -1.8350792842821182
+    },
+    {
+      "model": "Gradient boosting",
+      "val_mae": 46058.85956998683,
+      "val_rmse": 60489.42000499518,
+      "val_r2": -3.028937653100072
+    }
+  ],
+  "test_mae": 99197.00833754006,
+  "test_rmse": 103651.83905366351,
+  "test_r2": -11.490378202472876,
+  "baseline_test_mae": 90137.11071428569,
+  "baseline_test_rmse": 94788.48626628538,
+  "baseline_test_r2": -9.44558434932775,
+  "train_rows": 35,
+  "validation_rows": 8,
+  "test_rows": 8,
+  "features": [
+    "units",
+    "units_lag2",
+    "invoices",
+    "month"
+  ],
+  "target": "units_next",
+  "seed": 42,
+  "training_date": "2026-11-27",
+  "evaluation_domain": "uci_online_retail_uk",
+  "task": "Next-week units regression on a public reference retailer",
+  "split": "Time split. Train before 2011-08-15 00:00:00, validation until 2011-10-10 00:00:00, test after 2011-10-10 00:00:00.",
+  "limitation": "UCI Online Retail is a UK online gift retailer from 2010 to 2011. Metrics are not Gurugram shop results. Negative quantities were removed as returns before weekly totals were calculated. Stock-on-hand alerts need a local inventory file. The reference series has only about one year of weeks, which is a thin sample for a forecast.",
+  "trained": true,
+  "interpretation": "On the held-out weeks, the historical-mean baseline MAE was lower than the selected linear model, and test R-squared was negative. Do not use this forecast to choose a stock quantity."
+}
