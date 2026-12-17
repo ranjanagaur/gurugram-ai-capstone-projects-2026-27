@@ -39,32 +39,33 @@ The hub sidebar lists every project and loads that folder’s `src.product.main(
 
 ## Live demos
 
-**Capstone Hub (all 18 in one app):**  
+Open the **Capstone Hub**, then choose the studio in the sidebar dropdown (or gallery buttons):
+
 https://ranjanagaur-gurugram-ai-capstone-projects-2026-27-hubapp-kqanyd.streamlit.app/
 
-| Project | Folder | Live demo URL |
+| Project | Folder | Live demo |
 | --- | --- | --- |
-| Capstone Hub | `hub/app.py` | https://ranjanagaur-gurugram-ai-capstone-projects-2026-27-hubapp-kqanyd.streamlit.app/ |
-| AirScope | `01_AirScope` | https://ranjanagaur-gurugram-ai-capstone-projects-01-airscopeapp-v3w5jg.streamlit.app/ |
-| TrafficPulse | `02_TrafficPulse` | _pending — Create app with Main file `02_TrafficPulse/app.py`_ |
-| TransitWise | `03_TransitWise` | _pending — Create app with Main file `03_TransitWise/app.py`_ |
-| RoadCare AI | `04_RoadCare_AI` | _pending — Create app with Main file `04_RoadCare_AI/app.py`_ |
-| RainRoute | `05_RainRoute` | _pending — Create app with Main file `05_RainRoute/app.py`_ |
-| JalTrack | `06_JalTrack` | _pending — Create app with Main file `06_JalTrack/app.py`_ |
-| CleanGurugram | `07_CleanGurugram` | _pending — Create app with Main file `07_CleanGurugram/app.py`_ |
-| GreenMap AI | `08_GreenMap_AI` | _pending — Create app with Main file `08_GreenMap_AI/app.py`_ |
-| ClassSense | `09_ClassSense` | _pending — Create app with Main file `09_ClassSense/app.py`_ |
-| FoodWise | `10_FoodWise` | _pending — Create app with Main file `10_FoodWise/app.py`_ |
-| LibraryLens | `11_LibraryLens` | _pending — Create app with Main file `11_LibraryLens/app.py`_ |
-| AquaClass | `12_AquaClass` | _pending — Create app with Main file `12_AquaClass/app.py`_ |
-| BinSmart | `13_BinSmart` | _pending — Create app with Main file `13_BinSmart/app.py`_ |
-| PlantPal | `14_PlantPal` | _pending — Create app with Main file `14_PlantPal/app.py`_ |
-| DustWatch | `15_DustWatch` | _pending — Create app with Main file `15_DustWatch/app.py`_ |
-| ShopSmart | `16_ShopSmart` | _pending — Create app with Main file `16_ShopSmart/app.py`_ |
-| ParkPulse | `17_ParkPulse` | _pending — Create app with Main file `17_ParkPulse/app.py`_ |
-| CivicVoice | `18_CivicVoice` | _pending — Create app with Main file `18_CivicVoice/app.py`_ |
+| Capstone Hub | `hub/app.py` | [Open Hub](https://ranjanagaur-gurugram-ai-capstone-projects-2026-27-hubapp-kqanyd.streamlit.app/) |
+| AirScope | `01_AirScope` | [Hub → select AirScope](https://ranjanagaur-gurugram-ai-capstone-projects-2026-27-hubapp-kqanyd.streamlit.app/) · [dedicated app](https://ranjanagaur-gurugram-ai-capstone-projects-01-airscopeapp-v3w5jg.streamlit.app/) |
+| TrafficPulse | `02_TrafficPulse` | [Hub → select TrafficPulse](https://ranjanagaur-gurugram-ai-capstone-projects-2026-27-hubapp-kqanyd.streamlit.app/) |
+| TransitWise | `03_TransitWise` | [Hub → select TransitWise](https://ranjanagaur-gurugram-ai-capstone-projects-2026-27-hubapp-kqanyd.streamlit.app/) |
+| RoadCare AI | `04_RoadCare_AI` | [Hub → select RoadCare AI](https://ranjanagaur-gurugram-ai-capstone-projects-2026-27-hubapp-kqanyd.streamlit.app/) |
+| RainRoute | `05_RainRoute` | [Hub → select RainRoute](https://ranjanagaur-gurugram-ai-capstone-projects-2026-27-hubapp-kqanyd.streamlit.app/) |
+| JalTrack | `06_JalTrack` | [Hub → select JalTrack](https://ranjanagaur-gurugram-ai-capstone-projects-2026-27-hubapp-kqanyd.streamlit.app/) |
+| CleanGurugram | `07_CleanGurugram` | [Hub → select CleanGurugram](https://ranjanagaur-gurugram-ai-capstone-projects-2026-27-hubapp-kqanyd.streamlit.app/) |
+| GreenMap AI | `08_GreenMap_AI` | [Hub → select GreenMap AI](https://ranjanagaur-gurugram-ai-capstone-projects-2026-27-hubapp-kqanyd.streamlit.app/) |
+| ClassSense | `09_ClassSense` | [Hub → select ClassSense](https://ranjanagaur-gurugram-ai-capstone-projects-2026-27-hubapp-kqanyd.streamlit.app/) |
+| FoodWise | `10_FoodWise` | [Hub → select FoodWise](https://ranjanagaur-gurugram-ai-capstone-projects-2026-27-hubapp-kqanyd.streamlit.app/) |
+| LibraryLens | `11_LibraryLens` | [Hub → select LibraryLens](https://ranjanagaur-gurugram-ai-capstone-projects-2026-27-hubapp-kqanyd.streamlit.app/) |
+| AquaClass | `12_AquaClass` | [Hub → select AquaClass](https://ranjanagaur-gurugram-ai-capstone-projects-2026-27-hubapp-kqanyd.streamlit.app/) |
+| BinSmart | `13_BinSmart` | [Hub → select BinSmart](https://ranjanagaur-gurugram-ai-capstone-projects-2026-27-hubapp-kqanyd.streamlit.app/) |
+| PlantPal | `14_PlantPal` | [Hub → select PlantPal](https://ranjanagaur-gurugram-ai-capstone-projects-2026-27-hubapp-kqanyd.streamlit.app/) |
+| DustWatch | `15_DustWatch` | [Hub → select DustWatch](https://ranjanagaur-gurugram-ai-capstone-projects-2026-27-hubapp-kqanyd.streamlit.app/) |
+| ShopSmart | `16_ShopSmart` | [Hub → select ShopSmart](https://ranjanagaur-gurugram-ai-capstone-projects-2026-27-hubapp-kqanyd.streamlit.app/) |
+| ParkPulse | `17_ParkPulse` | [Hub → select ParkPulse](https://ranjanagaur-gurugram-ai-capstone-projects-2026-27-hubapp-kqanyd.streamlit.app/) |
+| CivicVoice | `18_CivicVoice` | [Hub → select CivicVoice](https://ranjanagaur-gurugram-ai-capstone-projects-2026-27-hubapp-kqanyd.streamlit.app/) |
 
-**Per-project Create app settings (same for each):** Repository `ranjanagaur/gurugram-ai-capstone-projects-2026-27`, Branch `main`, Main file path as in the table. Streamlit Cloud has no public create API — after each Deploy, paste the `*.streamlit.app` URL (batches OK) so this table can be filled and pushed.
+**Optional:** separate Streamlit Cloud apps per folder (`01_AirScope/app.py` … `18_CivicVoice/app.py`) are not required. AirScope already has a dedicated deploy; other per-app URLs can be added later if useful. See `deployment/STREAMLIT_CLOUD_CREATE_18.html` for Create-app shortcuts.
 
 ## Project folders
 
