@@ -45,27 +45,27 @@ https://ranjanagaur-gurugram-ai-capstone-projects-2026-27-hubapp-kqanyd.streamli
 
 | Project | Folder | Live demo |
 | --- | --- | --- |
-| Capstone Hub | `hub/app.py` | [Open Hub](https://ranjanagaur-gurugram-ai-capstone-projects-2026-27-hubapp-kqanyd.streamlit.app/) |
-| AirScope | `01_AirScope` | [dedicated app](https://ranjanagaur-gurugram-ai-capstone-projects-01-airscopeapp-v3w5jg.streamlit.app/) · [Hub → select AirScope](https://ranjanagaur-gurugram-ai-capstone-projects-2026-27-hubapp-kqanyd.streamlit.app/) |
-| TrafficPulse | `02_TrafficPulse` | [dedicated app](https://ranjanagaur-gurugram-ai-capstone-proj-02-trafficpulseapp-dzctmc.streamlit.app/) · [Hub → select TrafficPulse](https://ranjanagaur-gurugram-ai-capstone-projects-2026-27-hubapp-kqanyd.streamlit.app/) |
-| TransitWise | `03_TransitWise` | [dedicated app](https://ranjanagaur-gurugram-ai-capstone-proje-03-transitwiseapp-t5lvf7.streamlit.app/) · [Hub → select TransitWise](https://ranjanagaur-gurugram-ai-capstone-projects-2026-27-hubapp-kqanyd.streamlit.app/) |
-| RoadCare AI | `04_RoadCare_AI` | [dedicated app](https://ranjanagaur-gurugram-ai-capstone-proje-04-roadcare-aiapp-lkrzxs.streamlit.app/) · [Hub → select RoadCare AI](https://ranjanagaur-gurugram-ai-capstone-projects-2026-27-hubapp-kqanyd.streamlit.app/) |
-| RainRoute | `05_RainRoute` | [dedicated app](https://ranjanagaur-gurugram-ai-capstone-project-05-rainrouteapp-7fzucw.streamlit.app/) · [Hub → select RainRoute](https://ranjanagaur-gurugram-ai-capstone-projects-2026-27-hubapp-kqanyd.streamlit.app/) |
-| JalTrack | `06_JalTrack` | [dedicated app](https://ranjanagaur-gurugram-ai-capstone-projects-06-jaltrackapp-w8aynn.streamlit.app/) · [Hub → select JalTrack](https://ranjanagaur-gurugram-ai-capstone-projects-2026-27-hubapp-kqanyd.streamlit.app/) |
-| CleanGurugram | `07_CleanGurugram` | [dedicated app](https://ranjanagaur-gurugram-ai-capstone-pro-07-cleangurugramapp-vhigiq.streamlit.app/) · [Hub → select CleanGurugram](https://ranjanagaur-gurugram-ai-capstone-projects-2026-27-hubapp-kqanyd.streamlit.app/) |
-| GreenMap AI | `08_GreenMap_AI` | [dedicated app](https://ranjanagaur-gurugram-ai-capstone-proje-08-greenmap-aiapp-qqk4h7.streamlit.app/) · [Hub → select GreenMap AI](https://ranjanagaur-gurugram-ai-capstone-projects-2026-27-hubapp-kqanyd.streamlit.app/) |
-| ClassSense | `09_ClassSense` | [Hub → select ClassSense](https://ranjanagaur-gurugram-ai-capstone-projects-2026-27-hubapp-kqanyd.streamlit.app/) _(dedicated pending)_ |
-| FoodWise | `10_FoodWise` | [dedicated app](https://ranjanagaur-gurugram-ai-capstone-projects-10-foodwiseapp-imitek.streamlit.app/) · [Hub → select FoodWise](https://ranjanagaur-gurugram-ai-capstone-projects-2026-27-hubapp-kqanyd.streamlit.app/) |
-| LibraryLens | `11_LibraryLens` | [dedicated app](https://ranjanagaur-gurugram-ai-capstone-proje-11-librarylensapp-ihprrx.streamlit.app/) · [Hub → select LibraryLens](https://ranjanagaur-gurugram-ai-capstone-projects-2026-27-hubapp-kqanyd.streamlit.app/) |
-| AquaClass | `12_AquaClass` | [dedicated app](https://ranjanagaur-gurugram-ai-capstone-project-12-aquaclassapp-p7hb9l.streamlit.app/) · [Hub → select AquaClass](https://ranjanagaur-gurugram-ai-capstone-projects-2026-27-hubapp-kqanyd.streamlit.app/) |
-| BinSmart | `13_BinSmart` | [dedicated app](https://ranjanagaur-gurugram-ai-capstone-projects-13-binsmartapp-njiyln.streamlit.app/) · [Hub → select BinSmart](https://ranjanagaur-gurugram-ai-capstone-projects-2026-27-hubapp-kqanyd.streamlit.app/) |
-| PlantPal | `14_PlantPal` | [dedicated app](https://ranjanagaur-gurugram-ai-capstone-projects-14-plantpalapp-tboarj.streamlit.app/) · [Hub → select PlantPal](https://ranjanagaur-gurugram-ai-capstone-projects-2026-27-hubapp-kqanyd.streamlit.app/) |
-| DustWatch | `15_DustWatch` | [Hub → select DustWatch](https://ranjanagaur-gurugram-ai-capstone-projects-2026-27-hubapp-kqanyd.streamlit.app/) _(dedicated pending)_ |
-| ShopSmart | `16_ShopSmart` | [dedicated app](https://ranjanagaur-gurugram-ai-capstone-project-16-shopsmartapp-7cjqan.streamlit.app/) · [Hub → select ShopSmart](https://ranjanagaur-gurugram-ai-capstone-projects-2026-27-hubapp-kqanyd.streamlit.app/) |
-| ParkPulse | `17_ParkPulse` | [dedicated app](https://ranjanagaur-gurugram-ai-capstone-project-17-parkpulseapp-nkqk8g.streamlit.app/) · [Hub → select ParkPulse](https://ranjanagaur-gurugram-ai-capstone-projects-2026-27-hubapp-kqanyd.streamlit.app/) |
-| CivicVoice | `18_CivicVoice` | [dedicated app](https://ranjanagaur-gurugram-ai-capstone-projec-18-civicvoiceapp-hty9iy.streamlit.app/) · [Hub → select CivicVoice](https://ranjanagaur-gurugram-ai-capstone-projects-2026-27-hubapp-kqanyd.streamlit.app/) |
+| Capstone Hub | `hub/app.py` | https://ranjanagaur-gurugram-ai-capstone-projects-2026-27-hubapp-kqanyd.streamlit.app/ |
+| AirScope | `01_AirScope` | https://ranjanagaur-gurugram-ai-capstone-projects-01-airscopeapp-v3w5jg.streamlit.app/ |
+| TrafficPulse | `02_TrafficPulse` | https://ranjanagaur-gurugram-ai-capstone-proj-02-trafficpulseapp-dzctmc.streamlit.app/ |
+| TransitWise | `03_TransitWise` | https://ranjanagaur-gurugram-ai-capstone-proje-03-transitwiseapp-t5lvf7.streamlit.app/ |
+| RoadCare AI | `04_RoadCare_AI` | https://ranjanagaur-gurugram-ai-capstone-proje-04-roadcare-aiapp-lkrzxs.streamlit.app/ |
+| RainRoute | `05_RainRoute` | https://ranjanagaur-gurugram-ai-capstone-project-05-rainrouteapp-7fzucw.streamlit.app/ |
+| JalTrack | `06_JalTrack` | https://ranjanagaur-gurugram-ai-capstone-projects-06-jaltrackapp-w8aynn.streamlit.app/ |
+| CleanGurugram | `07_CleanGurugram` | https://ranjanagaur-gurugram-ai-capstone-pro-07-cleangurugramapp-vhigiq.streamlit.app/ |
+| GreenMap AI | `08_GreenMap_AI` | https://ranjanagaur-gurugram-ai-capstone-proje-08-greenmap-aiapp-qqk4h7.streamlit.app/ |
+| ClassSense | `09_ClassSense` | https://ranjanagaur-gurugram-ai-capstone-projec-09-classsenseapp-odvwlx.streamlit.app/ |
+| FoodWise | `10_FoodWise` | https://ranjanagaur-gurugram-ai-capstone-projects-10-foodwiseapp-imitek.streamlit.app/ |
+| LibraryLens | `11_LibraryLens` | https://ranjanagaur-gurugram-ai-capstone-proje-11-librarylensapp-ihprrx.streamlit.app/ |
+| AquaClass | `12_AquaClass` | https://ranjanagaur-gurugram-ai-capstone-project-12-aquaclassapp-p7hb9l.streamlit.app/ |
+| BinSmart | `13_BinSmart` | https://ranjanagaur-gurugram-ai-capstone-projects-13-binsmartapp-njiyln.streamlit.app/ |
+| PlantPal | `14_PlantPal` | https://ranjanagaur-gurugram-ai-capstone-projects-14-plantpalapp-tboarj.streamlit.app/ |
+| DustWatch | `15_DustWatch` | https://ranjanagaur-gurugram-ai-capstone-project-15-dustwatchapp-hwuuvm.streamlit.app/ |
+| ShopSmart | `16_ShopSmart` | https://ranjanagaur-gurugram-ai-capstone-project-16-shopsmartapp-7cjqan.streamlit.app/ |
+| ParkPulse | `17_ParkPulse` | https://ranjanagaur-gurugram-ai-capstone-project-17-parkpulseapp-nkqk8g.streamlit.app/ |
+| CivicVoice | `18_CivicVoice` | https://ranjanagaur-gurugram-ai-capstone-projec-18-civicvoiceapp-hty9iy.streamlit.app/ |
 
-**Still pending dedicated apps:** `09_ClassSense`, `15_DustWatch` (Hub fallback above). See `deployment/STREAMLIT_CLOUD_CREATE_18.html` for Create-app shortcuts.
+Each studio also opens from the Capstone Hub sidebar. Create-app checklist: `deployment/STREAMLIT_CLOUD_CREATE_18.html`.
 
 ## Project folders
 
