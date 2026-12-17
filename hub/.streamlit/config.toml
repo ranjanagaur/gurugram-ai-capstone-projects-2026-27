@@ -1,0 +1,13 @@
+[client]
+toolbarMode = "minimal"
+
+# High-contrast defaults for the Capstone Hub gallery.
+# Project folders also ship their own .streamlit/config.toml, but Cloud only
+# loads config for the deployed entry (hub) / repo root — not each studio folder.
+[theme]
+base = "light"
+primaryColor = "#0b6e4f"
+backgroundColor = "#f4f6f8"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#12141a"
+font = "sans serif"

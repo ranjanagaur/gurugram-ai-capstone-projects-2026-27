@@ -112,6 +112,64 @@ def _clear_non_hub_state() -> None:
         del st.session_state[key]
 
 
+def _inject_contrast_css(meta: dict) -> None:
+    """Align Streamlit theme tokens with the studio palette.
+
+    Cloud loads hub/repo theme only. Dark studios paint .stApp dark via CSS while
+    Streamlit widgets still use the hub light textColor (near-black) — unreadable.
+    Push ink/bg onto theme variables and common text selectors after product.main().
+    """
+    colors = meta.get("colors") or {}
+    bg = colors.get("bg", "#f4f6f8")
+    ink = colors.get("ink", "#12141a")
+    panel = colors.get("panel", "#ffffff")
+    muted = colors.get("muted", "#5c6578")
+    line = colors.get("line", "#d5dae3")
+    st.markdown(
+        f"""
+        <style>
+        :root {{
+          --text-color: {ink} !important;
+          --secondary-text-color: {muted} !important;
+          --background-color: {bg} !important;
+          --secondary-background-color: {panel} !important;
+        }}
+        .stApp,
+        [data-testid="stAppViewContainer"],
+        [data-testid="stHeader"],
+        [data-testid="stToolbar"] {{
+          background-color: {bg} !important;
+          color: {ink} !important;
+        }}
+        .stMarkdown, .stMarkdown p, .stMarkdown li, .stMarkdown span,
+        .stText, .stCaption, label,
+        [data-testid="stMarkdownContainer"],
+        [data-testid="stWidgetLabel"],
+        [data-testid="stMetricValue"],
+        [data-testid="stMetricLabel"],
+        [data-testid="stMetricDelta"],
+        [data-testid="stExpander"] summary,
+        .stSelectbox, .stRadio, .stMultiSelect,
+        div[data-baseweb="select"] > div,
+        .stAlert, .stDataFrame {{
+          color: {ink} !important;
+        }}
+        section[data-testid="stSidebar"] {{
+          background-color: {panel} !important;
+          color: {ink} !important;
+          border-right: 1px solid {line};
+        }}
+        section[data-testid="stSidebar"] .stMarkdown,
+        section[data-testid="stSidebar"] label,
+        section[data-testid="stSidebar"] p {{
+          color: {ink} !important;
+        }}
+        </style>
+        """,
+        unsafe_allow_html=True,
+    )
+
+
 def _run_project(folder: str) -> None:
     previous = st.session_state.get("_hub_active_project")
     if previous != folder:
@@ -119,6 +177,7 @@ def _run_project(folder: str) -> None:
         st.session_state["_hub_active_project"] = folder
 
     root = prepare_project_path(folder)
+    meta = _load_meta(folder)
     from src.product import main  # noqa: WPS433 — intentional project switch
 
     try:
@@ -132,9 +191,25 @@ def _run_project(folder: str) -> None:
         pass
 
     main()
+    # After studio CSS so hub contrast rules win over default light textColor.
+    _inject_contrast_css(meta)
 
 
 def _show_gallery() -> None:
+    st.markdown(
+        """
+        <style>
+        .stApp, [data-testid="stAppViewContainer"] {
+          background-color: #f4f6f8 !important;
+          color: #12141a !important;
+        }
+        .stMarkdown, .stMarkdown p, label, [data-testid="stMarkdownContainer"] {
+          color: #12141a !important;
+        }
+        </style>
+        """,
+        unsafe_allow_html=True,
+    )
     st.title("Gurugram AI Capstone Hub")
     st.caption(
         "Delhi Public School, Sushant Lok · Class XII AI · Session 2026–27 · "

@@ -1,0 +1,13 @@
+[client]
+toolbarMode = "minimal"
+
+# Repo-root theme used by Streamlit Community Cloud when Main file is hub/app.py.
+# Light, high-contrast gallery defaults. Per-project CSS + hub contrast bridge
+# adjust ink/background when a dark studio (e.g. RainRoute) is opened.
+[theme]
+base = "light"
+primaryColor = "#0b6e4f"
+backgroundColor = "#f4f6f8"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#12141a"
+font = "sans serif"
